@@ -1,6 +1,6 @@
 // Menu: one open at a time, opens on hover with a mouse, closes on Escape or a click elsewhere.
 const topBar = document.querySelector('.top'), burger = document.querySelector('.burger');
-const menus = [...document.querySelectorAll('.md')], wide = matchMedia('(min-width:1280px)');
+const menus = [...document.querySelectorAll('.md')], wide = matchMedia('(min-width:1120px)');
 const openOnly = (d) => menus.forEach((m) => { m.open = m === d; });
 let hover, hoverAt = 0;
 burger.addEventListener('click', () => {
@@ -102,7 +102,7 @@ if (scenes.length) {
         if (el.classList.contains('live')) { stage.style.minHeight = vh + 'px'; el.style.height = vh * Number(el.dataset.len) + 'px'; }
       }
       if (el.dataset.scene === 'cards') {
-        const bar = innerWidth < 1280 ? 84 : 12; // a card taller than the screen scrolls to its end first
+        const bar = innerWidth < 1120 ? 84 : 12; // a card taller than the screen scrolls to its end first
         all(el, '[data-card]').forEach((c, i) => { c.style.top = (c.offsetHeight <= vh - 80 ? 88 + i * 8 : vh - bar - c.offsetHeight) + 'px'; });
       }
     });
