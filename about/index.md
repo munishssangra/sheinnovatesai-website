@@ -22,6 +22,8 @@ faq:
     a: "We’ve worked with clients in the US, the UK, Australia, Canada, Singapore and France."
   - q: Who owns the company?
     a: "It’s 51% women-owned and has two directors, Tandeep Sangra and Munish Sangra."
+  - q: Where are you based?
+    a: "Our registered office is at Office No. 28, First Floor, Plot 191, Industrial Area Phase II, Chandigarh 160002, India. We’re also incubated at the Technology Business Incubator, IISER Mohali, Knowledge City, Sector 81, SAS Nagar (Mohali), Punjab 140306, India."
 next_links: [/case-studies/, /newsroom/, /women-founders/]
 ---
 
@@ -33,7 +35,7 @@ We started by asking the questions buyers ask and writing down who got named, wh
 
 ## Meet the people behind our work {#team}
 
-<div class="team"><div><img src="/assets/img/tandeep-sangra.jpg" alt="Tandeep Sangra" width="720" height="720" loading="lazy"><div><b>Tandeep Sangra</b>Founder. Leads research and AI search work. Wrote both of our published papers. <a href="/tandeep-sangra/">Full profile</a></div></div><div><img src="/assets/img/munish-sangra.jpg" alt="Munish Sangra" width="720" height="720" loading="lazy"><div><b>Munish Sangra</b>Fractional Chief Revenue Officer. Leads growth and client work. <a href="https://www.linkedin.com/in/munishsangra/">LinkedIn</a></div></div></div>
+<div class="team"><div><img src="/assets/img/tandeep-sangra.jpg" alt="Tandeep Sangra" width="720" height="720" loading="lazy"><div><b>Tandeep Sangra</b>Director and Founder. Leads research and AI search work. Wrote both of our published papers. <a href="/tandeep-sangra/">Full profile</a></div></div><div><img src="/assets/img/munish-sangra.jpg" alt="Munish Sangra" width="720" height="720" loading="lazy"><div><b>Munish Sangra</b>Director. Leads revenue, pricing and partnerships. <a href="https://www.linkedin.com/in/munishsangra/">LinkedIn</a></div></div></div>
 
 Together they have more than 16 years of experience in performance marketing, across Google Ads, Meta and LinkedIn.
 

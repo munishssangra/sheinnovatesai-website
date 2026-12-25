@@ -30,6 +30,14 @@ next_links: [/ai-seo-pricing/, /services/, /ai-seo-checklist/]
 - **Email** [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com). We reply within 24 hours on working days.
 {:.cards}
 
+## Where to find us {#offices}
+
+- **Registered office, Chandigarh** {{ site.data.company.office }}. [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Plot+191+Industrial+Area+Phase+II+Chandigarh+160002)
+- **Incubated at TBI, IISER Mohali** {{ site.data.company.incubator }}. [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Technology+Business+Incubator+IISER+Mohali)
+{:.cards}
+
+Please book a time before you visit, so one of us is there to meet you.
+
 ## What happens on the call
 
 1. **We ask AI about you** The questions your buyers would ask.

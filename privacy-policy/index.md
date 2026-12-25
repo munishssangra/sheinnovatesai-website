@@ -11,7 +11,7 @@ lede: "Last updated 25 December 2026."
 
 ## Who we are
 
-This website is run by She Innovates AI Private Limited, India (CIN U62090CH2026PTC047280). “We” means this company.
+This website is run by She Innovates AI Private Limited, India (CIN U62090CH2026PTC047280). Our registered office is at {{ site.data.company.office }}. “We” means this company.
 
 This policy covers sheinnovatesai.com and our services. Mentikat has its own policy on its own website.
 
@@ -50,7 +50,7 @@ You can ask us to show, correct or delete your personal information, or take bac
 
 ## Questions and complaints
 
-Our Grievance Officer is Tandeep Sangra, She Innovates AI Private Limited, [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com). We confirm complaints within 24 hours and aim to resolve them within 30 days.
+Our Grievance Officer is Tandeep Sangra, Director, She Innovates AI Private Limited, {{ site.data.company.office }}, [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com). We confirm complaints within 24 hours and aim to resolve them within 30 days.
 
 This policy follows the laws of India, including the Information Technology Act, 2000 and, where it applies, the Digital Personal Data Protection Act, 2023.
 

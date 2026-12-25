@@ -11,7 +11,7 @@ lede: "Last updated 25 December 2026."
 
 ## Agreement
 
-These terms cover your use of sheinnovatesai.com and the services of She Innovates AI Private Limited, India (CIN U62090CH2026PTC047280). By using them, you agree to these terms. Mentikat has its own terms on its own website.
+These terms cover your use of sheinnovatesai.com and the services of She Innovates AI Private Limited, India (CIN U62090CH2026PTC047280), with its registered office at {{ site.data.company.office }}. By using them, you agree to these terms. Mentikat has its own terms on its own website.
 
 ## Services
 

@@ -4,14 +4,14 @@ description: "Tandeep Sangra founded She Innovates AI Private Limited and has pu
 h1: "Tandeep Sangra"
 crumb: Tandeep Sangra
 card: Tandeep Sangra
-blurb: "Founder, researcher and speaker on AI search."
-eyebrow: Founder
+blurb: "Director, founder, researcher and speaker on AI search."
+eyebrow: Director and Founder
 parent: [About Us, /about/]
 tint: "#FFC4DE"
 webpage: ProfilePage
 photo: /assets/img/tandeep-sangra.jpg
 photo_alt: "Tandeep Sangra, founder of She Innovates AI Private Limited"
-lede: "Founder of She Innovates AI Private Limited. She studies how AI tools choose the brands they name, and helps companies use what she finds."
+lede: "Director and Founder of She Innovates AI Private Limited. She studies how AI tools choose the brands they name, and helps companies use what she finds."
 cta: call
 redirect_from: [/blog/tandeep-sangra-ai-seo-expert/]
 faq:

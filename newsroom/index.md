@@ -55,7 +55,9 @@ Both of these carried the university’s press release about the event. The publ
 | Legal name | She Innovates AI Private Limited |
 | Founded | 3 November 2026 |
 | Company number (CIN) | U62090CH2026PTC047280 |
-| Directors | Tandeep Sangra and Munish Sangra |
+| Directors | Tandeep Sangra (Director and Founder) and Munish Sangra (Director) |
+| Registered office | {{ site.data.company.office }} |
+| Incubated at | {{ site.data.company.incubator }} |
 | Ownership | 51% women-owned |
 | What we do | AI Search Marketing and AI products |
 | Product | Mentikat |
