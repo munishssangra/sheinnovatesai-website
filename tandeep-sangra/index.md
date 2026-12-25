@@ -41,8 +41,18 @@ A short version of both is on our [research page](/newsroom/research/).
 ## Talks
 
 - **Bharat AI pre-summit** CGC University Mohali, 17 January 2026, on ethics and inclusion in AI. [Event page](https://www.cgcuniversity.in/events/cgc-university-mohali-hosts-bharat-ai-pioneering-the-future-of-inclusive-responsible-and-impact-led-artificial-intelligence)
-- **MGSIPA, Punjab** How small businesses can use AI, as part of the Government of India’s RAMP programme.
+- **MGSIPA, Punjab** How small businesses can use AI. Three workshops in 2026, as part of the Government of India’s RAMP programme.
 {:.cards}
+
+{% include shots.html ids="bharat-ai-panel,ramp-workshop" %}
+
+## Awards and juries
+
+- **AIVISKAR Award of Excellence** AI for Bharat, CGC University, Mohali, 2026.
+- **SAP HackFest 2026** Invited as a jury member.
+{:.cards}
+
+{% include shots.html ids="aiviskar-tandeep,sap-hackfest-jury" %}
 
 ## Experience
 

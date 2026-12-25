@@ -29,6 +29,10 @@ The Cherie Blair Foundation for Women asked 3,072 women entrepreneurs about AI. 
 
 Most AI advice is written for people who already have a developer or a marketing team. We want to help the founder who does the selling, the invoices and the website herself.
 
+Our founder, Tandeep Sangra, knows that side of it. In 2026 she pitched at TiE Women and reached the top 10 in Chandigarh.
+
+{% include shots.html ids="tie-women-pitch,ramp-workshop" %}
+
 ## What we help with
 
 - **Get found in AI search** See what ChatGPT and Google AI say about your business today, and what to fix first.

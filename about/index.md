@@ -46,6 +46,16 @@ Together they have more than 16 years of experience in performance marketing, ac
 - **Women Founders Programme** Practical AI help for women who run a business. [Read about it](/women-founders/)
 {:.cards}
 
+## Recognition
+
+- **DPIIT Startup India** Recognised as a startup by the Government of India. Certificate DIPP293267, issued 16 November 2026.
+- **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration.
+{:.cards}
+
+{% include shots.html ids="iiser-mohali-tbi,tie-women-pitch" %}
+
+[See all our news and events](/newsroom/)
+
 ## What you can expect from us
 
 - We tell you when you don’t need us

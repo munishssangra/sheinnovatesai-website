@@ -30,15 +30,26 @@ next_links: [/newsroom/research/, /about/, /tandeep-sangra/]
 
 ## Recognition
 
-- **TiE Women** Top 10 finalist in the pitch competition.
+- **DPIIT Startup India** Recognised as a startup by the Government of India. Certificate DIPP293267, issued 16 November 2026.
+- **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration.
+- **TiE Women** Top 10 finalist in the Global Pitch Competition 2026, Chandigarh chapter.
 - **TBI, IISER Mohali** The company is incubated at this technology business incubator.
+- **AIVISKAR Award of Excellence** Given to Tandeep Sangra at AI for Bharat, CGC University, Mohali, 2026.
 {:.cards}
+
+{% include shots.html ids="tie-women-pitch,aiviskar-awards" %}
 
 ## Events
 
 **Bharat AI pre-summit, CGC University Mohali, 17 January 2026.** An official pre-summit of the India-AI Impact Summit, sanctioned by India’s Ministry of Electronics and Information Technology. Tandeep was one of the speakers. [University’s event page](https://www.cgcuniversity.in/events/cgc-university-mohali-hosts-bharat-ai-pioneering-the-future-of-inclusive-responsible-and-impact-led-artificial-intelligence)
 
-**MGSIPA, Punjab.** A session on AI for small businesses, under the Government of India’s RAMP programme.
+**AI workshops for small businesses, Punjab, 2026.** Tandeep spoke in Malerkotla (27 March), Hoshiarpur (23 April) and Patiala (24 July). MGSIPA ran them under the Government of India’s RAMP programme.
+
+**Startup Samvardhan 4.0, Chandigarh University, 2026.** Tandeep hosted the event with the Connect Circles team.
+
+**SAP HackFest 2026.** Tandeep was on the jury.
+
+{% include shots.html ids="bharat-ai-panel,ramp-session,startup-samvardhan,sap-hackfest-jury" %}
 
 ## In the press
 
