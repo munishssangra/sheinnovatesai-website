@@ -1,0 +1,12 @@
+# Site settings. GitHub Pages reads this file each time the website is built.
+title: She Innovates AI Private Limited
+url: https://sheinnovatesai.com
+markdown: kramdown
+plugins:
+  - jekyll-redirect-from
+redirect_from:
+  json: false
+exclude: [README.md, tools]
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }

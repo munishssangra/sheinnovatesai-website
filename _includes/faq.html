@@ -1,0 +1,1 @@
+{% if page.faq %}<section class="faqs"><div class="wrap fq"><h2 id="faq">Frequently asked questions</h2><div>{% for f in page.faq %}<details{% if forloop.first %} open{% endif %}><summary>{{ f.q }}{% include chev.html %}</summary><div>{{ f.a | markdownify }}</div></details>{% endfor %}</div></div></section>{% endif %}

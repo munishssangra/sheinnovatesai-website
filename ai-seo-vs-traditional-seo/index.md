@@ -1,0 +1,64 @@
+---
+layout: post
+title: "AI SEO vs traditional SEO: is SEO still relevant?"
+description: "Yes, SEO is still relevant. AI tools use search to find pages. See what stays the same, what changes with AI answers and how to split your time between the two."
+h1: Is SEO still relevant in the age of AI?
+crumb: AI SEO vs traditional SEO
+card: AI SEO vs traditional SEO
+blurb: "What stays the same, what changes and how to split your time."
+eyebrow: Start here
+parent: [Guides, /blog/]
+tint: "#E9E7FF"
+updated: "2026-12-25"
+box: mentikat
+redirect_from: [/blog/is-seo-still-relevant-for-generative-ai-search/]
+tldr: "Yes. AI tools search the web to find pages, so a healthy, useful website is still the base. What changes is the goal: from getting the click to being named in the answer."
+faq:
+  - q: Should I stop doing SEO?
+    a: "No. Google still sends far more visits than AI tools for most websites, and AI tools rely on search to find you."
+  - q: If I’m number one on Google, will AI name me?
+    a: "Not always. Ahrefs found that only [12% of the pages](https://ahrefs.com/blog/ai-search-overlap/) cited by ChatGPT, Gemini and Copilot were in Google’s top 10 for the same question."
+  - q: Do backlinks still matter?
+    a: "Yes, for Google. For AI answers, mentions without a link can also help, because the tool reads the text."
+  - q: Do I need a separate AI SEO budget?
+    a: "Usually not at first. Move part of your content budget from new posts to improving your best pages."
+next_links: [/aeo-vs-geo-vs-ai-seo/, /what-is-llm-optimization/, /blog/organic-ctr-decline-ai-overviews-or-competitors/]
+---
+
+## What stays the same?
+
+Google says its [AI features use the same basics](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) as normal search:
+
+- Pages that can be crawled and indexed
+- Useful content from people who know the topic
+- A website that is fast and easy to use
+- Clear titles and links between related pages
+{:.ticks}
+
+## What changes?
+
+| | Traditional SEO | With AI answers |
+|---|---|---|
+| The question | Three words: “accounting software shop” | A full story with budget and needs |
+| The result | Ten links | One answer, two or three names |
+| What wins | The best page | The best page, plus others who agree |
+| Your number | Clicks | Being named, then clicks |
+| Your rivals | Brands in your field | Also review websites and forums |
+
+## Which old habits should you drop?
+
+- Writing 2,000 words when 400 answer the question
+- One page for every small change of a keyword
+- Judging a guide only by its clicks. People may read the answer in Google and search your name later
+{:.nope}
+
+## How should you split your time?
+
+A simple starting point for a small team:
+
+1. **Half on your best pages** Update the ten pages that bring customers. Put the answer first and add proof.
+2. **A quarter on website health** Broken links, slow pages, blocked crawlers.
+3. **A quarter on your name elsewhere** Reviews, listings, industry articles.
+{:.steps}
+
+It’s our suggestion, not a rule. Change it when your numbers tell you to.

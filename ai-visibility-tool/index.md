@@ -1,0 +1,72 @@
+---
+title: "Mentikat, our AI Visibility Tool: track what AI says about you"
+description: "Mentikat asks ChatGPT, Gemini and Google AI your buyers’ questions and shows who gets named, which websites AI trusts and what to fix. Try it free for 7 days, no card."
+h1: Keep track of where you stand.
+crumb: AI Visibility Tool
+card: AI Visibility Tool
+blurb: See who AI names, which websites it trusts and what to fix.
+eyebrow: Mentikat, our AI Visibility Tool
+tint: "#DEDCFF"
+lede: "Mentikat asks AI the questions your buyers ask and shows you the answers in one place. You see where you stand today, and what changes next."
+cta: trial
+ctanote: No card needed. Plans from US$25 a month.
+chat:
+  q: Which accounting software is best for a small shop?
+  a: "ChatGPT names you first. Google AI names a competitor. Mentikat shows you both, and the websites behind them."
+  note: An example, to show the idea.
+tldr: "Mentikat is built by She Innovates AI Private Limited. It checks ChatGPT, Gemini, Google AI Overviews and Google AI Mode for you, again and again, because the answer you see today can change next month."
+redirect_from: [/newsroom/product-updates/]
+schema_extra: '{"@type":"SoftwareApplication","name":"Mentikat","url":"https://mentikat.ai/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"AI Visibility Tool that shows how ChatGPT, Gemini, Google AI Overviews and Google AI Mode mention, recommend and cite a brand.","publisher":{"@id":"https://sheinnovatesai.com/#organization"},"offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"25","highPrice":"249","offerCount":"3"}}'
+faq:
+  - q: Which AI tools does Mentikat check?
+    a: "ChatGPT, Gemini, Google AI Overviews and Google AI Mode."
+  - q: Can’t I just ask ChatGPT myself?
+    a: "You can, and it’s a good start. But answers change each time, and they can depend on your past chats. Mentikat asks the same questions regularly and keeps every answer, so you see the pattern."
+  - q: What does Mentikat cost?
+    a: "Plans are US$25, US$99 and US$249 a month. You can try it free for 7 days without a card."
+  - q: Will Mentikat improve my visibility on its own?
+    a: "No. It shows where you stand and suggests what to fix. You make the changes, or [our team](/services/) does."
+  - q: Do I need the audit if I use Mentikat?
+    a: "Not always. If you’re happy to read the results and act on them, start with Mentikat. If you’d like experts to find the causes and write a plan, take the [audit](/ai-seo-pricing/)."
+next_links: [/ai-seo-pricing/, /blog/ai-search-visibility-metrics-kpis/, /citation-analysis/]
+---
+
+## Does AI name you?
+{: #does-ai-name-you}
+
+You add the questions your buyers ask. Mentikat puts them to each AI tool and counts how often your brand appears, and whether it is recommended or only mentioned.
+
+**Useful when:** you want one clear number to share with your team each month.
+
+## Who does it name instead?
+{: #who-does-it-name-instead}
+
+You see which competitors AI recommends for the same questions, and how your share compares with theirs.
+
+**Useful when:** sales calls keep mentioning a rival you never used to hear about.
+
+## Which websites does it trust?
+{: #which-websites-does-it-trust}
+
+Mentikat lists the pages AI uses as sources. Some will be yours. Many will be review websites, magazines and lists where you could appear too.
+
+**Useful when:** you’re deciding where to spend time on reviews, news or partnerships. Our guide to [citation analysis](/citation-analysis/) explains how to act on this list.
+
+## What should you fix?
+{: #what-should-you-fix}
+
+You get suggestions based on the gaps it found, such as a question none of your pages answer. Fix it, then watch whether the answers change.
+
+**Useful when:** you have an hour a week and want to spend it on the right thing.
+
+## Audit or Mentikat?
+
+| | AI Visibility Audit | Mentikat |
+|---|---|---|
+| Best when | You don’t know where to start | You want to see every change |
+| Who does it | Our team | You, in the tool |
+| How often | Once, in 3 working days | Continuous monitoring |
+| You get | A 90-day plan and a call | Your results, competitors and fixes |
+| Price | [From US$247, one time](/ai-seo-pricing/) | From US$25 a month |
+
+Not sure? Start with the audit. Fix what it finds, then use Mentikat to see if it’s working.
