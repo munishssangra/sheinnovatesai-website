@@ -115,3 +115,10 @@ if (scenes.length) {
   measure();
   if (document.fonts) document.fonts.ready.then(measure);
 }
+
+// On phones, tables with three or more columns stack: each cell then shows its column name.
+document.querySelectorAll('.prose table').forEach((t) => {
+  const heads = [...t.querySelectorAll('thead th')].map((h) => h.textContent.trim());
+  if (heads.length < 3) return;
+  t.querySelectorAll('tbody tr').forEach((r) => [...r.cells].forEach((c, i) => { if (i && heads[i]) c.dataset.label = heads[i]; }));
+});

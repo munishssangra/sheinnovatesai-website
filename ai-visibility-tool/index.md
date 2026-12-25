@@ -1,6 +1,6 @@
 ---
 title: "Mentikat, our AI Visibility Tool: track what AI says about you"
-description: "Mentikat asks ChatGPT, Gemini and Google AI your buyers’ questions and shows who gets named, which websites AI trusts and what to fix. Try it free for 7 days, no card."
+description: "Mentikat asks ChatGPT, Gemini and Google AI your buyers’ questions and shows who gets named, which websites AI trusts and what to fix. Free for 7 days, no card."
 h1: Keep track of where you stand.
 crumb: AI Visibility Tool
 card: AI Visibility Tool

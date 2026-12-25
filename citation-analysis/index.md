@@ -1,6 +1,6 @@
 ---
 title: "Citation analysis: see which websites AI trusts on your topic"
-description: "When AI answers a buyer, it leans on certain websites. Citation analysis shows which ones, who they name and where your brand is missing. Included in our audit from US$247."
+description: "AI leans on certain websites when it answers a buyer. Citation analysis shows which ones, who they name and where your brand is missing. Part of our US$247 audit."
 h1: Know who gets named instead.
 crumb: Citation analysis
 card: Citation analysis

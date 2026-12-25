@@ -1,0 +1,59 @@
+---
+title: "Tandeep Sangra, founder of She Innovates AI Private Limited"
+description: "Tandeep Sangra founded She Innovates AI Private Limited and has published two papers on how brands appear in AI answers. See her research, talks and certificates."
+h1: "Tandeep Sangra"
+crumb: Tandeep Sangra
+card: Tandeep Sangra
+blurb: "Founder, researcher and speaker on AI search."
+eyebrow: Founder
+parent: [About Us, /about/]
+tint: "#FFC4DE"
+webpage: ProfilePage
+photo: /assets/img/tandeep-sangra.jpg
+photo_alt: "Tandeep Sangra, founder of She Innovates AI Private Limited"
+lede: "Founder of She Innovates AI Private Limited. She studies how AI tools choose the brands they name, and helps companies use what she finds."
+cta: call
+redirect_from: [/blog/tandeep-sangra-ai-seo-expert/]
+faq:
+  - q: What does Tandeep Sangra specialise in?
+    a: "How brands appear in AI answers. That covers AEO, GEO, citation analysis and ChatGPT Ads."
+  - q: Is her research peer reviewed?
+    a: "No. Both papers are published on SSRN as working papers, free to read."
+  - q: Can I invite her to speak?
+    a: "Yes. Write to [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com) with the date, place and audience."
+next_links: [/newsroom/research/, /citation-outcome-engineering/, /about/]
+---
+
+## Research
+
+- **Visibility ≠ Credibility** Shows how AI can repeat praise that companies wrote about themselves. April 2026. [Read on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6598718)
+- **AI Citations Are Not Permanent** Follows 3.5 million citations and finds that half are gone after about 4.5 weeks. [Read on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7344201)
+{:.cards}
+
+A short version of both is on our [research page](/newsroom/research/).
+
+## Methods she created
+
+- **[Citation Outcome Engineering](/citation-outcome-engineering/):** how we do the work
+- **[GEO-VIS](/geo-vis-framework/):** six checks that show how AI treats a brand
+{:.ticks}
+
+## Talks
+
+- **Bharat AI pre-summit** CGC University Mohali, 17 January 2026, on ethics and inclusion in AI. [Event page](https://www.cgcuniversity.in/events/cgc-university-mohali-hosts-bharat-ai-pioneering-the-future-of-inclusive-responsible-and-impact-led-artificial-intelligence)
+- **MGSIPA, Punjab** How small businesses can use AI, as part of the Government of India’s RAMP programme.
+{:.cards}
+
+## Experience
+
+Before AI search, Tandeep spent more than 15 years in digital marketing, product positioning and sales support for companies in North America, Europe and Asia.
+
+She has worked with [Vertro.IO](https://vertro.io), [BuoyantCloudTech](https://buoyantcloudtech.com), [Vycab](https://www.vycab.com) (France), [The Lottery Lab](https://www.thelotterylab.com) (US), Eagle i Security Services (Singapore), [Lumisque](https://lumisque.com) (US) and [CO2Lift](https://co2lift.com).
+
+## Certificates you can check
+
+- [Google AI Essentials](https://www.coursera.org/account/accomplishments/verify/3BDANWUFQJY7), on Coursera
+- [Google Project Management](https://www.credly.com/badges/a9de323a-8680-4354-bb7f-38007526c71b/), on Credly
+{:.ticks}
+
+She writes every week on [LinkedIn](https://www.linkedin.com/in/tandeep-sangra/).

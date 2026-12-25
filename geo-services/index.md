@@ -1,6 +1,6 @@
 ---
 title: "GEO services: become a brand AI trusts and names"
-description: "GEO (Generative Engine Optimization) helps ChatGPT, Gemini and Google AI understand your brand and find good reasons to name it. Entity clarity, authority content and mentions."
+description: "GEO (Generative Engine Optimization) helps ChatGPT, Gemini and Google AI understand your brand and trust it, through entity clarity, authority content and mentions."
 h1: Be a brand AI trusts.
 crumb: GEO
 card: GEO services

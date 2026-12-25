@@ -1,0 +1,63 @@
+---
+title: "Newsroom: company news, events and facts for the press"
+description: "News, events and company facts from She Innovates AI Private Limited: incorporation, research, talks, press coverage and the details journalists need."
+h1: "News and company facts"
+crumb: Newsroom
+card: Newsroom
+blurb: "News, events, press coverage and company facts."
+eyebrow: Newsroom
+parent: [About Us, /about/]
+tint: "#D6D4FF"
+redirect_from: [/newsroom/company-news/, /newsroom/media-coverage/, /newsroom/press-releases/, /newsroom/press-releases/ai-visibility-check-launch/]
+faq:
+  - q: Who do I contact for an interview?
+    a: "Write to [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com). We reply within 24 hours on working days."
+  - q: How should the company name be written?
+    a: "She Innovates AI Private Limited. The product is Mentikat."
+next_links: [/newsroom/research/, /about/, /tandeep-sangra/]
+---
+
+## Latest news
+
+| Date | News |
+|---|---|
+| 3 November 2026 | She Innovates AI Private Limited is incorporated in India |
+| 14 July 2026 | We launch a free AI visibility check. [Mentikat](/ai-visibility-tool/) has since replaced it |
+| 18 April 2026 | Tandeep Sangra publishes a [paper on self-promotion in AI recommendations](/newsroom/research/) |
+| 17 January 2026 | Tandeep speaks at the Bharat AI pre-summit in Mohali |
+| 4 October 2025 | Work begins |
+{:.plain}
+
+## Recognition
+
+- **TiE Women** Top 10 finalist in the pitch competition.
+- **TBI, IISER Mohali** The company is incubated at this technology business incubator.
+{:.cards}
+
+## Events
+
+**Bharat AI pre-summit, CGC University Mohali, 17 January 2026.** An official pre-summit of the India-AI Impact Summit, sanctioned by India’s Ministry of Electronics and Information Technology. Tandeep was one of the speakers. [University’s event page](https://www.cgcuniversity.in/events/cgc-university-mohali-hosts-bharat-ai-pioneering-the-future-of-inclusive-responsible-and-impact-led-artificial-intelligence)
+
+**MGSIPA, Punjab.** A session on AI for small businesses, under the Government of India’s RAMP programme.
+
+## In the press
+
+Both of these carried the university’s press release about the event. The publishers mark them as advertorial, not their own reporting.
+
+- [The Tribune](https://www.tribuneindia.com/news/advertorial-disclaimer/cgc-university-mohali-hosts-bharat-ai-pioneering-the-future-of-inclusive-responsible-and-impact-led-artificial-intelligence)
+- [ANI News](https://aninews.in/news/business/cgc-university-mohali-hosts-bharat-ai-pioneering-the-future-of-inclusive-responsible-and-impact-led-artificial-intelligence20260117165252/)
+{:.ticks}
+
+## Company facts
+
+| | |
+|---|---|
+| Legal name | She Innovates AI Private Limited |
+| Founded | 3 November 2026 |
+| Company number (CIN) | U62090CH2026PTC047280 |
+| Directors | Tandeep Sangra and Munish Sangra |
+| Ownership | 51% women-owned |
+| What we do | AI Search Marketing and AI products |
+| Product | Mentikat |
+| Contact | [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com), +91 76966 15666 |
+{:.plain}

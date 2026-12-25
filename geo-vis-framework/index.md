@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "GEO-VIS framework: six checks for AI brand visibility"
-description: "GEO-VIS is a free framework by Tandeep Sangra that scores how AI talks about your brand: Visibility, Inclusion, Source, Influence, Sentiment and Intent. See how to use it."
+description: "GEO-VIS is a free framework by Tandeep Sangra. Six checks score how AI talks about your brand: Visibility, Inclusion, Source, Influence, Sentiment and Intent."
 h1: "GEO-VIS: six checks for how AI sees your brand"
 crumb: GEO-VIS framework
 card: The GEO-VIS framework

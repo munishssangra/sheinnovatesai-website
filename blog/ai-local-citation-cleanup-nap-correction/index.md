@@ -2,7 +2,7 @@
 layout: post
 section: blog
 title: "Local listings cleanup: fix your name, address and phone"
-description: "Wrong or mixed business details confuse customers, Google and AI tools. See which listings to fix first, a simple cleanup order and how to stop old details returning."
+description: "Wrong business details confuse customers, Google and AI tools. See which listings to fix first, a simple order and how to stop old details from coming back."
 h1: "How to clean up your business listings"
 crumb: Clean up your business listings
 card: How to clean up your business listings
