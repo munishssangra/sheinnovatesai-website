@@ -62,7 +62,7 @@ updated: "2026-12-26"
 
 If you go alone, our [beginner’s guide](/blog/chatgpt-ads-101/) has the seven steps.
 
-**Who runs your ads.** Tandeep and Munish Sangra, our two directors. Together they have more than 16 years of experience in performance marketing, across Google Ads, Meta and LinkedIn. ChatGPT Ads are new for everyone, so we start small and let your own numbers decide.
+**Who runs your ads.** Tandeep and Munish Sangra, our two directors. Tandeep has more than 16 years of experience and Munish more than 18, in performance marketing across Google Ads, Meta and LinkedIn. ChatGPT Ads are new for everyone, so we start small and let your own numbers decide.
 
 ## How the first campaign runs
 

@@ -10,18 +10,18 @@ tint: "#FFC4DE"
 webpage: AboutPage
 lede: "She Innovates AI Private Limited is a women-led AI company from India. We do AI search marketing, run ChatGPT Ads and build our own product, Mentikat."
 faq:
-  - q: When was the company started?
-    a: "Work began on 4 October 2025. She Innovates AI Private Limited was incorporated on 3 November 2026."
-  - q: Is it a registered company?
-    a: "Yes. The company number (CIN) is U62090CH2026PTC047280. You can look it up on the website of India’s Ministry of Corporate Affairs."
-  - q: What is the link between She Innovates AI Private Limited and Mentikat?
-    a: "Mentikat is one of our products. The company also does services such as AEO, GEO and ChatGPT Ads."
-  - q: Which countries do you work with?
-    a: "We’ve worked with clients in the US, the UK, Australia, Canada, Singapore and France."
-  - q: Who owns the company?
-    a: "It’s 51% women-owned and has two directors, Tandeep Sangra and Munish Sangra."
-  - q: Where are you based?
-    a: "Our registered office is at Office No. 28, First Floor, Plot 191, Industrial Area Phase II, Chandigarh 160002, India. We’re also incubated at the Technology Business Incubator, IISER Mohali, Knowledge City, Sector 81, SAS Nagar (Mohali), Punjab 140306, India."
+  - q: What does She Innovates AI Private Limited do?
+    a: "It helps brands get named when people ask ChatGPT, Gemini or Google AI what to choose. The company offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. It also makes [Mentikat](/ai-visibility-tool/), an AI visibility tool."
+  - q: Who owns and runs She Innovates AI Private Limited?
+    a: "The company is 51% women-owned and has two directors. [Tandeep Sangra](https://www.linkedin.com/in/tandeep-sangra/) is Director and Founder, and [Munish Sangra](https://www.linkedin.com/in/munishsangra/) is Director. Both links open their LinkedIn profiles."
+  - q: When was She Innovates AI Private Limited founded?
+    a: "It was incorporated on 3 November 2026. Work began on 4 October 2025."
+  - q: Is She Innovates AI Private Limited a registered company?
+    a: "Yes. It’s registered in India under company number (CIN) U62090CH2026PTC047280, which you can look up on the website of the Ministry of Corporate Affairs. It’s also recognised as a startup by DPIIT (DIPP293267) and by the Chandigarh Administration (RUCSP/2026/00037)."
+  - q: Which countries does She Innovates AI Private Limited serve?
+    a: "We work with businesses anywhere in the world, online. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
+  - q: Where is She Innovates AI Private Limited based?
+    a: "In India. The registered office is at Office No. 28, First Floor, Plot 191, Industrial Area Phase II, Chandigarh 160002. The company is also incubated at the Technology Business Incubator, IISER Mohali, Knowledge City, Sector 81, SAS Nagar (Mohali), Punjab 140306."
 next_links: [["/case-studies/", "Four projects with the starting point, the work and the numbers."], ["/testimonials/", "What clients said, and which review you can verify."], ["/newsroom/research/", "The two papers behind how we work, in plain English."]]
 next_title: "Check us for yourself"
 updated: "2026-12-26"
@@ -35,9 +35,9 @@ We started by asking the questions buyers ask and writing down who got named, wh
 
 ## Meet the people behind our work {#team}
 
-<div class="team"><div><img src="/assets/img/tandeep-sangra.jpg" alt="Tandeep Sangra" width="720" height="720" loading="lazy"><div><b>Tandeep Sangra</b>Director and Founder. Leads research and AI search work. Wrote both of our published papers. <a href="/tandeep-sangra/">Full profile</a></div></div><div><img src="/assets/img/munish-sangra.jpg" alt="Munish Sangra" width="720" height="720" loading="lazy"><div><b>Munish Sangra</b>Director. Leads revenue, pricing and partnerships. <a href="https://www.linkedin.com/in/munishsangra/">LinkedIn</a></div></div></div>
+<div class="team"><div><img src="/assets/img/tandeep-sangra.jpg" alt="Tandeep Sangra" width="720" height="720" loading="lazy"><div><b>Tandeep Sangra</b>Director and Founder. Leads research and AI search work, with more than 16 years of experience. Wrote both of our published papers. <a href="/tandeep-sangra/">Full profile</a> · <a href="https://www.linkedin.com/in/tandeep-sangra/">LinkedIn</a></div></div><div><img src="/assets/img/munish-sangra.jpg" alt="Munish Sangra" width="720" height="720" loading="lazy"><div><b>Munish Sangra</b>Director. Leads revenue, pricing and partnerships, with more than 18 years of experience. <a href="https://www.linkedin.com/in/munishsangra/">LinkedIn</a></div></div></div>
 
-Together they have more than 16 years of experience in performance marketing, across Google Ads, Meta and LinkedIn.
+Both come from performance marketing, across Google Ads, Meta and LinkedIn.
 
 ## What we do
 
@@ -49,7 +49,7 @@ Together they have more than 16 years of experience in performance marketing, ac
 ## Recognition
 
 - **DPIIT Startup India** Recognised as a startup by the Government of India. Certificate DIPP293267, issued 16 November 2026.
-- **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration.
+- **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration. Recognition number RUCSP/2026/00037.
 - **TBI, IISER Mohali** The company is incubated at this technology business incubator.
 - **TiE Women** Top 10 finalist in the Global Pitch Competition 2026, Chandigarh chapter.
 {:.cards}

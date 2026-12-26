@@ -59,7 +59,7 @@ A short version of both papers is on our [research page](/newsroom/research/).
 
 ## Experience
 
-Before AI search, Tandeep spent more than 15 years in digital marketing, product positioning and sales support for companies in North America, Europe and Asia.
+Tandeep has more than 16 years of experience in digital marketing, product positioning and sales support for companies in North America, Europe and Asia.
 
 She has worked with [Vertro.IO](https://vertro.io), [BuoyantCloudTech](https://buoyantcloudtech.com), [Vycab](https://www.vycab.com) (France), [The Lottery Lab](https://www.thelotterylab.com) (US), Eagle i Security Services (Singapore), [Lumisque](https://lumisque.com) (US) and [CO2Lift](https://co2lift.com).
 

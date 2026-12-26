@@ -18,7 +18,7 @@ faq:
   - q: Is AI search useful for a small local business?
     a: "It can be, if people compare before they choose, as they do with clinics, lawyers and estate agents. Start with your Google Business Profile and [correct listings](/blog/ai-local-citation-cleanup-nap-correction/)."
   - q: Do you work outside India?
-    a: "Yes. We have worked with clients in the US, UK, Australia, Canada, Singapore and France."
+    a: "Yes, anywhere in the world. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
 next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Clinics, law firms and estate agents: AI takes your address, hours and reviews from listings. Fix those first."], ["/citation-analysis/", "Software and B2B: find the review websites and vendor lists AI uses in your category."], ["/blog/entity-seo-for-ai-search/", "Fintech, Web3 and consultants: make sure AI has your facts right before anything else."], ["/what-does-chatgpt-ads-cost/", "Online shops: see what a small ChatGPT Ads test costs before your next busy season."]]
 next_title: "Where to start in your industry"
 proof_title: "What changed for clients in these industries"

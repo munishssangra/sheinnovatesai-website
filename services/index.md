@@ -24,7 +24,7 @@ faq:
   - q: How do payments work?
     a: "By invoice or through Upwork, in US dollars. Bigger projects are split into stages, and you approve each stage before the next one starts."
   - q: Where are you based, and do you work with companies abroad?
-    a: "We’re in India, with a registered office in Chandigarh and a place at the incubator of IISER Mohali. We’ve worked with clients in the US, the UK, Australia, Canada, Singapore and France, by video call and WhatsApp."
+    a: "We’re in India, with a registered office in Chandigarh and a place at the incubator of IISER Mohali. We work with businesses anywhere in the world, by video call and WhatsApp. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
 next_links: [["/ai-seo-pricing/", "Every price in one table, from US$97."], ["/case-studies/", "What the work changed for three clients and our own website."], ["/industries/", "What buyers ask AI in your field, and what to fix first."]]
 next_title: "Before you choose"
 proof_title: "What our work has changed so far"

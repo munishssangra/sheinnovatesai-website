@@ -11,7 +11,7 @@
 {% case m.card.kind %}{% when 'result' %}<span class="ck">{% include mark.html bg="#0F7B5F" %}ChatGPT recommends you</span><span class="ck">{% include mark.html bg="#C2255C" no=true %}Gemini leaves you out</span><span class="ck">{% include mark.html bg="#C2255C" no=true %}Google AI names a competitor</span><small class="fn">An example result</small>
 {% when 'ask' %}<span class="ad"><b>“Which accounting software is best?”</b>Mentikat asks AI, then shows you who it names.</span>
 {% when 'checks' %}<span class="ck">{% include mark.html bg="#5656F0" %}AI tools can open your pages</span><span class="ck">{% include mark.html bg="#5656F0" %}Pages answer buyers’ questions</span><span class="ck">{% include mark.html bg="#5656F0" %}Your facts match everywhere</span><small class="fn">3 of the 50 points</small>
-{% when 'team' %}<span class="ad"><b>Tandeep Sangra</b>Director and Founder</span><span class="ad"><b>Munish Sangra</b>Director</span>{% endcase %}</span><span class="fb">{{ m.card.button }}</span></a>
+{% when 'team' %}<span class="ad"><b>Tandeep Sangra</b>Director and Founder<br>Research and AI search</span><span class="ad"><b>Munish Sangra</b>Director<br>Revenue and partnerships</span>{% endcase %}</span><span class="fb">{{ m.card.button }}</span></a>
 <div class="its">{% for i in m.items %}<a class="it" href="{{ i[1] }}"><b>{{ i[0] }}</b><span>{{ i[2] }}</span></a>{% endfor %}</div>
 </div></details>
 {% endfor %}<a class="book" href="{{ co.wa }}{{ co.call }}">Book a free call</a>
