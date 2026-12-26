@@ -66,6 +66,6 @@ One page your whole team uses. Fill in each line once:
 
 ## A mistake we made ourselves
 
-Our old website called us an agency, a consultancy and an AI company on different pages. AI repeated all three. We now use one line everywhere: She Innovates AI Private Limited is an AI company from India with two parts: AI SEO services, and Mentikat, its own AI search monitoring tool.
+Our old website called us an agency, a consultancy and an AI company on different pages. AI repeated all three. We now use one line everywhere: She Innovates AI Private Limited is an AI company from India. It builds Mentikat, an AI search monitoring tool, and offers AI SEO services.
 
 It’s dull work, and it’s often the cheapest fix you can make.

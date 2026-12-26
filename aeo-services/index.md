@@ -1,5 +1,5 @@
 ---
-title: "AEO services | Answer Engine Optimization agency"
+title: "AEO services | Answer Engine Optimization for brands"
 description: "Buyers ask ChatGPT, Gemini or Google AI and get one short answer. Our AEO services help your pages become its source. See the process and the cost."
 h1: Be the answer AI quotes.
 crumb: AEO
@@ -13,7 +13,7 @@ cta: call
 pic: aeo
 proof: [["7 of 10 questions", "cited in Perplexity after 12 pages were rewritten to answer first. US software company, eight weeks", "/case-studies/"], ["303 citations", "in 30 days in Microsoft Copilot came from one clear page on our own website", "/case-studies/"]]
 service: Answer Engine Optimization (AEO)
-tldr: "AEO means writing and structuring your pages so AI tools can lift a clear answer from them. As your AEO agency, we find the questions buyers ask, answer them first, and check whether AI starts using your page."
+tldr: "AEO means writing and structuring your pages so AI tools can lift a clear answer from them. We find the questions buyers ask, answer them first, and check whether AI starts using your page."
 faq:
   - q: How is AEO different from SEO?
     a: "SEO helps your page appear in the list of links. AEO helps the answer inside your page get quoted. The two share the same base, so keep doing SEO. [Compare them side by side](/aeo-vs-geo-vs-ai-seo/)."

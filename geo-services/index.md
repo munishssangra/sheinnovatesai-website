@@ -1,6 +1,6 @@
 ---
-title: "GEO SEO services | Generative Engine Optimization agency"
-description: "AI recommends a few vendors and leaves the rest out. Our GEO agency builds the clear facts, content and mentions that help it trust and name your brand."
+title: "GEO SEO services | Generative Engine Optimization"
+description: "AI recommends a few vendors and leaves the rest out. Our GEO services build the clear facts, content and mentions that help it trust and name your brand."
 h1: Be a brand AI trusts.
 crumb: GEO
 card: GEO services
@@ -13,7 +13,7 @@ cta: call
 pic: geo
 proof: [["4 of 5 question types", "where Perplexity now names a UK B2B company, seven weeks after we fixed its facts and review profiles", "/case-studies/"], ["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks, five gaps fixed", "/case-studies/"], ["Our own research", "shows why self-made “best of” lists are a weak base, so we earn real mentions", "/newsroom/research/"]]
 service: Generative Engine Optimization (GEO)
-tldr: "GEO is the work of making your whole brand easy for AI to understand and trust, on your website and on others. As your GEO agency, we work on three parts: entity clarity, authority content and mentions on other websites."
+tldr: "GEO is the work of making your whole brand easy for AI to understand and trust, on your website and on others. We work on three parts: entity clarity, authority content and mentions on other websites."
 faq:
   - q: Is GEO SEO the same as GEO?
     a: "Most people who say “GEO SEO” mean Generative Engine Optimization, which is this service. Some mean SEO for one city or area, which is local SEO. If you need local SEO, start with your [business listings](/blog/ai-local-citation-cleanup-nap-correction/)."
