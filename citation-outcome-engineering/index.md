@@ -28,7 +28,7 @@ next_links: [["/geo-vis-framework/", "The six checks we score with. Free to use 
 next_title: "See the method up close"
 proof_title: "Before and after, in three projects"
 ctatext: "Talk through the monthly plan"
-updated: "2026-12-25"
+updated: "2026-12-26"
 monthly: true
 proof_note: "Every business is different, so your result will be too."
 ---
@@ -66,3 +66,7 @@ Citations also fade. Our founder tracked 3.5 million of them and found that half
 - Structured data kept up to date as your website changes
 - One report in plain language and a call to go through it
 {:.ticks}
+
+## Only need the measuring?
+
+The monthly plan is for brands that want our team to make the fixes too. If your own team can do that part, use [Mentikat](/ai-visibility-tool/), the AI visibility tool we built. It keeps asking AI your questions and suggests what to fix, from US$25 a month.

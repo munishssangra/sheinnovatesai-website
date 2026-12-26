@@ -30,7 +30,7 @@ next_title: "Before you decide on AEO"
 proof_title: "What AEO work has changed so far"
 ctatext: "Check your pages on a free call"
 ctanote: "30 minutes. We ask AI your buyers’ questions with you."
-updated: "2026-12-25"
+updated: "2026-12-26"
 proof_note: "Every business is different, so your result will be too."
 ---
 
@@ -65,6 +65,10 @@ We start with questions people ask just before they buy.
 5. **Add structured data** [Labels in the code](/schema-markup-services/) that match what the page says.
 6. **Ask again** We put the same questions to AI and compare the answers with the first check.
 {:.steps}
+
+## See if your new pages get quoted
+
+When our work ends, you can keep checking on your own. [Mentikat](/ai-visibility-tool/), the AI visibility tool we built, asks ChatGPT, Gemini and Google AI your buyers’ questions and lists the pages they quote. You see when yours appears, and when it drops out. Plans start at US$25 a month, after a free 7-day trial.
 
 ## Is AEO what you need?
 

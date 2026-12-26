@@ -59,6 +59,10 @@ The researchers who gave GEO its name found that adding sources, quotes and stat
 6. **Measure again** Same questions, same AI tools, compared with the first check.
 {:.steps}
 
+## Watch who AI names next
+
+Your competitors keep working after your project ends, so the names AI gives can change. [Mentikat](/ai-visibility-tool/), the AI visibility tool we built, shows whether AI still names you and who it names instead. Plans start at US$25 a month, after a free 7-day trial.
+
 ## When should GEO wait?
 
 GEO helps most when buyers compare options and ask follow-up questions before they decide. If most of your customers walk past your shop and come in, tidy your Google Business Profile first. That will help you sooner.
