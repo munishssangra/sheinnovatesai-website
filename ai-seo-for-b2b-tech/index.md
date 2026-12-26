@@ -25,8 +25,8 @@ faq:
     a: "Nobody can give you a date. In our UK project the first clear change came after seven weeks. Review profiles and other people’s lists usually take longer than your own pages."
 next_links: [["/case-studies/", "The full UK project: the problem, the work, seven weeks."], ["/citation-analysis/", "See which analyst pages and directories AI uses in your field."], ["/llm-content-strategy/", "Turn locked PDFs into pages AI can read and quote."]]
 next_title: "Next steps for a B2B team"
-ctatext: "See what AI says about your company"
-ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
+ctatext: "Book a free call about your company"
+ctanote: "We ask AI the questions your buyers ask, and show you who it names."
 updated: "2026-12-26"
 topic: "Business-to-business technology"
 service: "AI Search Marketing for B2B technology companies"

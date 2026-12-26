@@ -26,8 +26,8 @@ faq:
     a: "Yes. The same advertising rules apply to anything you publish. We write drafts, and your firm approves every page."
 next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Correct your profiles on Google and legal directories."], ["/aeo-services/", "We rewrite practice pages so the answer comes first."], ["/citation-analysis/", "Find out which legal directories AI trusts in your area."]]
 next_title: "Next steps for a law firm"
-ctatext: "See what AI says about your firm"
-ctanote: "A free 30-minute call. We ask AI the questions your clients ask."
+ctatext: "Book a free call about your firm"
+ctanote: "We ask AI the questions your clients ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Legal services"
 service: "AI Search Marketing for law firms"

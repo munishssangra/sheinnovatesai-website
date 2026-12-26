@@ -26,8 +26,8 @@ faq:
     a: "Yes, in many countries, including with a product feed. [See costs](/what-does-chatgpt-ads-cost/)."
 next_links: [["/schema-markup-services/", "Labels that show price and stock correctly in Google."], ["/google-ai-mode-seo/", "What Google asks for, including Merchant Center."], ["/what-does-chatgpt-ads-cost/", "Work out a small ad test before your next sale."]]
 next_title: "Next steps for an online shop"
-ctatext: "See what AI says about your shop"
-ctanote: "A free 30-minute call. We ask AI the questions your shoppers ask."
+ctatext: "Book a free call about your shop"
+ctanote: "We ask AI the questions your shoppers ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Electronic commerce"
 service: "AI Search Marketing for online shops"

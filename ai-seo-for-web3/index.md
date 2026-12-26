@@ -25,8 +25,8 @@ faq:
     a: "We don’t write investment advice or price claims. We help you state facts clearly: what it does, who runs it and what the risks are."
 next_links: [["/blog/entity-seo-for-ai-search/", "Write down who you are once, and use it everywhere."], ["/geo-services/", "How we help other websites confirm what you say."], ["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "Strict bot protection? Check that AI can still read you."]]
 next_title: "Next steps for a Web3 project"
-ctatext: "See what AI says about your project"
-ctanote: "A free 30-minute call. We ask AI the questions your users ask."
+ctatext: "Book a free call about your project"
+ctanote: "We ask AI the questions your users ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Web3"
 service: "AI Search Marketing for Web3 projects"

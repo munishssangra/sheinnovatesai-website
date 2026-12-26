@@ -25,8 +25,8 @@ faq:
     a: "You can start free with our [checklist](/ai-seo-checklist/). A Citation Snapshot of 10 questions starts at US$97, which is often enough for one person with one field."
 next_links: [["/blog/entity-seo-for-ai-search/", "Someone shares your name? How to keep the two apart."], ["/blog/which-social-platforms-improve-ai-search-visibility/", "Personal profile or company page on LinkedIn? The numbers."], ["/what-is-geo/", "Six steps to become known for one thing."]]
 next_title: "Next steps for a consultant"
-ctatext: "See what AI says about you"
-ctanote: "A free 30-minute call. We ask AI the questions your clients ask."
+ctatext: "Book a free 30-minute call"
+ctanote: "We ask AI the questions your clients ask, and show you who it names."
 updated: "2026-12-26"
 topic: "Professional services"
 service: "AI Search Marketing for consultants and professional services firms"

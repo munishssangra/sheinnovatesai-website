@@ -26,8 +26,8 @@ faq:
     a: "No. We work with what is public: your website, help pages, reviews and listings."
 next_links: [["/case-studies/", "How a US software company went from zero to 7 of 10 questions."], ["/citation-analysis/", "Find out which review websites AI uses in your category."], ["/how-chatgpt-ranks-brands/", "How a small product can be named next to big ones."]]
 next_title: "Next steps for a SaaS team"
-ctatext: "See what AI says about your product"
-ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
+ctatext: "Book a free call about your product"
+ctanote: "We ask AI the questions your buyers ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Software as a service (SaaS)"
 service: "AI Search Marketing for SaaS and AI product companies"

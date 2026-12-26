@@ -23,8 +23,8 @@ faq:
     a: "Finance ads need approval from OpenAI. We check your category and country before you plan a budget."
 next_links: [["/blog/entity-seo-for-ai-search/", "Test in two minutes if AI has your facts right."], ["/citation-analysis/", "Find the comparison websites that still show an old fee."], ["/how-chatgpt-ads-work/", "Finance ads need approval. See the rules first."]]
 next_title: "Next steps for a fintech brand"
-ctatext: "See what AI says about your brand"
-ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
+ctatext: "Book a free call about your brand"
+ctanote: "We ask AI the questions your buyers ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Financial technology"
 service: "AI Search Marketing for Fintech companies"

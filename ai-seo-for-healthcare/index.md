@@ -28,8 +28,8 @@ faq:
     a: "We structure it and make it easy to read. A qualified person on your side must review every medical fact."
 next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Fix wrong phone numbers, hours and duplicate profiles first."], ["/google-ai-mode-seo/", "How to appear when patients ask Google, not ChatGPT."], ["/how-chatgpt-ads-work/", "Health ads need approval. Read the rules before you plan any."]]
 next_title: "Next steps for a clinic"
-ctatext: "See what AI says about your clinic"
-ctanote: "A free 30-minute call. We ask AI the questions your patients ask."
+ctatext: "Book a free call about your clinic"
+ctanote: "We ask AI the questions your patients ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Healthcare"
 service: "AI Search Marketing for doctors, clinics and health technology companies"

@@ -24,8 +24,8 @@ faq:
     a: "No. Listings disappear when a home is sold. Area guides, buying steps and your sales record stay."
 next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Match your name, address and phone on Google and every portal."], ["/what-is-aeo/", "How to write an area guide that AI can quote."], ["/blog/which-social-platforms-improve-ai-search-visibility/", "YouTube tours or LinkedIn posts? What AI cites more."]]
 next_title: "Next steps for an agent"
-ctatext: "See what AI says about your agency"
-ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
+ctatext: "Book a free call about your agency"
+ctanote: "We ask AI the questions your buyers ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Real estate"
 service: "AI Search Marketing for real estate agents and agencies"
