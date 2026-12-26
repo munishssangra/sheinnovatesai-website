@@ -23,15 +23,17 @@ faq:
 next_links: [["/blog/llm-recommendations-bias-self-promotion/", "Her first paper, turned into five checks for buyers."], ["/geo-vis-framework/", "Her six checks. Try them on your own brand."], ["/case-studies/", "Projects where the method was used."]]
 next_title: "See her work in use"
 updated: "2026-12-26"
+schema_extra: '{"@type":"Book","@id":"https://www.amazon.com/dp/B0HGNWP1NL","name":"AI Citations Are Not Permanent: Citation Volatility, Half-Life, and What Actually Predicts Citation Persistence Across AI Platforms","bookFormat":"https://schema.org/EBook","author":{"@id":"https://sheinnovatesai.com/tandeep-sangra/#person"},"url":"https://www.amazon.com/dp/B0HGNWP1NL"}'
 ---
 
-## Research
+## Research and eBook
 
 - **Visibility ≠ Credibility** Shows how AI can repeat praise that companies wrote about themselves. April 2026. [Read on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6598718)
 - **AI Citations Are Not Permanent** Follows 3.5 million citations and finds that half are gone after about 4.5 weeks. [Read on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7344201)
+- **The same study as an eBook** “AI Citations Are Not Permanent” is also on Kindle, for easier reading. [See it on Amazon](https://www.amazon.com/dp/B0HGNWP1NL)
 {:.cards}
 
-A short version of both is on our [research page](/newsroom/research/).
+A short version of both papers is on our [research page](/newsroom/research/).
 
 ## Methods she created
 
