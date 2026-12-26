@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Free AI SEO checklist: 50 checks for AI visibility"
-description: "A free 50-point checklist to help ChatGPT, Gemini and Google AI find and name your brand. Tick what you have, see your score and know what to fix first."
+title: "AI SEO checklist: 50 free checks for AI visibility"
+description: "A free 50-point AI SEO checklist for ChatGPT, Gemini and Google AI. Tick what you have, see your score and know what to fix first. No sign-up."
 h1: "The 50-point AI visibility checklist"
 crumb: Free checklist
 card: Free 50-point checklist
@@ -22,7 +22,8 @@ faq:
     a: "Yes, it’s free. Please link to this page instead of copying it."
   - q: What did you remove from the old checklist?
     a: "llms.txt, voice markup and review stars added by hand. Newer evidence shows they don’t help, or they break Google’s rules."
-next_links: [/ai-seo-pricing/, /blog/why-your-brand-is-invisible-to-ai/, /ai-visibility-tool/]
+next_links: [["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "Low on section 1? Check if a firewall keeps AI out."], ["/blog/why-your-brand-is-invisible-to-ai/", "Good score, still not named? Look for one of these seven reasons."], ["/ai-seo-pricing/", "Want someone to check it for you? The audit starts at US$247."]]
+next_title: "What to do with your score"
 ---
 
 <p class="score"><span>0</span> of 50 done</p>

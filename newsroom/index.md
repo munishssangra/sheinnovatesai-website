@@ -1,6 +1,6 @@
 ---
-title: "Newsroom: company news, events and facts for the press"
-description: "News, events and company facts from She Innovates AI Private Limited: incorporation, research, talks, press coverage and the details journalists need."
+title: "Newsroom | She Innovates AI Private Limited"
+description: "News, events, recognition and checked company facts from She Innovates AI Private Limited, for journalists, event organisers and partners."
 h1: "News and company facts"
 crumb: Newsroom
 card: Newsroom
@@ -14,7 +14,9 @@ faq:
     a: "Write to [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com). We reply within 24 hours on working days."
   - q: How should the company name be written?
     a: "She Innovates AI Private Limited. The product is Mentikat."
-next_links: [/newsroom/research/, /about/, /tandeep-sangra/]
+next_links: [["/newsroom/research/", "Two papers on AI answers, with findings you can quote."], ["/tandeep-sangra/", "Background, talks and awards of our founder."], ["/about/", "Why the company started and what it does."]]
+next_title: "For your story"
+updated: "2026-12-26"
 ---
 
 ## Latest news
@@ -72,5 +74,6 @@ Both of these carried the university’s press release about the event. The publ
 | Ownership | 51% women-owned |
 | What we do | AI Search Marketing and AI products |
 | Product | Mentikat |
+| Official profiles | [LinkedIn](https://www.linkedin.com/company/she-innovates-ai/), [YouTube](https://www.youtube.com/@sheinnovatesai), [Crunchbase](https://www.crunchbase.com/organization/she-innovates-ai) |
 | Contact | [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com), +91 76966 15666 |
 {:.plain}

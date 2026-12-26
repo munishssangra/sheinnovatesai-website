@@ -1,6 +1,6 @@
 ---
-title: "Women Founders Programme: practical help with AI"
-description: "Practical help for women who run a business: choose useful AI tools, get found in AI search and learn without a technical team. Ask us about the programme."
+title: "Women Founders Programme: AI help for your business"
+description: "Practical AI help for women who run a business: choose useful tools, get found in AI search and save time, without a technical team. See how to join."
 h1: "Practical AI help for women who run a business."
 crumb: For Women Founders
 card: For Women Founders
@@ -20,7 +20,7 @@ faq:
     a: "No. It is for any woman who runs a business, new or established."
   - q: Do you only work with women-led businesses?
     a: "No. Our [services](/services/) and [Mentikat](/ai-visibility-tool/) are for every business. This is one extra programme."
-next_links: [/ai-seo-checklist/, /what-is-aeo/, /about/]
+updated: "2026-12-26"
 ---
 
 ## Why we started it

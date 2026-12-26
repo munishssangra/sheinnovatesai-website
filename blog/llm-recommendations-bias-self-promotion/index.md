@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Can you trust AI recommendations? Self-promotion bias"
-description: "AI often repeats “top 10” lists that companies wrote about themselves. See what our founder’s research found and five checks before you trust a recommendation."
+title: "Can you trust AI recommendations? 5 checks to make"
+description: "AI often repeats “top 10” lists that companies wrote about themselves. See what our founder’s research found and five checks before you hire anyone."
 h1: "Can you trust AI when it recommends a company?"
 crumb: Can you trust AI recommendations?
 card: Can you trust AI when it recommends a company?
@@ -22,7 +22,8 @@ faq:
     a: "Not if it’s fair and open. Say that you’re on the list, explain how you chose, and name the cases where someone else is better."
   - q: Did you remove your own “top agencies in India” list?
     a: "Yes. We had put ourselves on it. It didn’t fit with what this research says, so we took it down."
-next_links: [/newsroom/research/, /citation-analysis/, /how-chatgpt-ranks-brands/]
+next_links: [["/services/", "Six questions to ask any AI search agency, including us."], ["/case-studies/", "What we measured in our own projects, and what we can’t show."], ["/newsroom/research/", "Read the full paper behind this article."]]
+next_title: "If you’re about to hire someone"
 ---
 
 ## What we found

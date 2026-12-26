@@ -1,6 +1,6 @@
 ---
-title: "AI Visibility Audit cost: from US$247 | All prices"
-description: "An AI Visibility Audit costs from US$247 and takes 3 working days. See what you get, plus prices for the Citation Snapshot, schema setup, projects and monthly plans."
+title: "AI Visibility Audit cost: from US$247, all prices"
+description: "An AI Visibility Audit costs from US$247 and takes 3 working days. See what’s included, what changes the price and what projects and monthly plans cost."
 h1: Find out where you stand.
 crumb: Audit and prices
 card: AI Visibility Audit and prices
@@ -12,7 +12,7 @@ lede: "Our team asks AI the questions your buyers ask, checks your website, and 
 cta: audit
 ctanote: "If you continue with us, the price comes off your next project."
 pic: audit
-proof: true
+proof: [["4 projects", "with the problem, the work and the result", "/case-studies/"], ["1 verified review", "on Upwork, and how to ask for a client reference", "/testimonials/"], ["2 papers", "on AI citations by the person who leads the work", "/newsroom/research/"]]
 service: AI Visibility Audit
 price: 247
 tldr: "An AI Visibility Audit costs from US$247. You get 20 buyer questions checked in ChatGPT, Gemini and Google AI, a competitor comparison, a website check, a 90-day plan and a one-hour call. It takes 3 working days."
@@ -24,13 +24,18 @@ faq:
     a: "US$247 covers 20 questions and a website of up to 50 pages. Bigger websites, more questions or more than one country cost more. You get the price before we start."
   - q: Should I choose the audit or Mentikat?
     a: "Choose the audit if you want our team to check once and give you a plan. Choose [Mentikat](/ai-visibility-tool/) if you want to keep checking yourself. Not sure? Start with the audit."
+  - q: Can our own team carry out the plan?
+    a: "Yes. The report is written so your writer or developer can use it without us: what to change, where, why and in which order. In the one-hour call we go through it with the people who will do the work."
   - q: Do I get my money back if I continue?
     a: "The full audit price comes off your next project or monthly plan with us."
   - q: What if I’m not happy with the work?
     a: "Projects run in stages and you approve each one. If something doesn’t match what we agreed, we fix it at no extra cost. Refunds are decided case by case."
   - q: Do prices include tax?
     a: "Prices are in US dollars, before any tax that applies to you."
-next_links: [/case-studies/, /ai-visibility-tool/, /ai-seo-checklist/]
+next_links: [["/ai-seo-checklist/", "50 checks you can do yourself today, free."], ["/ai-visibility-tool/", "Try the tool free for 7 days, no card."], ["/contact/", "A free 30-minute call. You leave with three things to fix."]]
+next_title: "Not ready to pay yet?"
+proof_title: "Check our work before you book"
+updated: "2026-12-26"
 ---
 
 ## What’s in the audit
@@ -49,6 +54,16 @@ next_links: [/case-studies/, /ai-visibility-tool/, /ai-seo-checklist/]
 {:.steps}
 
 The plan is yours. Use it with us, your own team or another partner.
+
+## What changes the price?
+
+| | US$247 covers | What costs more |
+|---|---|---|
+| Questions | 20 buyer questions | More products or more kinds of buyer |
+| Website | Up to 50 pages | Bigger websites take longer to check |
+| Countries | One | AI can give different answers in each country |
+
+**How does that compare?** Prices vary a lot, because “audit” can mean very different things. One [price comparison from late 2026](https://www.gtm8020.com/blog/geo-audit-cost.md), written by an agency, lists automatic scans at US$99 to US$499, consultants at US$1,500 to US$5,000 and agency projects at US$5,000 and up. Before you compare prices, ask how many questions are checked, by whom, and whether you get a plan or only a score.
 
 ## All prices
 

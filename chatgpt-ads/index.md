@@ -1,6 +1,6 @@
 ---
-title: "ChatGPT Ads: setup, management and measurement"
-description: "We plan, set up and manage ChatGPT Ads in your own account. One audience first, a sensible test budget and weekly reviews. See who sees the ads and what they cost."
+title: "ChatGPT Ads agency: setup, management and measurement"
+description: "We set up and manage ChatGPT Ads in your own account: one audience, a small test budget and weekly reviews. See who sees the ads and what they cost."
 h1: Show up while they choose.
 crumb: ChatGPT Ads
 card: ChatGPT Ads management
@@ -12,13 +12,14 @@ lede: "A ChatGPT Ad puts your brand below the answer while your buyer is still d
 cta: ads
 ctanote: The account and the billing stay in your name.
 pic: ads
-proof: true
 service: ChatGPT Ads management
 tldr: "ChatGPT Ads appear below an answer, marked as sponsored. The standard US minimum is US$25 a day. We start with one audience and one problem, so you learn what works before you spend more."
 redirect_from: [/chatgpt-ads-agency/]
 faq:
   - q: How much do ChatGPT Ads cost?
     a: "The standard US minimum is US$25 a day. What you pay per click or view depends on your goal and competition. [See the cost guide](/what-does-chatgpt-ads-cost/)."
+  - q: What do you charge to manage the ads?
+    a: "We quote after a short call, because it depends on how many audiences and countries you want. Our fee is separate from the ad budget, which you pay directly to OpenAI."
   - q: Who sees ChatGPT Ads?
     a: "Adults on the Free and Go plans, and people using ChatGPT without signing in. People on Plus, Pro, Business, Enterprise and Edu don’t see ads."
   - q: Do ads make ChatGPT recommend my brand?
@@ -29,7 +30,9 @@ faq:
     a: "It depends on your country and what you sell. Health and finance ads need approval, and alcohol, gambling, tobacco and political ads aren’t allowed. We check this before you spend anything."
   - q: Do I need a special landing page?
     a: "You need a real page about the problem in the ad. Your homepage is usually too general. A simple page is enough to start."
-next_links: [/what-does-chatgpt-ads-cost/, /how-chatgpt-ads-work/, /blog/chatgpt-ads-101/]
+next_links: [["/what-does-chatgpt-ads-cost/", "The daily minimum, reported click prices and a sample test budget."], ["/how-chatgpt-ads-work/", "Who sees the ads, how one is picked and what isn’t allowed."], ["/blog/chatgpt-ads-101/", "Want to run it yourself? Seven steps, with an example ad."]]
+next_title: "Plan your budget first"
+updated: "2026-12-26"
 ---
 
 ## What we do for you
@@ -48,6 +51,18 @@ next_links: [/what-does-chatgpt-ads-cost/, /how-chatgpt-ads-work/, /blog/chatgpt
 | You have a clear offer and a page that explains it | You’re still working out who you sell to |
 | One sale is worth more than several clicks | Your margin can’t cover a few weeks of testing |
 | Your buyers use the free version of ChatGPT | Your buyers all use a paid company plan, which shows no ads |
+
+## Run it yourself or hire us?
+
+| Do it yourself if | Hire us if |
+|---|---|
+| You already run ads and have a few hours a week | Nobody has time for a weekly review |
+| You have one offer and one page for it | You don’t know which audience to try first |
+| Your tracking works | Clicks come in, but enquiries don’t |
+
+If you go alone, our [beginner’s guide](/blog/chatgpt-ads-101/) has the seven steps.
+
+**Who runs your ads.** Tandeep and Munish Sangra, our two directors. Together they have more than 16 years of experience in performance marketing, across Google Ads, Meta and LinkedIn. ChatGPT Ads are new for everyone, so we start small and let your own numbers decide.
 
 ## How the first campaign runs
 

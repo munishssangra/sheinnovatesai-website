@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "ChatGPT Ads for beginners: your first campaign in 7 steps"
-description: "Planning your first ChatGPT Ads campaign? Follow seven steps: check the rules, choose one audience, write the ad, set a test budget and decide when to stop."
+title: "ChatGPT Ads for beginners: your first campaign"
+description: "Plan your first ChatGPT Ads campaign in seven steps: check the rules, choose one audience, write the ad, set a test budget and decide when to stop."
 h1: "Your first ChatGPT Ads campaign, step by step"
 crumb: First ChatGPT Ads campaign
 card: "Your first ChatGPT Ads campaign, step by step"
@@ -21,7 +21,8 @@ faq:
     a: "Not directly. Google Ads starts with keywords. ChatGPT Ads start with a conversation. Your best headlines and pages can still be a good base."
   - q: What if I get clicks but no enquiries?
     a: "Look at the page first. Does it continue the same topic as the ad? Is the next step obvious? Change one thing at a time."
-next_links: [/what-does-chatgpt-ads-cost/, /how-chatgpt-ads-work/, /chatgpt-ads/]
+next_links: [["/what-does-chatgpt-ads-cost/", "The minimum in your currency and how to size a test."], ["/how-chatgpt-ads-work/", "Allowed countries and topics, and how ads are chosen."], ["/chatgpt-ads/", "No time to run it? We manage it in your account."]]
+next_title: "Check these before you launch"
 ---
 
 ## Before you start

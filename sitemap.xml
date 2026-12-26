@@ -3,6 +3,6 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>{{ site.url }}/</loc><lastmod>2026-12-25</lastmod></url>
-{% for g in site.data.map %}{% for u in g.urls %}<url><loc>{{ site.url }}{{ u }}</loc><lastmod>2026-12-25</lastmod></url>
-{% endfor %}{% endfor %}</urlset>
+<url><loc>{{ site.url }}/</loc><lastmod>{% for p in site.pages %}{% if p.layout == 'home' %}{{ p.updated }}{% break %}{% endif %}{% endfor %}</lastmod></url>
+{% for g in site.data.map %}{% for u in g.urls %}{% for p in site.pages %}{% assign pu = p.url | replace: 'index.html', '' %}{% if pu == u %}<url><loc>{{ site.url }}{{ u }}</loc><lastmod>{{ p.updated }}</lastmod></url>
+{% break %}{% endif %}{% endfor %}{% endfor %}{% endfor %}</urlset>

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "AI search glossary: 24 terms in plain English"
-description: "AEO, GEO, LLM, citation, fan-out, schema, AI Overviews and more. 24 AI search terms explained in one or two plain sentences each, with links to learn more."
+title: "AI search glossary: AEO, GEO, LLM and 21 more terms"
+description: "AEO, GEO, LLM, citation, query fan-out, schema and more: 24 AI search terms, each explained in one or two plain sentences, with links to full guides."
 h1: "AI search terms in plain English"
 crumb: Glossary
 card: "Glossary: 24 AI search terms"
@@ -16,7 +16,9 @@ faq:
     a: "Mention, citation and recommendation. They describe the three things AI can do with your brand, and people often mix them up."
   - q: Is AI search the same as voice search?
     a: "No. Voice search is how you ask. AI search is how the answer is made."
-next_links: [/what-is-llm-optimization/, /aeo-vs-geo-vs-ai-seo/, /ai-seo-checklist/]
+next_links: [["/aeo-vs-geo-vs-ai-seo/", "The three terms people mix up most, side by side."], ["/how-chatgpt-ranks-brands/", "How mentions and citations turn into a recommendation."]]
+next_title: "Know the words? See them at work"
+terms: true
 ---
 
 ## The names for the work

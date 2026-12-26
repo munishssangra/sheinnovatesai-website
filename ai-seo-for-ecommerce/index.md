@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for online shops: be the product AI suggests"
-description: "Shoppers ask AI what to buy before they open a shop. See how online shops can show up with clear product facts, real reviews and correct prices and stock."
+title: "AI SEO for ecommerce: be the product AI suggests"
+description: "Shoppers ask AI what to buy before they open a shop. See how online shops get suggested, with clear product facts, reviews and correct prices."
 h1: Be the product AI suggests.
 crumb: Online shops
 card: Online shops
@@ -24,7 +24,14 @@ faq:
     a: "It helps shops show prices and stock correctly in Google. The words on the page still have to answer the shopper’s question. [Schema guide](/blog/schema-markup-for-ai-citations/)."
   - q: Can I advertise products in ChatGPT?
     a: "Yes, in many countries, including with a product feed. [See costs](/what-does-chatgpt-ads-cost/)."
-next_links: [/what-does-chatgpt-ads-cost/, /google-ai-mode-seo/, /schema-markup-services/]
+next_links: [["/schema-markup-services/", "Labels that show price and stock correctly in Google."], ["/google-ai-mode-seo/", "What Google asks for, including Merchant Center."], ["/what-does-chatgpt-ads-cost/", "Work out a small ad test before your next sale."]]
+next_title: "Next steps for an online shop"
+ctatext: "See what AI says about your shop"
+ctanote: "A free 30-minute call. We ask AI the questions your shoppers ask."
+updated: "2026-12-26"
+topic: "Electronic commerce"
+service: "AI Search Marketing for online shops"
+audience: "Online shops"
 ---
 
 ## How a shopper’s question becomes a product

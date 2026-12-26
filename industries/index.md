@@ -1,6 +1,6 @@
 ---
-title: "Which industries benefit most from AI search visibility?"
-description: "AI search matters most where buyers compare, ask questions and check trust before they choose. See the nine industries we focus on and what buyers ask AI in each."
+title: "AI SEO by industry: who benefits most from AI search"
+description: "See what buyers ask AI in nine industries, from SaaS and healthcare to law and real estate, and four signs that AI search is worth your time."
 h1: What do your buyers ask AI?
 crumb: Industries
 card: Industries we focus on
@@ -9,7 +9,7 @@ eyebrow: Industries
 tint: "#B9F1E6"
 lede: "AI search doesn’t matter equally to everyone. It matters most when people compare options, ask questions and check trust before they choose."
 cta: call
-proof: true
+proof: [["SaaS, US", "Cited in Perplexity for 7 of 10 chosen questions after eight weeks", "/case-studies/"], ["B2B tech, UK", "Named in Perplexity for 4 of 5 types of buyer questions after seven weeks", "/case-studies/"], ["AI product, Canada", "Named by ChatGPT in its chosen comparisons after nine weeks", "/case-studies/"]]
 tldr: "We focus on nine industries where a wrong choice is expensive, so buyers ask a lot of questions first. If yours isn’t here, use the four signs below to see if AI search is worth your time."
 redirect_from: [/ai-seo-for-edtech/]
 faq:
@@ -19,7 +19,15 @@ faq:
     a: "It can be, if people compare before they choose, as they do with clinics, lawyers and estate agents. Start with your Google Business Profile and [correct listings](/blog/ai-local-citation-cleanup-nap-correction/)."
   - q: Do you work outside India?
     a: "Yes. We have worked with clients in the US, UK, Australia, Canada, Singapore and France."
-next_links: [/services/, /case-studies/, /how-chatgpt-ranks-brands/]
+next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Clinics, law firms and estate agents: AI takes your address, hours and reviews from listings. Fix those first."], ["/citation-analysis/", "Software and B2B: find the review websites and vendor lists AI uses in your category."], ["/blog/entity-seo-for-ai-search/", "Fintech, Web3 and consultants: make sure AI has your facts right before anything else."], ["/what-does-chatgpt-ads-cost/", "Online shops: see what a small ChatGPT Ads test costs before your next busy season."]]
+next_title: "Where to start in your industry"
+proof_title: "What changed for clients in these industries"
+ctatext: "Ask about your industry"
+ctanote: "A free 30-minute call. If AI search isn’t worth it for you yet, we’ll say so."
+updated: "2026-12-26"
+webpage: CollectionPage
+lists: [/ai-seo-for-saas/, /ai-seo-for-b2b-tech/, /ai-seo-for-web3/, /ai-seo-for-healthcare/, /ai-seo-for-law-firms/, /ai-seo-for-fintech/, /ai-seo-for-consultants/, /ai-seo-for-real-estate/, /ai-seo-for-ecommerce/]
+proof_note: "Every business is different, so your result will be too."
 ---
 
 ## Is it worth it for you?

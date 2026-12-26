@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Why AI doesn’t mention your brand: 7 reasons and fixes"
-description: "Seven common reasons ChatGPT, Gemini and Google AI leave your brand out, how to check each one yourself in minutes, and what to fix first."
+title: "Why AI doesn’t mention your brand: 7 reasons, 7 fixes"
+description: "Seven reasons ChatGPT, Gemini and Google AI leave your brand out, a quick test for each one and what to fix first. Includes a five-day plan."
 h1: "Why doesn’t AI mention your brand?"
 crumb: Why AI doesn’t mention your brand
 card: Why doesn’t AI mention your brand?
@@ -22,7 +22,8 @@ faq:
     a: "Answers are written fresh each time and sources change. Look at a month of answers, not one."
   - q: Can too much self-promotion hurt?
     a: "It can. Pages that call you the best without proof give AI nothing to use, and readers don’t trust them either."
-next_links: [/blog/geo-problem-firewall-cloudflare-ai-crawlers/, /ai-seo-checklist/, /how-chatgpt-ranks-brands/]
+next_links: [["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "AI can’t open your pages: check your firewall."], ["/blog/entity-seo-for-ai-search/", "AI gets you wrong: fix your facts at the source."], ["/what-is-aeo/", "AI finds no answer: put it in the first two lines."]]
+next_title: "Found your reason?"
 ---
 
 ## Find your reason

@@ -5,6 +5,7 @@ h1: "Site map"
 crumb: Site map
 tint: "#F3F4FC"
 noindex: true
+updated: "2026-12-26"
 ---
 {% for g in site.data.map %}
 ## {{ g.name }}

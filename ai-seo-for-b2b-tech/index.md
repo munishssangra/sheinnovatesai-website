@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for B2B tech: be on the vendor list"
-description: "Buying teams ask AI for vendor lists long before they talk to sales. See how B2B technology companies can appear, what proof AI needs and what to fix first."
+title: "AI SEO for B2B tech companies: get on the vendor list"
+description: "Buying teams ask AI for vendors before they talk to sales. See the pages each buyer needs, why good vendors get left out and a result from the UK."
 h1: Be on the list before sales gets a call.
 crumb: B2B technology
 card: B2B technology
@@ -21,7 +21,16 @@ faq:
     a: "Put the main points on a normal web page and keep the form for the full document. AI can’t fill in a form."
   - q: Is this different from SEO for B2B?
     a: "It builds on it. The new part is the questions: longer, more specific and often about risk. [Compare the two](/ai-seo-vs-traditional-seo/)."
-next_links: [/case-studies/, /ai-seo-for-saas/, /citation-analysis/]
+  - q: How long before we appear in vendor lists?
+    a: "Nobody can give you a date. In our UK project the first clear change came after seven weeks. Review profiles and other people’s lists usually take longer than your own pages."
+next_links: [["/case-studies/", "The full UK project: the problem, the work, seven weeks."], ["/citation-analysis/", "See which analyst pages and directories AI uses in your field."], ["/llm-content-strategy/", "Turn locked PDFs into pages AI can read and quote."]]
+next_title: "Next steps for a B2B team"
+ctatext: "See what AI says about your company"
+ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
+updated: "2026-12-26"
+topic: "Business-to-business technology"
+service: "AI Search Marketing for B2B technology companies"
+audience: "B2B technology companies"
 ---
 
 ## One purchase, four people asking AI

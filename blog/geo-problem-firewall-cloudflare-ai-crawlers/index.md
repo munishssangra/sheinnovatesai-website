@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Is Cloudflare blocking AI crawlers from your website?"
-description: "Cloudflare and other firewalls can block AI crawlers without you knowing. See how to check in five minutes, which crawlers to allow and what changed in 2026."
+title: "Is Cloudflare blocking AI crawlers on your website?"
+description: "Cloudflare and other firewalls can block AI crawlers without you knowing. Check yours in five minutes and see which crawlers to allow in 2026."
 h1: "Is your firewall hiding you from AI?"
 crumb: Is your firewall hiding you from AI?
 card: Is your firewall hiding you from AI?
@@ -11,7 +11,7 @@ eyebrow: Fix it
 parent: [Guides, /blog/]
 tint: "#FFD0A8"
 published_on: "2026-09-06"
-updated: "2026-12-25"
+updated: "2026-12-26"
 box: audit
 tldr: "Your website can look fine to you and be closed to AI. Cloudflare has blocked AI crawlers by default on new websites since July 2025. Check your firewall first, before you rewrite a single page."
 faq:
@@ -23,7 +23,8 @@ faq:
     a: "It’s your choice. To appear in AI answers, allow the search crawlers. Training crawlers are a separate decision."
   - q: What is a 403 error?
     a: "It means the server refused to open the page. It doesn’t tell you which part refused: your hosting, your firewall or your website itself."
-next_links: [/how-chatgpt-ranks-brands/, /blog/why-your-brand-is-invisible-to-ai/, /ai-seo-checklist/]
+next_links: [["/ai-seo-checklist/", "The other nine access checks, and 40 more."], ["/blog/why-your-brand-is-invisible-to-ai/", "Still not named? Six more reasons to rule out."], ["/what-is-aeo/", "Make sure crawlers find a clear answer when they arrive."]]
+next_title: "Door open? Next"
 ---
 
 ## Why does this happen?
@@ -46,6 +47,7 @@ In [July 2025](https://www.cloudflare.com/press/press-releases/2025/cloudflare-j
 | Crawler | From | If you block it |
 |---|---|---|
 | OAI-SearchBot | OpenAI | You don’t appear in ChatGPT search answers |
+| OAI-AdsBot | OpenAI | OpenAI can’t check the page behind your ChatGPT Ad |
 | PerplexityBot | Perplexity | Perplexity may not use your pages |
 | Googlebot | Google | You disappear from Google Search and its AI answers |
 | Bingbot | Microsoft | You disappear from Bing and Copilot |

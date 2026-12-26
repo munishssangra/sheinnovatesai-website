@@ -1,6 +1,6 @@
 ---
-title: "Mentikat, our AI Visibility Tool: track what AI says about you"
-description: "Mentikat asks ChatGPT, Gemini and Google AI your buyers’ questions and shows who gets named, which websites AI trusts and what to fix. Free for 7 days, no card."
+title: "Mentikat, an AI visibility tool: see who AI names"
+description: "Mentikat asks ChatGPT, Gemini and Google AI your buyers’ questions, then shows who gets named, which websites AI cites and what to fix. Free for 7 days."
 h1: Keep track of where you stand.
 crumb: AI Visibility Tool
 card: AI Visibility Tool
@@ -24,11 +24,15 @@ faq:
     a: "You can, and it’s a good start. But answers change each time, and they can depend on your past chats. Mentikat asks the same questions regularly and keeps every answer, so you see the pattern."
   - q: What does Mentikat cost?
     a: "Plans are US$25, US$99 and US$249 a month. You can try it free for 7 days without a card."
+  - q: How does Mentikat compare with Peec AI, Otterly AI and Profound?
+    a: "We make Mentikat, so check for yourself: here is a [side-by-side table](https://mentikat.ai/compare). Look at three things: which AI tools each one checks, how often, and how many questions your plan includes."
   - q: Will Mentikat improve my visibility on its own?
     a: "No. It shows where you stand and suggests what to fix. You make the changes, or [our team](/services/) does."
   - q: Do I need the audit if I use Mentikat?
     a: "Not always. If you’re happy to read the results and act on them, start with Mentikat. If you’d like experts to find the causes and write a plan, take the [audit](/ai-seo-pricing/)."
-next_links: [/ai-seo-pricing/, /blog/ai-search-visibility-metrics-kpis/, /citation-analysis/]
+next_links: [["/blog/ai-search-visibility-metrics-kpis/", "The five numbers to watch, and the ones that mislead."], ["/citation-analysis/", "How to act on the list of websites AI trusts."], ["/blog/why-your-brand-is-invisible-to-ai/", "Not named at all? Seven reasons and the fix for each."]]
+next_title: "Get more from your results"
+updated: "2026-12-26"
 ---
 
 ## Does AI name you?

@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for fintech: facts AI can check"
-description: "People ask AI about fees, licences and safety before they trust a fintech brand. See what to publish so AI describes you correctly, and what to fix first."
+title: "AI SEO for fintech: fees and licences AI can check"
+description: "People ask AI about fees, licences and safety before they trust a fintech brand. See what to publish, how to correct old fees and what to fix first."
 h1: Make your facts easy to check.
 crumb: Fintech
 card: Fintech
@@ -21,7 +21,14 @@ faq:
     a: "The work uses facts you already publish. Your compliance team approves every change before it goes live."
   - q: Can fintech brands run ChatGPT Ads?
     a: "Finance ads need approval from OpenAI. We check your category and country before you plan a budget."
-next_links: [/ai-seo-for-web3/, /ai-seo-for-b2b-tech/, /citation-analysis/]
+next_links: [["/blog/entity-seo-for-ai-search/", "Test in two minutes if AI has your facts right."], ["/citation-analysis/", "Find the comparison websites that still show an old fee."], ["/how-chatgpt-ads-work/", "Finance ads need approval. See the rules first."]]
+next_title: "Next steps for a fintech brand"
+ctatext: "See what AI says about your brand"
+ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
+updated: "2026-12-26"
+topic: "Financial technology"
+service: "AI Search Marketing for Fintech companies"
+audience: "Fintech companies"
 ---
 
 ## What people check before they trust you

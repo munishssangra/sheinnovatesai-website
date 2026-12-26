@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for consultants and professional services"
-description: "Clients ask AI who to hire before they ask their network. See how consultants, agencies and advisers can be named, and what to publish so AI knows your field."
+description: "Clients ask AI who to hire before they ask their network. See how consultants and advisers get named, what to publish and which question to win first."
 h1: Be the expert AI recommends.
 crumb: Consultants and professional services
 card: Consultants and professional services
@@ -21,7 +21,16 @@ faq:
     a: "Write one page that answers the question clients ask on every first call. Use a real example without names. That one page is worth more than ten general posts."
   - q: Do I need Wikipedia?
     a: "No, and most people don’t meet its rules. A complete LinkedIn profile, a clear website and a few mentions in your industry are enough to start."
-next_links: [/blog/entity-seo-for-ai-search/, /ai-seo-for-law-firms/, /geo-services/]
+  - q: What does it cost for a one-person business?
+    a: "You can start free with our [checklist](/ai-seo-checklist/). A Citation Snapshot of 10 questions starts at US$97, which is often enough for one person with one field."
+next_links: [["/blog/entity-seo-for-ai-search/", "Someone shares your name? How to keep the two apart."], ["/blog/which-social-platforms-improve-ai-search-visibility/", "Personal profile or company page on LinkedIn? The numbers."], ["/what-is-geo/", "Six steps to become known for one thing."]]
+next_title: "Next steps for a consultant"
+ctatext: "See what AI says about you"
+ctanote: "A free 30-minute call. We ask AI the questions your clients ask."
+updated: "2026-12-26"
+topic: "Professional services"
+service: "AI Search Marketing for consultants and professional services firms"
+audience: "Consultants and professional services firms"
 ---
 
 ## Why good experts get missed

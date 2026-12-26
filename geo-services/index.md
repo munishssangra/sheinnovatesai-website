@@ -1,6 +1,6 @@
 ---
 title: "GEO services: become a brand AI trusts and names"
-description: "GEO (Generative Engine Optimization) helps ChatGPT, Gemini and Google AI understand your brand and trust it, through entity clarity, authority content and mentions."
+description: "GEO services that help ChatGPT, Gemini and Google AI understand and trust your brand, through entity clarity, authority content and real mentions."
 h1: Be a brand AI trusts.
 crumb: GEO
 card: GEO services
@@ -11,7 +11,7 @@ tint: "#FFC4DE"
 lede: "Before AI names a brand, it needs to know who you are and see that others vouch for you. We work on both."
 cta: call
 pic: geo
-proof: true
+proof: [["4 of 5 question types", "where Perplexity now names a UK B2B company, seven weeks after we fixed its facts and review profiles", "/case-studies/"], ["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks, five gaps fixed", "/case-studies/"], ["Our own research", "shows why self-made “best of” lists are a weak base, so we earn real mentions", "/newsroom/research/"]]
 service: Generative Engine Optimization (GEO)
 tldr: "GEO is the work of making your whole brand easy for AI to understand and trust, on your website and on others. It has three parts: entity clarity, authority content and mentions on other websites."
 faq:
@@ -25,7 +25,13 @@ faq:
     a: "With the [GEO-VIS framework](/geo-vis-framework/): six simple checks on whether AI mentions you, cites you, describes you well and names you when people are ready to buy."
   - q: How much does GEO cost?
     a: "A one-time project starts at US$1,200 and a monthly plan at US$697. We suggest the [audit](/ai-seo-pricing/) first, so you know which part needs work."
-next_links: [/what-is-geo/, /blog/entity-seo-for-ai-search/, /citation-analysis/]
+next_links: [["/what-is-geo/", "What GEO means, what the research says and six steps to start."], ["/blog/entity-seo-for-ai-search/", "Take the two-minute test, and see how to fix wrong facts."], ["/citation-analysis/", "See which websites need to mention you, before you chase any."]]
+next_title: "Before you decide on GEO"
+proof_title: "What GEO work has changed so far"
+ctatext: "Check your brand on a free call"
+ctanote: "30 minutes. We ask AI about you and show you what it says."
+updated: "2026-12-26"
+proof_note: "Every business is different, so your result will be too."
 ---
 
 ## What GEO covers

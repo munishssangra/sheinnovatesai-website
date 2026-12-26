@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for Web3: show AI you can be trusted"
-description: "Investors and users ask AI if a Web3 project is safe before they join. See what AI looks for, a real Google AI Mode answer and what your project should publish."
+title: "AI SEO for Web3: show AI your project can be trusted"
+description: "Users ask AI if a Web3 project is safe before they join. See a real Google AI Mode answer, what AI looks for and what your project should publish."
 h1: Show AI you can be trusted.
 crumb: Web3
 card: Web3
@@ -23,7 +23,14 @@ faq:
     a: "Finance and crypto ads face extra rules and may need approval. Check OpenAI’s current ad policy before you plan a budget. [We can check with you](/chatgpt-ads/)."
   - q: How do you handle price or token questions?
     a: "We don’t write investment advice or price claims. We help you state facts clearly: what it does, who runs it and what the risks are."
-next_links: [/ai-seo-for-fintech/, /blog/entity-seo-for-ai-search/, /geo-services/]
+next_links: [["/blog/entity-seo-for-ai-search/", "Write down who you are once, and use it everywhere."], ["/geo-services/", "How we help other websites confirm what you say."], ["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "Strict bot protection? Check that AI can still read you."]]
+next_title: "Next steps for a Web3 project"
+ctatext: "See what AI says about your project"
+ctanote: "A free 30-minute call. We ask AI the questions your users ask."
+updated: "2026-12-26"
+topic: "Web3"
+service: "AI Search Marketing for Web3 projects"
+audience: "Web3 projects"
 ---
 
 ## What Google AI said when we asked

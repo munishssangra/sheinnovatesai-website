@@ -1,6 +1,6 @@
 ---
 title: "Tandeep Sangra, founder of She Innovates AI Private Limited"
-description: "Tandeep Sangra founded She Innovates AI Private Limited and has published two papers on how brands appear in AI answers. See her research, talks and certificates."
+description: "Tandeep Sangra is the founder of She Innovates AI Private Limited. See her two papers on AI citations, her talks, awards, experience and certificates."
 h1: "Tandeep Sangra"
 crumb: Tandeep Sangra
 card: Tandeep Sangra
@@ -12,7 +12,6 @@ webpage: ProfilePage
 photo: /assets/img/tandeep-sangra.jpg
 photo_alt: "Tandeep Sangra, founder of She Innovates AI Private Limited"
 lede: "Director and Founder of She Innovates AI Private Limited. She studies how AI tools choose the brands they name, and helps companies use what she finds."
-cta: call
 redirect_from: [/blog/tandeep-sangra-ai-seo-expert/]
 faq:
   - q: What does Tandeep Sangra specialise in?
@@ -21,7 +20,9 @@ faq:
     a: "No. Both papers are published on SSRN as working papers, free to read."
   - q: Can I invite her to speak?
     a: "Yes. Write to [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com) with the date, place and audience."
-next_links: [/newsroom/research/, /citation-outcome-engineering/, /about/]
+next_links: [["/blog/llm-recommendations-bias-self-promotion/", "Her first paper, turned into five checks for buyers."], ["/geo-vis-framework/", "Her six checks. Try them on your own brand."], ["/case-studies/", "Projects where the method was used."]]
+next_title: "See her work in use"
+updated: "2026-12-26"
 ---
 
 ## Research

@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "How Perplexity cites sources, and how to become one"
-description: "Perplexity searches the web for each question and shows numbered sources. See what it tends to cite, how to check your own pages and what to change first."
+title: "How Perplexity cites sources, and how to be one"
+description: "Perplexity searches the web for each question and shows numbered sources. See what it tends to cite, how to check your pages and what to change first."
 h1: How does Perplexity choose its sources?
 crumb: How Perplexity cites sources
 card: How Perplexity cites sources
@@ -22,7 +22,8 @@ faq:
     a: "Often faster than others, because it searches the web for each question. There is no fixed time."
   - q: Does Mentikat check Perplexity?
     a: "Not at the moment. It checks ChatGPT, Gemini, Google AI Overviews and Google AI Mode."
-next_links: [/citation-analysis/, /how-chatgpt-ranks-brands/, /blog/geo-problem-firewall-cloudflare-ai-crawlers/]
+next_links: [["/citation-analysis/", "Turn a list of sources into a list of actions."], ["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "Check that PerplexityBot can open your pages."], ["/how-chatgpt-ranks-brands/", "How ChatGPT differs, and where the same work helps."]]
+next_title: "What to do with the sources you find"
 ---
 
 ## What happens when someone asks a question?

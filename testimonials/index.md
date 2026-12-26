@@ -1,6 +1,6 @@
 ---
 title: "Client reviews of She Innovates AI Private Limited"
-description: "What clients say about working with She Innovates AI Private Limited, which review you can verify, and how to ask for a reference before you decide."
+description: "What clients say about working with She Innovates AI Private Limited, which review you can verify yourself and how to ask for a client reference."
 h1: "What clients say."
 crumb: Client reviews
 card: Client reviews
@@ -8,13 +8,15 @@ blurb: "What clients say, and how to ask for a reference."
 eyebrow: Client reviews
 parent: [About Us, /about/]
 tint: "#FFE58A"
-cta: call
+cta: ref
 faq:
   - q: Are these reviews real?
     a: "Yes. The first one is on Upwork, which checks that the client paid for the work. The other clients asked us not to show their names, so you can’t check those here. Ask us for a reference instead."
   - q: Can I speak to a client?
     a: "Ask us on the call. We’ll check with a client first, and connect you if they agree."
-next_links: [/case-studies/, /about/, /ai-seo-pricing/]
+next_links: [["/case-studies/", "The same projects, with what we did and what we measured."], ["/ai-seo-pricing/", "What the first step costs and what you get for it."]]
+next_title: "The work behind these words"
+updated: "2026-12-26"
 ---
 
 ## Verified on Upwork

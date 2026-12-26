@@ -1,6 +1,6 @@
 ---
-title: "Citation analysis: see which websites AI trusts on your topic"
-description: "AI leans on certain websites when it answers a buyer. Citation analysis shows which ones, who they name and where your brand is missing. Part of our US$247 audit."
+title: "Citation analysis: which websites AI cites on your topic"
+description: "See which websites ChatGPT, Gemini and Google AI cite for your buyers’ questions, which competitors they name and where you’re missing. From US$97."
 h1: Know who gets named instead.
 crumb: Citation analysis
 card: Citation analysis
@@ -11,7 +11,7 @@ tint: "#FFD0A8"
 lede: "AI answers are built from other people’s pages. We show you which pages, which competitors they name, and where you’re missing."
 cta: audit
 pic: citations
-proof: true
+proof: [["3.5 million citations", "studied by our founder across five AI tools", "/newsroom/research/"], ["About 4.5 weeks", "is how long it took for half of them to disappear", "/newsroom/research/"], ["Who wrote the source", "matters too. Our other paper shows how companies praise themselves into AI answers", "/blog/llm-recommendations-bias-self-promotion/"]]
 service: AI citation analysis
 price: 97
 tldr: "A citation is a website AI shows as its source. Citation analysis lists the sources AI uses for your buyers’ questions, so you know where to appear and what to fix."
@@ -26,7 +26,10 @@ faq:
     a: "At least every few months. In our founder’s study of 3.5 million citations, half were gone after about [4.5 weeks](/newsroom/research/). To watch it all the time, use [Mentikat](/ai-visibility-tool/)."
   - q: Which AI tools do you check?
     a: "ChatGPT, Gemini, Google AI Overviews and Google AI Mode."
-next_links: [/citation-outcome-engineering/, /ai-visibility-tool/, /how-perplexity-cites-sources/]
+next_links: [["/citation-outcome-engineering/", "We fix the gaps with you, then ask AI the same questions again."], ["/ai-visibility-tool/", "Watch the same sources yourself, from US$25 a month."], ["/blog/which-social-platforms-improve-ai-search-visibility/", "Reddit, YouTube or LinkedIn on your list? How to choose one."]]
+next_title: "Once you have the list of sources"
+proof_title: "The research behind this service"
+updated: "2026-12-26"
 ---
 
 ## What you find out

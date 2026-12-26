@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for real estate agents: be the first name buyers hear"
-description: "Most US buyers hire the first agent they speak to, and more of them now ask AI first. See how agents and agencies can be named, and what to fix first."
+title: "AI SEO for real estate agents: be the first name"
+description: "Most US buyers hire the first agent they speak to, and more now ask AI first. See how agents get named, which pages to write and what to fix first."
 h1: Be the first agent they speak to.
 crumb: Real estate
 card: Real estate
@@ -22,7 +22,14 @@ faq:
     a: "They win for listings. They’re weaker on local advice, such as which streets flood or how a local tax works. That’s where an agent can be the best source."
   - q: Is a listings page enough?
     a: "No. Listings disappear when a home is sold. Area guides, buying steps and your sales record stay."
-next_links: [/blog/ai-local-citation-cleanup-nap-correction/, /ai-seo-for-law-firms/, /ai-visibility-tool/]
+next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Match your name, address and phone on Google and every portal."], ["/what-is-aeo/", "How to write an area guide that AI can quote."], ["/blog/which-social-platforms-improve-ai-search-visibility/", "YouTube tours or LinkedIn posts? What AI cites more."]]
+next_title: "Next steps for an agent"
+ctatext: "See what AI says about your agency"
+ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
+updated: "2026-12-26"
+topic: "Real estate"
+service: "AI Search Marketing for real estate agents and agencies"
+audience: "Real estate agents and agencies"
 ---
 
 ## Why the first name matters

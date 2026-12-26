@@ -1,6 +1,6 @@
 ---
 title: "About She Innovates AI Private Limited: our story and team"
-description: "She Innovates AI Private Limited is a women-led AI company from India. We help brands get named in AI answers. Meet Tandeep and Munish Sangra and see our proof."
+description: "Meet the women-led AI company from Chandigarh, India, behind Mentikat: our two directors, our recognition, where we’re based and how we work with clients."
 h1: "We help brands get named by AI."
 crumb: About Us
 card: About us
@@ -9,8 +9,6 @@ eyebrow: About us
 tint: "#FFC4DE"
 webpage: AboutPage
 lede: "She Innovates AI Private Limited is a women-led AI company from India. We do AI search marketing, run ChatGPT Ads and build our own product, Mentikat."
-cta: call
-proof: true
 faq:
   - q: When was the company started?
     a: "Work began on 4 October 2025. She Innovates AI Private Limited was incorporated on 3 November 2026."
@@ -24,7 +22,9 @@ faq:
     a: "It’s 51% women-owned and has two directors, Tandeep Sangra and Munish Sangra."
   - q: Where are you based?
     a: "Our registered office is at Office No. 28, First Floor, Plot 191, Industrial Area Phase II, Chandigarh 160002, India. We’re also incubated at the Technology Business Incubator, IISER Mohali, Knowledge City, Sector 81, SAS Nagar (Mohali), Punjab 140306, India."
-next_links: [/case-studies/, /newsroom/, /women-founders/]
+next_links: [["/case-studies/", "Four projects with the starting point, the work and the numbers."], ["/testimonials/", "What clients said, and which review you can verify."], ["/newsroom/research/", "The two papers behind how we work, in plain English."]]
+next_title: "Check us for yourself"
+updated: "2026-12-26"
 ---
 
 ## Why we started
@@ -50,6 +50,8 @@ Together they have more than 16 years of experience in performance marketing, ac
 
 - **DPIIT Startup India** Recognised as a startup by the Government of India. Certificate DIPP293267, issued 16 November 2026.
 - **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration.
+- **TBI, IISER Mohali** The company is incubated at this technology business incubator.
+- **TiE Women** Top 10 finalist in the Global Pitch Competition 2026, Chandigarh chapter.
 {:.cards}
 
 {% include shots.html ids="iiser-mohali-tbi,tie-women-pitch" %}

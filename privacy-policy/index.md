@@ -1,12 +1,13 @@
 ---
 title: "Privacy policy | She Innovates AI Private Limited"
-description: "How She Innovates AI Private Limited collects, uses and protects your information on this website, including analytics cookies, and how to ask us to delete it."
+description: "How She Innovates AI Private Limited collects, uses and protects your information, which analytics we use and how to ask us to delete your data."
 h1: "Privacy policy"
 crumb: Privacy policy
 card: Privacy policy
 blurb: "What we collect, why, and how to have it deleted."
 tint: "#F3F4FC"
 lede: "Last updated 25 December 2026."
+updated: "2026-12-25"
 ---
 
 ## Who we are

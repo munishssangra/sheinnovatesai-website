@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for doctors, clinics and health companies"
-description: "Patients ask AI about symptoms, treatments and which clinic to choose. See how clinics and health companies can be named safely, with facts AI can check."
+title: "AI SEO for healthcare: doctors, clinics and health tech"
+description: "Patients ask AI about symptoms, treatments and which clinic to choose. See what doctors and health companies should publish, and what to avoid."
 h1: Be the clinic AI can vouch for.
 crumb: Healthcare and clinics
 card: Healthcare and clinics
@@ -26,7 +26,14 @@ faq:
     a: "Health ads need approval from OpenAI, and some topics aren’t allowed. We check this before you spend. [See how we run ads](/chatgpt-ads/)."
   - q: Do you write medical content?
     a: "We structure it and make it easy to read. A qualified person on your side must review every medical fact."
-next_links: [/blog/ai-local-citation-cleanup-nap-correction/, /geo-services/, /ai-seo-for-law-firms/]
+next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Fix wrong phone numbers, hours and duplicate profiles first."], ["/google-ai-mode-seo/", "How to appear when patients ask Google, not ChatGPT."], ["/how-chatgpt-ads-work/", "Health ads need approval. Read the rules before you plan any."]]
+next_title: "Next steps for a clinic"
+ctatext: "See what AI says about your clinic"
+ctanote: "A free 30-minute call. We ask AI the questions your patients ask."
+updated: "2026-12-26"
+topic: "Healthcare"
+service: "AI Search Marketing for doctors, clinics and health technology companies"
+audience: "Doctors, clinics and health technology companies"
 ---
 
 ## How patients choose now

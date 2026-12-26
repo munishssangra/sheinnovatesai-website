@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Our AI search research: two papers in plain English"
-description: "Two papers by Tandeep Sangra: how AI repeats self-promotion, and why AI citations disappear. Read the main findings in two minutes, then open the full papers."
+title: "AI search research: citation half-life and AI bias"
+description: "Two papers by Tandeep Sangra: half of AI citations are gone after about 4.5 weeks, and AI repeats self-promotion. Read the findings in plain English."
 h1: "Our research, in plain English"
 crumb: Research
 card: Our published research
@@ -21,7 +21,8 @@ faq:
     a: "Yes. Please name Tandeep Sangra as the author and link to the paper."
   - q: What does “half-life” mean here?
     a: "The time until half of the citations are gone. In this study it was about 4.5 weeks."
-next_links: [/blog/llm-recommendations-bias-self-promotion/, /citation-analysis/, /blog/ai-search-visibility-metrics-kpis/]
+next_links: [["/blog/llm-recommendations-bias-self-promotion/", "Five checks before you hire a company AI suggested."], ["/blog/ai-search-visibility-metrics-kpis/", "Why to measure monthly, and which five numbers."], ["/citation-analysis/", "Find out who writes the sources AI uses about your field."]]
+next_title: "Use the findings"
 ---
 
 ## Paper 1: Is a visible brand a credible brand?

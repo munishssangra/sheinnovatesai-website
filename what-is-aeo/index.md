@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "What is AEO? Answer Engine Optimization explained"
-description: "AEO (Answer Engine Optimization) means writing pages so AI tools can find and quote your answer. See a before and after example, five steps and common mistakes."
+description: "AEO (Answer Engine Optimization) means writing pages so AI tools can find and quote your answer. See a before and after example and five steps."
 h1: What is AEO?
 card: What is AEO?
 blurb: Getting your pages quoted in AI answers.
@@ -20,7 +20,8 @@ faq:
     a: "It isn’t required. Clear questions and answers on the page matter more than the code behind them."
   - q: How do I know if AEO is working?
     a: "Ask AI the same questions before and after your changes. Look for your name, your link and whether the answer is correct. [Which numbers to track](/blog/ai-search-visibility-metrics-kpis/)."
-next_links: [/what-is-geo/, /aeo-services/, /ai-seo-checklist/]
+next_links: [["/ai-seo-checklist/", "Check your own pages. Section 3 is all about clear answers."], ["/what-is-geo/", "The other half: getting your brand trusted and named."], ["/aeo-services/", "Rather have it done? What we change and what it costs."]]
+next_title: "Now try it"
 ---
 
 ## A quick example

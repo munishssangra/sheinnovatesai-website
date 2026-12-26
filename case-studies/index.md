@@ -1,6 +1,6 @@
 ---
-title: "AI search case studies: what we did and what changed"
-description: "Four AI search projects with the starting point, the work and the result, including our own website’s 900 Microsoft Copilot citations in 30 days, with screenshots."
+title: "AI search case studies: AEO and GEO results"
+description: "Four AI search projects: the problem, the work and the result. Includes 900 Microsoft Copilot citations in 30 days for our own site, with screenshots."
 h1: "What we did, and what changed."
 crumb: Case studies
 card: Case studies
@@ -20,7 +20,9 @@ faq:
     a: "In these projects, seven to nine weeks. Yours may be faster or slower."
   - q: How can I check citations for my own website?
     a: "Bing Webmaster Tools is free and has an AI Performance report for Microsoft Copilot. Verify your website there first."
-next_links: [/testimonials/, /citation-outcome-engineering/, /ai-seo-pricing/]
+next_links: [["/citation-outcome-engineering/", "The three steps behind every project here."], ["/testimonials/", "What these clients said, in their words."], ["/blog/ai-search-visibility-metrics-kpis/", "Measure your own website the same way, for free."]]
+next_title: "How these results were made"
+updated: "2026-12-26"
 ---
 
 ## Our own website: 900 citations in 30 days

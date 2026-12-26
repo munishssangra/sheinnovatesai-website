@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "What is query fan-out? How AI splits one question into many"
-description: "Query fan-out means AI turns one question into several searches before it answers. See an example, how to find these hidden searches and what to put on your page."
+title: "What is query fan-out? How AI splits your question"
+description: "Query fan-out means AI turns one question into several searches. See an example, how to find these hidden searches and what to put on your page."
 h1: "What is query fan-out?"
 crumb: What is query fan-out?
 card: What is query fan-out?
@@ -22,7 +22,8 @@ faq:
     a: "No. Google advises against pages for every variation. Answer related questions together on one good page, with a clear heading for each."
   - q: Can I see the searches AI makes?
     a: "Sometimes. Perplexity shows its steps, and ChatGPT and Gemini often show what they searched for while they work."
-next_links: [/how-chatgpt-ranks-brands/, /google-ai-mode-seo/, /llm-content-strategy/]
+next_links: [["/google-ai-mode-seo/", "Where fan-out matters most, and what Google asks for."], ["/llm-content-strategy/", "How we plan one page around a question and its follow-ups."], ["/how-chatgpt-ranks-brands/", "How several small answers turn into one brand name."]]
+next_title: "Use it on your own pages"
 ---
 
 ## A simple example

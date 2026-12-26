@@ -1,6 +1,6 @@
 ---
-title: "AI Search Marketing services: AEO, GEO, citations and ChatGPT Ads"
-description: "Five services that help AI tools find, trust and name your brand: AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. See which one fits you."
+title: "AI Search Marketing services: AEO, GEO and ChatGPT Ads"
+description: "AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. See what each service does, which one fits you and how to choose a partner."
 h1: Get your brand into the answer.
 crumb: All services
 card: All AI Search Marketing services
@@ -9,7 +9,7 @@ eyebrow: AI Search Marketing
 tint: "#FFE58A"
 lede: "Five services, one goal: when your buyers ask AI what to choose, it finds you, trusts you and names you."
 cta: call
-proof: true
+proof: [["7 of 10 questions", "where Perplexity now cites a US software company, after eight weeks", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"], ["2 published papers", "on how AI chooses and forgets its sources", "/newsroom/research/"]]
 tldr: "Not sure what you need? Start with the [AI Visibility Audit](/ai-seo-pricing/), from US$247. It shows which AI answers leave you out and why, so you only pay for the work that fixes it."
 redirect_from: [/ai-visibility-consultant/, /ai-seo-for-agencies/]
 faq:
@@ -23,7 +23,16 @@ faq:
     a: "Yes. We can run the audit or the fixes for your clients, under your agency’s name if you prefer."
   - q: How do payments work?
     a: "By invoice or through Upwork, in US dollars. Bigger projects are split into stages, and you approve each stage before the next one starts."
-next_links: [/ai-seo-pricing/, /case-studies/, /industries/]
+  - q: Where are you based, and do you work with companies abroad?
+    a: "We’re in India, with a registered office in Chandigarh and a place at the incubator of IISER Mohali. We’ve worked with clients in the US, the UK, Australia, Canada, Singapore and France, by video call and WhatsApp."
+next_links: [["/ai-seo-pricing/", "Every price in one table, from US$97."], ["/case-studies/", "What the work changed for three clients and our own website."], ["/industries/", "What buyers ask AI in your field, and what to fix first."]]
+next_title: "Before you choose"
+proof_title: "What our work has changed so far"
+ctatext: "Find the right service on a free call"
+updated: "2026-12-26"
+webpage: CollectionPage
+lists: [/aeo-services/, /geo-services/, /citation-analysis/, /citation-outcome-engineering/, /chatgpt-ads/]
+proof_note: "Every business is different, so your result will be too."
 ---
 
 ## Which problem do you have?
@@ -59,6 +68,22 @@ next_links: [/ai-seo-pricing/, /case-studies/, /industries/]
 4. **Check again** We ask the same questions and show you what moved, and what didn’t.
 {:.steps}
 
-## Or do it yourself
+## Your own team, a tool or an agency?
 
-Some teams want to see the numbers and run the fixes in-house. [Mentikat](/ai-visibility-tool/), our AI Visibility Tool, does the checking for you every week. Plans start at US$25 a month, with a 7-day free trial.
+| | Best when | What it costs you |
+|---|---|---|
+| **Your own team** | Someone can write, edit the website and give it a few hours a week | Time. Start with our [free checklist](/ai-seo-checklist/) |
+| **A tool** | You can act on the results and only need the checking done | [Mentikat](/ai-visibility-tool/), our own tool, starts at US$25 a month |
+| **An agency or consultant** | You don’t know the cause, or nobody has the time to fix it | With us, from US$247 for the [audit](/ai-seo-pricing/) |
+
+You can mix them. A common start is one audit, fixes by your own team, and a tool to keep watch.
+
+## Six questions to ask any agency, including us
+
+1. **What will you measure before you start?** No starting point means no proof later.
+2. **Which AI tools and which questions?** Ask to see the list, and check that buyers would really ask them.
+3. **What will you change on our website, and why?** You should understand each answer.
+4. **Can our team do the work from your plan?** A good plan makes sense without the agency.
+5. **What can’t you control?** Nobody controls what AI says. A promise of a fixed result is a warning sign.
+6. **Who wrote the praise about you?** Our founder’s research shows how [companies recommend themselves](/blog/llm-recommendations-bias-self-promotion/) through AI.
+{:.steps}

@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Local listings cleanup: fix your name, address and phone"
-description: "Wrong business details confuse customers, Google and AI tools. See which listings to fix first, a simple order and how to stop old details from coming back."
+title: "NAP cleanup: fix your business listings for AI search"
+description: "Wrong name, address or phone details confuse customers, Google and AI tools. See which listings to fix first, in order, and how to stop old ones returning."
 h1: "How to clean up your business listings"
 crumb: Clean up your business listings
 card: How to clean up your business listings
@@ -23,7 +23,8 @@ faq:
     a: "Every three months, and always after you move or change your number."
   - q: I work from home. Should I show my address?
     a: "You can hide it on Google Business Profile and show the area you serve. Then use the same service area everywhere."
-next_links: [/ai-seo-for-healthcare/, /ai-seo-for-real-estate/, /blog/entity-seo-for-ai-search/]
+next_links: [["/ai-seo-for-healthcare/", "Clinics: doctor profiles, reviews and what to avoid."], ["/ai-seo-for-real-estate/", "Agents: how to be the first name buyers hear."], ["/ai-seo-for-law-firms/", "Law firms: directories, bar rules and practice pages."]]
+next_title: "Pick your kind of business"
 ---
 
 ## Why do listings matter for AI?

@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Entity SEO: help AI know exactly who you are"
-description: "Entity clarity means AI can tell who you are, what you sell and who runs the company. See how to test it in two minutes and fix wrong or mixed facts."
+title: "Entity SEO for AI search: does AI know who you are?"
+description: "Entity SEO makes sure AI knows who you are, what you sell and who runs the company. Test it in two minutes and see how to fix wrong or mixed-up facts."
 h1: "Entity clarity: does AI know who you are?"
 crumb: Entity clarity
 card: "Entity clarity: does AI know who you are?"
@@ -21,7 +21,8 @@ faq:
     a: "Always add your category and place: “Orbit, invoicing software from Pune.” Use your full legal name on your about and contact pages."
   - q: How do I correct something wrong in ChatGPT?
     a: "You can’t edit it directly. Find the page it learned from, correct that page, and state the right fact clearly on your own website."
-next_links: [/geo-services/, /blog/ai-local-citation-cleanup-nap-correction/, /geo-vis-framework/]
+next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Have a shop or office? Correct every listing, in order."], ["/what-is-geo/", "Once AI knows you, give it reasons to name you."], ["/geo-services/", "Want us to find and correct the mismatches?"]]
+next_title: "Fix the facts, then build on them"
 ---
 
 ## The two-minute test

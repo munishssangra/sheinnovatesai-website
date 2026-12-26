@@ -1,6 +1,6 @@
 ---
-title: "Schema markup setup from US$147"
-description: "Schema markup labels your pages so search engines know who you are and what you sell. Site-wide setup from US$147, tested and delivered in 5 working days."
+title: "Schema markup services: setup from US$147"
+description: "Schema markup tells search engines who you are, what you sell and who wrote the page. Site-wide setup from US$147, tested, in 5 working days."
 h1: Label your website so machines get it right.
 crumb: Schema markup
 card: Schema markup setup
@@ -22,7 +22,10 @@ faq:
     a: "No. You can book this alone. If you’re not sure schema is your problem, the [audit](/ai-seo-pricing/) will tell you."
   - q: How do I check my schema?
     a: "Paste a page address into Google’s [Rich Results Test](https://search.google.com/test/rich-results). It shows what Google found and any errors."
-next_links: [/blog/schema-markup-for-ai-citations/, /aeo-services/, /ai-seo-pricing/]
+next_links: [["/blog/schema-markup-for-ai-citations/", "What schema does, and what it can’t do for AI answers."], ["/aeo-services/", "If AI skips your pages, the words usually need work first."], ["/ai-seo-checklist/", "Check 50 points yourself and see where the gap is."]]
+next_title: "Is schema really your problem?"
+ctatext: "Ask about schema setup"
+updated: "2026-12-26"
 ---
 
 ## What we add
@@ -34,7 +37,7 @@ next_links: [/blog/schema-markup-for-ai-citations/, /aeo-services/, /ai-seo-pric
 | Service or Product | Each offer | What it is, who provides it, the price |
 | Article | Guides and posts | Author, publish date, last update |
 | Breadcrumb | Every page | Where the page sits on the website |
-| FAQ | Pages with real questions | The questions and answers shown on the page |
+| FAQ | Pages with real questions | The questions and answers shown on the page. Google no longer displays these, so we add them last |
 
 ## What’s included for US$147
 

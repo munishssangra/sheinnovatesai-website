@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "How ChatGPT ranks brands, and how to get named"
-description: "ChatGPT has no fixed ranking. It uses what it learned and what it finds on the web. See why it names some brands, skips others and what you can do about it."
+title: "How ChatGPT chooses brands, and how to get named"
+description: "ChatGPT has no fixed ranking of brands. See where the names come from, how a small brand can compete and how to check if it can open your website."
 h1: How does ChatGPT choose which brands to name?
 crumb: How ChatGPT ranks brands
 card: How ChatGPT ranks brands
@@ -24,7 +24,8 @@ faq:
     a: "Yes, on specific questions. A big brand usually wins “best CRM.” A small one can win “best CRM for a five-person travel agency” if it has the clearest page and good reviews for that."
   - q: How long until ChatGPT names my brand?
     a: "Nobody can give you a fixed time. A page change can be picked up in days. Being widely known takes months. Check monthly and look at the trend."
-next_links: [/what-is-geo/, /blog/what-is-query-fanout-ai-search/, /aeo-services/]
+next_links: [["/blog/what-is-query-fanout-ai-search/", "The hidden searches behind one question, and how to cover them."], ["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "Make sure ChatGPT’s crawler isn’t locked out."], ["/blog/which-social-platforms-improve-ai-search-visibility/", "Where a mention outside your website helps most."]]
+next_title: "Put it to work"
 ---
 
 ## Where do the names come from?

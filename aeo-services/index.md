@@ -1,6 +1,6 @@
 ---
 title: "AEO services: get your pages quoted in AI answers"
-description: "AEO (Answer Engine Optimization) makes your pages easy for ChatGPT, Gemini and Google AI to find and quote. See what we change, how we check it and what it costs."
+description: "AEO services that help ChatGPT, Gemini and Google AI find and quote your pages. See what we change, how we check the result and what it costs."
 h1: Be the answer AI quotes.
 crumb: AEO
 card: AEO services
@@ -11,7 +11,7 @@ tint: "#D6D4FF"
 lede: "Your buyers ask AI a question. We make sure your page holds the clearest answer, so AI can find it and quote it."
 cta: call
 pic: aeo
-proof: true
+proof: [["7 of 10 questions", "cited in Perplexity after 12 pages were rewritten to answer first. US software company, eight weeks", "/case-studies/"], ["303 citations", "in 30 days in Microsoft Copilot came from one clear page on our own website", "/case-studies/"]]
 service: Answer Engine Optimization (AEO)
 tldr: "AEO means writing and structuring your pages so AI tools can lift a clear answer from them. We find the questions buyers ask, answer them first, and check whether AI starts using your page."
 faq:
@@ -25,7 +25,13 @@ faq:
     a: "No. ChatGPT, Gemini and Google choose their own sources. We can make your page a better source and measure the result."
   - q: What does AEO cost?
     a: "Start with the [audit, from US$247](/ai-seo-pricing/). A project that covers up to 10 pages starts at US$1,200, and the audit price comes off it."
-next_links: [/what-is-aeo/, /llm-content-strategy/, /geo-services/]
+next_links: [["/what-is-aeo/", "New to the idea? A before and after example and five steps."], ["/llm-content-strategy/", "How we rewrite a page, or brief your own writer."], ["/geo-services/", "If AI doesn’t know your brand at all, start here instead."]]
+next_title: "Before you decide on AEO"
+proof_title: "What AEO work has changed so far"
+ctatext: "Check your pages on a free call"
+ctanote: "30 minutes. We ask AI your buyers’ questions with you."
+updated: "2026-12-26"
+proof_note: "Every business is different, so your result will be too."
 ---
 
 ## What changes on your page

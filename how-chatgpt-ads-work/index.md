@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "How ChatGPT Ads work: who sees them and how they’re chosen"
-description: "ChatGPT Ads appear below an answer, marked as sponsored. See who sees them, how OpenAI picks an ad, which countries and topics are allowed and how to start."
+title: "How ChatGPT Ads work: who sees them and the rules"
+description: "ChatGPT Ads appear below an answer, marked as sponsored. See who sees them, how OpenAI picks an ad, which topics are allowed and how to start."
 h1: How do ChatGPT Ads work?
 card: How ChatGPT Ads work
 blurb: "Who sees them, how an ad is picked and what isn’t allowed."
@@ -23,7 +23,8 @@ faq:
     a: "No. Advertisers see totals, such as views and clicks. They don’t see what someone typed."
   - q: Why isn’t my ad showing?
     a: "Check three things first: your billing profile is complete, the ad has passed review, and your target or bid isn’t too low."
-next_links: [/what-does-chatgpt-ads-cost/, /blog/chatgpt-ads-101/, /chatgpt-ads/]
+next_links: [["/what-does-chatgpt-ads-cost/", "What a small first test costs, worked out step by step."], ["/blog/chatgpt-ads-101/", "An example ad, weak and better, plus when to stop."], ["/how-chatgpt-ranks-brands/", "Prefer to be named in the answer? That can’t be bought."]]
+next_title: "Thinking of trying one?"
 ---
 
 ## Where does the ad appear?

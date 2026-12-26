@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Which social platforms do AI tools cite most?"
-description: "Reddit, YouTube and LinkedIn are among the websites AI cites most. See what two 2026 studies found, which platform fits your business and what to post."
+title: "Which social media do AI tools cite most in 2026?"
+description: "Reddit, YouTube and LinkedIn are among the websites AI cites most. See what two 2026 studies found, which one fits your business and what to post."
 h1: "Which social platforms do AI tools cite?"
 crumb: Social platforms AI cites
 card: Which social platforms do AI tools cite?
@@ -21,7 +21,8 @@ faq:
     a: "It depends on the AI tool. On LinkedIn, ChatGPT and Google AI Mode cite people more often (59%). Perplexity cites company pages more often (59%)."
   - q: Can I promote my product on Reddit?
     a: "Carefully. Say who you are, answer the question first and follow the rules of each community. Hidden advertising gets removed and hurts your name."
-next_links: [/citation-analysis/, /blog/llm-recommendations-bias-self-promotion/, /how-perplexity-cites-sources/]
+next_links: [["/citation-analysis/", "See which platforms AI really cites on your topic."], ["/how-perplexity-cites-sources/", "Look up the sources yourself in one free tool."], ["/blog/llm-recommendations-bias-self-promotion/", "Why praising yourself everywhere backfires."]]
+next_title: "Before you start posting"
 ---
 
 ## What do the studies say?

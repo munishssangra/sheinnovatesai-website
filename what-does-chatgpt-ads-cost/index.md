@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "ChatGPT Ads cost: minimum spend, CPC, CPM and first budget"
-description: "ChatGPT Ads need at least US$25 a day. See the minimum in other currencies, reported click and view prices, what changes in 2027 and how to set a first budget."
+title: "ChatGPT Ads cost: minimum spend, CPC, CPM and budget"
+description: "ChatGPT Ads need at least US$25 a day. See minimum spend by currency, reported CPC and CPM, what changes in January 2027 and a sample first budget."
 h1: What do ChatGPT Ads cost?
 card: What do ChatGPT Ads cost?
 blurb: The daily minimum, how bids work and a sensible first budget.
@@ -9,7 +9,7 @@ eyebrow: ChatGPT Ads
 parent: [Guides, /blog/]
 tint: "#B9F1E6"
 published_on: "2026-09-26"
-updated: "2026-12-25"
+updated: "2026-12-26"
 box: ads
 tldr: "The standard US minimum is **US$25 a day**. You pay per click or per 1,000 views, never per sale. OpenAI publishes no average prices. Advertisers report about US$2.50 to US$5 per click and US$16 to US$65 per 1,000 views."
 faq:
@@ -23,9 +23,12 @@ faq:
     a: "No. Even in a conversions campaign you pay for clicks or views. The system only tries to show your ad to people more likely to buy."
   - q: Are ChatGPT Ads cheaper than Google Ads?
     a: "It depends on your field. Compare the cost of one customer, not one click. That is the only number that works across both."
+  - q: Does the budget include management?
+    a: "No. The budget goes to OpenAI. If someone runs the campaign for you, their fee comes on top. Ours is [quoted after a short call](/chatgpt-ads/), because it depends on the number of audiences and countries."
   - q: Do I need an agency?
     a: "No. The ad account is self-service. An agency helps if you don’t have time to test, or if your first clicks don’t turn into enquiries. [See how we work](/chatgpt-ads/)."
-next_links: [/how-chatgpt-ads-work/, /chatgpt-ads/, /blog/chatgpt-ads-101/]
+next_links: [["/how-chatgpt-ads-work/", "Check who sees the ads and if your product is allowed."], ["/blog/chatgpt-ads-101/", "Build the first campaign yourself in seven steps."], ["/chatgpt-ads/", "Or let us run the test in your account."]]
+next_title: "Budget clear? Next"
 ---
 
 ## What is the minimum budget?

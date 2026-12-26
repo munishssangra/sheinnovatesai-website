@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for law firms: be found when people ask AI"
-description: "People ask AI if they need a lawyer before they search for one. See how law firms can appear in ChatGPT and Google AI answers, and what to fix first."
+title: "AI SEO for law firms: be found when clients ask AI"
+description: "People ask AI if they need a lawyer before they search for one. See the questions they ask, how law firms get named and what to fix first."
 h1: Be found when people ask, “Do I need a lawyer?”
 crumb: Law firms
 card: Law firms
@@ -24,7 +24,14 @@ faq:
     a: "Legal ads are limited to licensed professionals in the US at the moment. Rules change, so check OpenAI’s current policy first."
   - q: Do bar rules apply to AI content?
     a: "Yes. The same advertising rules apply to anything you publish. We write drafts, and your firm approves every page."
-next_links: [/blog/ai-local-citation-cleanup-nap-correction/, /aeo-services/, /ai-seo-for-consultants/]
+next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Correct your profiles on Google and legal directories."], ["/aeo-services/", "We rewrite practice pages so the answer comes first."], ["/citation-analysis/", "Find out which legal directories AI trusts in your area."]]
+next_title: "Next steps for a law firm"
+ctatext: "See what AI says about your firm"
+ctanote: "A free 30-minute call. We ask AI the questions your clients ask."
+updated: "2026-12-26"
+topic: "Legal services"
+service: "AI Search Marketing for law firms"
+audience: "Law firms"
 ---
 
 ## What people ask before they call

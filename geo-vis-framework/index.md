@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "GEO-VIS framework: six checks for AI brand visibility"
-description: "GEO-VIS is a free framework by Tandeep Sangra. Six checks score how AI talks about your brand: Visibility, Inclusion, Source, Influence, Sentiment and Intent."
+title: "GEO-VIS framework: six checks for AI visibility"
+description: "GEO-VIS is a free framework by Tandeep Sangra to score how AI talks about your brand: Visibility, Inclusion, Source, Influence, Sentiment and Intent."
 h1: "GEO-VIS: six checks for how AI sees your brand"
 crumb: GEO-VIS framework
 card: The GEO-VIS framework
@@ -13,7 +13,7 @@ published_on: "2026-10-07"
 updated: "2026-12-25"
 box: mentikat
 tldr: "GEO-VIS turns “are we visible in AI?” into six yes-or-no questions. Ask AI your buyers’ questions, answer the six checks for each reply, and you’ll see which gap to fix first. It is free to use."
-schema_extra: '{"@type":"DefinedTerm","name":"GEO-VIS framework","description":"Six checks that score how AI tools talk about a brand: Visibility, Inclusion, Source, Influence, Sentiment and Intent.","inDefinedTermSet":"https://sheinnovatesai.com/ai-seo-glossary/"}'
+schema_extra: '{"@type":"DefinedTerm","name":"GEO-VIS framework","description":"Six checks that score how AI tools talk about a brand: Visibility, Inclusion, Source, Influence, Sentiment and Intent."}'
 faq:
   - q: Who created GEO-VIS?
     a: "[Tandeep Sangra](/tandeep-sangra/), founder of She Innovates AI Private Limited. We use it to score the work in [Citation Outcome Engineering](/citation-outcome-engineering/)."
@@ -23,7 +23,8 @@ faq:
     a: "An SEO report shows where your pages sit in a list of links. GEO-VIS shows what AI says about your brand. You can do well in one and badly in the other."
   - q: Does a good score guarantee sales?
     a: "No. It shows how visible you are in the answers you tested. It can’t promise what AI will say tomorrow or who will buy."
-next_links: [/citation-outcome-engineering/, /blog/ai-search-visibility-metrics-kpis/, /newsroom/research/]
+next_links: [["/blog/why-your-brand-is-invisible-to-ai/", "Many no’s? The likely reasons and how to fix each one."], ["/blog/ai-search-visibility-metrics-kpis/", "Turn yes and no into numbers you can follow monthly."], ["/citation-outcome-engineering/", "How we use the six checks for clients."]]
+next_title: "After you’ve scored your brand"
 ---
 
 ## The six checks

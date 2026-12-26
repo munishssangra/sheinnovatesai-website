@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for SaaS and AI products: get on the shortlist"
-description: "Buyers ask AI to shortlist software before they visit a pricing page. See what AI looks for in SaaS and AI products, what to fix first and how to measure it."
+title: "AI SEO for SaaS: get your software on AI’s shortlist"
+description: "Buyers ask AI to shortlist software before they see a pricing page. See what AI looks for in SaaS and AI products, what to fix first and a real result."
 h1: Get on the shortlist before the demo.
 crumb: SaaS and AI products
 card: SaaS and AI products
@@ -24,7 +24,14 @@ faq:
     a: "Yes, but you must explain the category too. If buyers don’t have a word for what you do, describe the problem they already ask about."
   - q: Do you need access to our code or customer data?
     a: "No. We work with what is public: your website, help pages, reviews and listings."
-next_links: [/case-studies/, /how-chatgpt-ranks-brands/, /ai-visibility-tool/]
+next_links: [["/case-studies/", "How a US software company went from zero to 7 of 10 questions."], ["/citation-analysis/", "Find out which review websites AI uses in your category."], ["/how-chatgpt-ranks-brands/", "How a small product can be named next to big ones."]]
+next_title: "Next steps for a SaaS team"
+ctatext: "See what AI says about your product"
+ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
+updated: "2026-12-26"
+topic: "Software as a service (SaaS)"
+service: "AI Search Marketing for SaaS and AI product companies"
+audience: "SaaS and AI product companies"
 ---
 
 ## Where SaaS buyers lose you

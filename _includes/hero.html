@@ -6,13 +6,14 @@
 {% if page.eyebrow %}<p class="eye">{{ page.eyebrow }}</p>{% endif %}
 <h1>{{ page.h1 }}</h1>
 {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
-{% if page.layout == 'post' %}<p class="by"><img src="/assets/img/tandeep-sangra.jpg" alt="" width="40" height="40"><span>By <a href="/tandeep-sangra/">Tandeep Sangra</a>, founder<br>Updated {{ page.updated | date: "%-d %B %Y" }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read</span></p>{% endif %}
+{% if page.layout == 'post' %}<p class="by"><img src="/assets/img/tandeep-sangra.jpg" alt="" width="40" height="40"><span>By <a href="/tandeep-sangra/">Tandeep Sangra</a>, Director and Founder<br>Updated {{ page.updated | date: "%-d %B %Y" }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read</span></p>{% endif %}
 {% case page.cta %}
 {% when 'audit' %}{% assign l = co.wa | append: co.audit %}{% include btn.html link=l text="Book from US$247" %}
 {% when 'ads' %}{% assign l = co.wa | append: co.ads %}{% include btn.html link=l text="Plan your first campaign" %}
 {% when 'women' %}{% assign l = co.wa | append: co.women %}{% include btn.html link=l text="Ask about the programme" %}
 {% when 'trial' %}{% include btn.html link=co.trial text="Start your 7-day free trial" class="v" %}
-{% when 'call' %}{% assign l = co.wa | append: co.call %}{% include btn.html link=l text="Book a free strategy call" %}
+{% when 'ref' %}{% assign l = co.wa | append: co.ref %}{% include btn.html link=l text="Ask for a client reference" %}
+{% when 'call' %}{% assign ct = page.ctatext | default: "Book a free strategy call" %}{% assign l = co.wa | append: co.call %}{% include btn.html link=l text=ct %}
 {% endcase %}
 {% if page.ctanote %}<p class="cn">{{ page.ctanote }}</p>{% endif %}
 </div>

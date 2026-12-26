@@ -2,7 +2,7 @@
 layout: post
 section: blog
 title: "llms.txt: do you need it? What the data says"
-description: "llms.txt is a file that describes your website to AI tools. Ahrefs found 97% of these files got no requests in a month. See when it is worth making one."
+description: "llms.txt describes your website to AI tools, but Ahrefs found 97% of these files got no visits in a month. See when it’s worth making one and an example."
 h1: "Do you need an llms.txt file?"
 crumb: Do you need an llms.txt file?
 card: Do you need an llms.txt file?
@@ -21,7 +21,8 @@ faq:
     a: "No. robots.txt tells crawlers which pages they may open, and the main crawlers follow it. llms.txt only describes your content."
   - q: Does this website have one?
     a: "Yes. It took a few minutes to make, and it’s useful for AI coding tools and agents that look for it. We don’t expect it to change our visibility."
-next_links: [/blog/geo-problem-firewall-cloudflare-ai-crawlers/, /blog/schema-markup-for-ai-citations/, /what-is-llm-optimization/]
+next_links: [["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "robots.txt and your firewall do decide what AI can read."], ["/blog/schema-markup-for-ai-citations/", "Another popular claim, checked: does schema help?"], ["/what-is-llm-optimization/", "Six things that work, and four you can skip."]]
+next_title: "Better uses of your time"
 ---
 
 > **Correction.** An earlier version of this guide said every website needs this file. The data since then says otherwise, so we changed our advice.

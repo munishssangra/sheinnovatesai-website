@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "AI search metrics: which numbers should you track?"
-description: "Five numbers show if AI names your brand, how it describes you and if it brings customers. See how to work each one out, with a free way to start tracking."
+title: "AI visibility metrics: 5 numbers to track each month"
+description: "Five AI visibility metrics show if AI names, recommends and cites your brand. See how to work each one out and which free Google and Bing reports help."
 h1: "Which AI visibility numbers should you track?"
 crumb: AI visibility numbers
 card: Which AI visibility numbers should you track?
@@ -11,7 +11,7 @@ eyebrow: Measure it
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
 published_on: "2026-09-06"
-updated: "2026-12-25"
+updated: "2026-12-26"
 box: mentikat
 redirect_from: [/blog/ai-citation-monitoring-guide/]
 tldr: "Track five numbers: how often you’re named, how often you’re recommended, your share against competitors, how often your pages are cited, and enquiries that came through AI. Check them monthly with the same questions."
@@ -24,7 +24,8 @@ faq:
     a: "10 to start and 20 for a clearer picture. Mix questions about cost, comparison and “best for.”"
   - q: Is an AI visibility score from a tool reliable?
     a: "Only if you know how it’s made. Ask which questions were used, which AI tools and how many times each one was asked."
-next_links: [/geo-vis-framework/, /ai-visibility-tool/, /blog/organic-ctr-decline-ai-overviews-or-competitors/]
+next_links: [["/geo-vis-framework/", "Find out which gap to fix first, with six checks."], ["/ai-visibility-tool/", "More than 10 questions? Let the tool ask them for you."], ["/blog/why-your-brand-is-invisible-to-ai/", "Named in none of them? Start with these seven reasons."]]
+next_title: "When you have your first numbers"
 ---
 
 ## The five numbers
@@ -59,6 +60,17 @@ Reading it: AI knows you, but relies on other websites for proof. Your own pages
 {:.steps}
 
 This works well for 10 questions. With 20 questions in four AI tools, three times each, it’s 240 answers a month. That’s when a [tool](/ai-visibility-tool/) saves you the work.
+
+## Free reports from Google and Microsoft
+
+Both show how often your own pages are used. Neither tells you who was recommended instead.
+
+| Report | What you see | What’s missing |
+|---|---|---|
+| **Google Search Console**, generative AI report | How often your pages appear in AI Overviews and AI Mode, by page, country and device | Clicks |
+| **Bing Webmaster Tools**, AI Performance | Citations in Microsoft Copilot, the searches behind them and [your share of the citations](https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare) for each one | The names of your competitors |
+
+The Bing report is the one behind the [900 citations](/case-studies/) of our own website.
 
 ## Numbers that can mislead you
 

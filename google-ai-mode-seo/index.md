@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Google AI Mode and AI Overviews: how to show up"
-description: "AI Overviews and AI Mode are two different Google features. See how each one works, what Google says you need to do, what you can ignore and how to measure it."
+description: "AI Overviews and AI Mode are two different Google features. See what Google asks for, what you can ignore and how to use its new AI report."
 h1: How do you show up in Google’s AI answers?
 crumb: Google AI Mode guide
 card: Google AI Mode guide
@@ -9,7 +9,7 @@ blurb: "What Google asks for, and what you can ignore."
 eyebrow: How AI tools choose
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
-updated: "2026-12-25"
+updated: "2026-12-26"
 box: mentikat
 redirect_from: [/blog/google-ai-overviews-optimization/]
 tldr: "There’s no special trick. Your page must be in Google’s index, allowed to show a snippet and more useful than the pages it competes with. Google says you can ignore llms.txt files, “chunking” and special AI markup."
@@ -17,12 +17,13 @@ faq:
   - q: Are AI Overviews and AI Mode the same?
     a: "No. An AI Overview is a short answer at the top of normal Google results. AI Mode is a separate tab where people have a conversation with Google. They can name different brands for the same question."
   - q: Can I block Google’s AI answers and stay in search?
-    a: "Partly. You can limit what Google shows from a page with nosnippet or max-snippet, but that also affects your normal results. Blocking Google-Extended doesn’t remove you from AI Overviews."
+    a: "Yes. Since 31 August 2026 every website has a switch for it in Search Console, under Settings, then Search generative AI. Google says it [doesn’t affect your place in normal results](https://support.google.com/webmasters/answer/16908024). Your links then disappear from AI Overviews and AI Mode, so most businesses should leave it on."
   - q: Do I need FAQ schema for AI Overviews?
     a: "No. Google says its AI features need no special structured data. Add questions because people ask them, not for the code."
   - q: Will AI Overviews reduce my traffic?
     a: "They can, mostly for simple questions that Google can answer on the page. Being named inside the answer matters more there. [How to tell what caused your drop](/blog/organic-ctr-decline-ai-overviews-or-competitors/)."
-next_links: [/blog/organic-ctr-decline-ai-overviews-or-competitors/, /what-is-aeo/, /blog/what-is-query-fanout-ai-search/]
+next_links: [["/blog/what-is-query-fanout-ai-search/", "Why AI Mode rewards pages that answer the next question too."], ["/blog/organic-ctr-decline-ai-overviews-or-competitors/", "Fewer clicks already? Find out what took them."], ["/blog/schema-markup-for-ai-citations/", "What schema still does for you in Google."]]
+next_title: "Keep going"
 ---
 
 ## AI Overviews and AI Mode are different
@@ -40,7 +41,7 @@ Check both. A brand can appear in one and be missing in the other.
 
 This comes from Google’s own [guide to AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
 
-- **Be in the index** The page can be crawled, and it may show a snippet.
+- **Be in the index** The page can be crawled, it may show a snippet, and AI features aren’t switched off in Search Console.
 - **Say something new** Real experience or data. Google calls the opposite “commodity content.”
 - **Be correct** Accurate facts, kept up to date.
 - **Be pleasant to use** Fast, readable on a phone, no pop-ups over the answer.
@@ -70,4 +71,11 @@ Structured data isn’t required for AI answers either. It’s still useful for 
 
 ## How do you measure it?
 
-Google Search Console counts clicks and views from AI Overviews and AI Mode in your normal totals. It doesn’t tell you whether you were named. For that, ask the questions yourself, or let [Mentikat](/ai-visibility-tool/) check both features regularly.
+Google Search Console now has a [report for its AI features](https://searchengineland.com/google-search-console-ai-performance-reports-and-search-generative-ai-control-rolling-out-globally-486269). It reached all websites at the end of August 2026.
+
+| It shows | It doesn’t show |
+|---|---|
+| How often your pages appeared in AI answers | Clicks from those answers |
+| Which pages, countries and devices | Whether Google recommended you or a competitor |
+
+For the second column, ask the questions yourself, or let [Mentikat](/ai-visibility-tool/) check both features regularly.

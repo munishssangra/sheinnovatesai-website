@@ -1,6 +1,6 @@
 ---
 title: "Citation Outcome Engineering: measure, fix, measure again"
-description: "Our method for getting brands named in AI answers. We measure first, fix what the evidence shows, then ask AI the same questions again to see what really changed."
+description: "Our method for getting brands named in AI answers: measure what AI says, fix what the evidence shows, then ask again. Monthly plan from US$697."
 h1: See what really changed.
 crumb: Citation Outcome Engineering
 card: Citation Outcome Engineering
@@ -11,7 +11,7 @@ tint: "#D6D4FF"
 lede: "Most AI search advice stops at “do this and hope.” We measure first, fix what the evidence shows, then measure again."
 cta: call
 pic: coe
-proof: true
+proof: [["0 to 7 of 10", "questions cited in Perplexity. Software company, US, eight weeks", "/case-studies/"], ["4 of 5", "question types where Perplexity names the brand. B2B technology, UK, seven weeks", "/case-studies/"], ["Now named", "by ChatGPT in its chosen comparisons. AI startup, Canada, nine weeks", "/case-studies/"]]
 service: Citation Outcome Engineering
 price: 697
 tldr: "Citation Outcome Engineering is the method behind all our work. AEO, GEO and citation analysis are the tools. This is how we decide which one to use, and how we prove whether it worked."
@@ -24,7 +24,13 @@ faq:
     a: "We tell you, and we look at why. Sometimes AI hasn’t visited the page yet. Sometimes the gap is on another website, not yours. Either way the next step is based on what we saw."
   - q: How much does it cost?
     a: "The monthly plan starts at US$697, with a 3-month minimum, because one month is rarely enough to see a pattern. [See what’s included](/ai-seo-pricing/)."
-next_links: [/geo-vis-framework/, /case-studies/, /blog/ai-search-visibility-metrics-kpis/]
+next_links: [["/geo-vis-framework/", "The six checks we score with. Free to use yourself."], ["/blog/ai-search-visibility-metrics-kpis/", "How the numbers in your monthly report are worked out."], ["/ai-seo-pricing/", "What the monthly plan includes, next to a one-time project."]]
+next_title: "See the method up close"
+proof_title: "Before and after, in three projects"
+ctatext: "Talk through the monthly plan"
+updated: "2026-12-26"
+monthly: true
+proof_note: "Every business is different, so your result will be too."
 ---
 
 ## The three steps

@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "AI SEO vs traditional SEO: is SEO still relevant?"
-description: "Yes, SEO is still relevant. AI tools use search to find pages. See what stays the same, what changes with AI answers and how to split your time between the two."
+description: "Yes, SEO is still relevant, because AI tools use search to find pages. See what stays the same, what changes and how to split your time."
 h1: Is SEO still relevant in the age of AI?
 crumb: AI SEO vs traditional SEO
 card: AI SEO vs traditional SEO
@@ -22,7 +22,8 @@ faq:
     a: "Yes, for Google. For AI answers, mentions without a link can also help, because the tool reads the text."
   - q: Do I need a separate AI SEO budget?
     a: "Usually not at first. Move part of your content budget from new posts to improving your best pages."
-next_links: [/aeo-vs-geo-vs-ai-seo/, /what-is-llm-optimization/, /blog/organic-ctr-decline-ai-overviews-or-competitors/]
+next_links: [["/blog/organic-ctr-decline-ai-overviews-or-competitors/", "“My clicks are falling. Is it AI?” How to tell in ten minutes."], ["/google-ai-mode-seo/", "“How do I show up in Google’s AI answers?”"], ["/what-is-llm-optimization/", "“What does the AI part involve?” Six things that work."]]
+next_title: "Your next question, probably"
 ---
 
 ## What stays the same?

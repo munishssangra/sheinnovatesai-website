@@ -1,6 +1,6 @@
 ---
-title: "Content for AI answers: rewrite pages AI can quote"
-description: "We turn your key pages into clear answers AI tools can quote. See what we change, what Google says you can skip and what it costs. Your writer or ours."
+title: "LLM content strategy: pages AI can find and quote"
+description: "We turn your key pages into clear answers that ChatGPT and Google AI can quote. See our process, what you can skip and what it costs. Your writer or ours."
 h1: Pages that answer, so AI can quote them.
 crumb: Content for AI answers
 card: Content for AI answers
@@ -22,7 +22,10 @@ faq:
     a: "Yes. We give them a brief for each page: the question, the answer, the proof needed and what to cut."
   - q: What does it cost?
     a: "Two pages a month are part of the [monthly plan](/ai-seo-pricing/), from US$697. A project for up to 10 pages starts at US$1,200, and each extra page is US$45."
-next_links: [/aeo-services/, /what-is-llm-optimization/, /blog/why-your-brand-is-invisible-to-ai/]
+next_links: [["/what-is-aeo/", "See a weak page next to one AI can quote."], ["/blog/what-is-query-fanout-ai-search/", "Find the smaller questions your page should also answer."], ["/aeo-services/", "The full service: questions, pages, checks before and after."]]
+next_title: "Try it on one page first"
+ctatext: "Talk about your pages"
+updated: "2026-12-26"
 ---
 
 ## What makes a page worth quoting

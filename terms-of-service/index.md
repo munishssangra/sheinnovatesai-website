@@ -7,6 +7,7 @@ card: Terms of service
 blurb: "Payment, ownership, results and cancellation."
 tint: "#F3F4FC"
 lede: "Last updated 25 December 2026."
+updated: "2026-12-25"
 ---
 
 ## Agreement

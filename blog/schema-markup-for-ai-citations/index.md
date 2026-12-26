@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Schema markup and AI answers: what it does and doesn’t do"
-description: "Schema markup helps search engines read your facts, but it isn’t a shortcut into AI answers. See which types are worth adding, an example and how to test it."
+title: "Does schema markup help with AI answers? The facts"
+description: "Schema markup helps search engines read your facts, but it’s no shortcut into AI answers. See which types to add and what Google dropped in 2026."
 h1: "Does schema markup help with AI answers?"
 crumb: Schema markup and AI answers
 card: Does schema markup help with AI answers?
@@ -11,17 +11,20 @@ eyebrow: Check the claim
 parent: [Guides, /blog/]
 tint: "#FFE58A"
 published_on: "2026-04-08"
-updated: "2026-12-25"
+updated: "2026-12-26"
 box: audit
 tldr: "Schema is a set of labels in your page code. It helps search engines read your facts and can improve how you look in Google. Google says you don’t need it for its AI answers. Add the basics once, then spend your time on the content."
 faq:
   - q: Does FAQ schema get me into ChatGPT?
     a: "There’s no proof of that. ChatGPT reads the text of your page. A clear answer matters more than the label around it."
+  - q: Does FAQ schema still show in Google?
+    a: "No. Google stopped showing FAQ results on 7 May 2026. You can leave the labels in place, because unused ones cause no problems."
   - q: Can wrong schema hurt me?
     a: "Yes. Labels that don’t match the page, such as fake reviews, can lead to a manual action from Google."
   - q: Do I need a developer?
     a: "Not always. WordPress plugins such as Yoast and Rank Math, and shop systems such as Shopify, add the basics. Custom websites usually need help."
-next_links: [/schema-markup-services/, /blog/llms-txt-complete-guide/, /google-ai-mode-seo/]
+next_links: [["/schema-markup-services/", "Have it set up and tested in 5 working days."], ["/what-is-aeo/", "What does help AI quote you: a clear answer."], ["/blog/llms-txt-complete-guide/", "The other file people say you need. Do you?"]]
+next_title: "Where to go from here"
 ---
 
 > **Correction.** An earlier version of this guide called schema the best thing you can do for AI citations. Google’s guidance and newer evidence don’t support that, so we rewrote it.
@@ -57,7 +60,7 @@ People see “From US$247.” A machine sees text and has to guess that it’s a
 6. **LocalBusiness** If customers visit you.
 {:.steps}
 
-FAQ labels are fine when the questions are really on the page. Google now shows the extra FAQ result only for a small number of websites, so don’t expect a visible change.
+**What about FAQ labels?** On 7 May 2026 Google [stopped showing FAQ results](https://www.searchenginejournal.com/google-drops-faq-rich-results-from-search/574429/) for every website. The labels do no harm and still describe your page correctly, but they won’t change how you look in Google. Write questions for readers, not for the label.
 
 ## How do you test it?
 
