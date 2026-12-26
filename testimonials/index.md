@@ -8,6 +8,7 @@ blurb: "What clients say, and how to ask for a reference."
 eyebrow: Client reviews
 parent: [About Us, /about/]
 tint: "#FFE58A"
+lede: "One review you can check on Upwork, and one a client shared with us."
 cta: ref
 faq:
   - q: Are these reviews real?

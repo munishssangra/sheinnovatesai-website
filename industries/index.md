@@ -21,7 +21,7 @@ faq:
     a: "Yes, anywhere in the world. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
 next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Clinics, law firms and estate agents: AI takes your address, hours and reviews from listings. Fix those first."], ["/citation-analysis/", "Software and B2B: find the review websites and vendor lists AI uses in your category."], ["/blog/entity-seo-for-ai-search/", "Fintech, Web3 and consultants: make sure AI has your facts right before anything else."], ["/what-does-chatgpt-ads-cost/", "Online shops: see what a small ChatGPT Ads test costs before your next busy season."]]
 next_title: "Where to start in your industry"
-proof_title: "What changed for clients in these industries"
+proof_title: "What our work has changed so far"
 ctatext: "Ask about your industry"
 ctanote: "A free 30-minute call. If AI search isn’t worth it for you yet, we’ll say so."
 updated: "2026-12-26"
