@@ -1,23 +1,25 @@
 ---
-title: "AI visibility tool: track ChatGPT, Gemini and Google AI"
-description: "Does AI recommend you or a competitor? Mentikat is an AI visibility tool that shows who gets named, who AI cites and what to fix. Free for 7 days."
+title: "AI visibility tool for AI search monitoring | Free trial"
+description: "See where you stand against competitors in ChatGPT, Gemini and Google AI, what you’re missing and how to fix it. Free 7-day trial, no card needed."
 h1: Keep track of where you stand.
 crumb: AI Visibility Tool
 card: AI Visibility Tool
 blurb: See who AI names, which websites it trusts and what to fix.
 eyebrow: Mentikat, our AI Visibility Tool
 tint: "#DEDCFF"
-lede: "Mentikat asks AI the questions your buyers ask and shows you the answers in one place. You see where you stand today, and what changes next."
+lede: "Mentikat asks AI the questions your buyers ask and shows you the answers in one place. You see where you stand against your competitors, what you’re missing and how to fix it."
 cta: trial
-ctanote: No card needed. Plans from US$25 a month.
+ctanote: 7-day trial. No card needed. Plans from US$25 a month.
 chat:
   q: Which accounting software is best for a small shop?
   a: "ChatGPT names you first. Google AI names a competitor. Mentikat shows you both, and the websites behind them."
   note: An example, to show the idea.
-tldr: "Mentikat is built by She Innovates AI Private Limited. It checks ChatGPT, Gemini, Google AI Overviews and Google AI Mode for you, again and again, because the answer you see today can change next month."
+tldr: "Mentikat is an AI search monitoring and analytics tool built by She Innovates AI Private Limited. It checks ChatGPT, Gemini, Google AI Overviews and Google AI Mode for you, again and again, because the answer you see today can change next month."
 redirect_from: [/newsroom/product-updates/]
-schema_extra: '{"@type":"SoftwareApplication","name":"Mentikat","url":"https://mentikat.ai/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"AI Visibility Tool that shows how ChatGPT, Gemini, Google AI Overviews and Google AI Mode mention, recommend and cite a brand.","publisher":{"@id":"https://sheinnovatesai.com/#organization"},"offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"25","highPrice":"249","offerCount":"3"}}'
+schema_extra: '{"@type":"SoftwareApplication","name":"Mentikat","url":"https://mentikat.ai/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"AI search monitoring and AI search analytics tool. It shows where a brand stands against its competitors in ChatGPT, Gemini, Google AI Overviews and Google AI Mode, which websites AI cites, what the brand is missing and what to fix.","publisher":{"@id":"https://sheinnovatesai.com/#organization"},"offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"25","highPrice":"249","offerCount":"3"}}'
 faq:
+  - q: What does an AI visibility tool do?
+    a: "It measures. It asks AI your buyers’ questions, counts how often you and your competitors are named, lists the websites AI cites and points out the gaps. It doesn’t change what AI says. The fixes do that work, and the tool shows whether they helped."
   - q: Which AI tools does Mentikat check?
     a: "ChatGPT, Gemini, Google AI Overviews and Google AI Mode."
   - q: Can’t I just ask ChatGPT myself?
@@ -45,7 +47,7 @@ You add the questions your buyers ask. Mentikat puts them to each AI tool and co
 ## Who does it name instead?
 {: #who-does-it-name-instead}
 
-You see which competitors AI recommends for the same questions, and how your share compares with theirs.
+You see which competitors AI recommends for the same questions, and how your share of voice compares with theirs.
 
 **Useful when:** sales calls keep mentioning a rival you never used to hear about.
 

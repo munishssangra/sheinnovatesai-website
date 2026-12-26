@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "What is LLM optimization? How it works, steps and cost"
+title: "What is LLM optimization (LLM SEO)? Steps and cost"
 description: "LLM optimization helps ChatGPT, Gemini, Copilot and Perplexity find, understand and recommend your brand. See what works, what to skip and what it costs."
 h1: What is LLM optimization?
 card: What is LLM optimization?
@@ -11,7 +11,7 @@ tint: "#E9E7FF"
 updated: "2026-12-26"
 box: mentikat
 redirect_from: [/llm-optimization/, /blog/ai-search-shifts-marketers-cant-ignore-2026/]
-tldr: "LLM optimization is the work of helping AI tools such as ChatGPT and Gemini find, understand and name your brand. An LLM (large language model) is the technology behind them. The work is mostly clear pages, correct facts and real mentions."
+tldr: "LLM optimization, also called LLM SEO, is the work of helping AI tools such as ChatGPT and Gemini find, understand and name your brand. An LLM (large language model) is the technology behind them. The work is mostly clear pages, correct facts and real mentions."
 faq:
   - q: Is LLM optimization the same as GEO or AEO?
     a: "They overlap a lot. AEO is about answers on your pages. GEO is about your whole brand. LLM optimization is a wider name for both. [Compare the terms](/aeo-vs-geo-vs-ai-seo/)."

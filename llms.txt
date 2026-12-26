@@ -3,7 +3,7 @@ layout: null
 ---
 # She Innovates AI Private Limited
 
-> She Innovates AI Private Limited is an AI company that helps brands get recommended when buyers ask ChatGPT, Google AI Overviews, Google AI Mode or Gemini which vendor to hire, which product is best or where to buy. It offers AI SEO services, called AI Search Marketing (AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads), and makes Mentikat, an AI visibility tool. Women-led, based in Chandigarh, India, and works with clients worldwide.
+> She Innovates AI Private Limited is an AI company that helps brands get recommended when buyers ask ChatGPT, Google AI Overviews, Google AI Mode or Gemini which vendor to hire, which product is best or where to buy. It offers AI SEO services, called AI Search Marketing (AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads), and makes Mentikat, an AI search monitoring and analytics tool that shows brands where they stand against competitors, what they are missing and what to fix. Women-led, based in Chandigarh, India, and works with clients worldwide.
 
 - Founded: 3 November 2026 (work began 4 October 2025)
 - Directors: Tandeep Sangra (Director and Founder) and Munish Sangra (Director)

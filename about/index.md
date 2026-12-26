@@ -1,6 +1,6 @@
 ---
 title: "AI SEO company in India | She Innovates AI Private Limited"
-description: "Meet the women-led AI SEO company behind Mentikat: our two directors, recognition and offices in Chandigarh and Mohali, serving clients worldwide."
+description: "Meet the AI SEO company behind Mentikat, an AI search monitoring tool: our two directors, recognition and offices in India, serving clients worldwide."
 h1: "We help brands get named by AI."
 crumb: About Us
 card: About us
@@ -11,7 +11,7 @@ webpage: AboutPage
 lede: "She Innovates AI Private Limited is a women-led AI company from India. We offer AI SEO services, which we call AI Search Marketing, run ChatGPT Ads and build our own AI visibility tool, Mentikat."
 faq:
   - q: What does She Innovates AI Private Limited do?
-    a: "It helps brands get named when people ask ChatGPT, Gemini or Google AI what to choose. The company offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. It also makes [Mentikat](/ai-visibility-tool/), an AI visibility tool."
+    a: "It helps brands get named when people ask ChatGPT, Gemini or Google AI what to choose. The company offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. It also makes [Mentikat](/ai-visibility-tool/), an AI search monitoring tool that shows brands where they stand against competitors and what to fix."
   - q: Who owns and runs She Innovates AI Private Limited?
     a: "51% of the company is owned by women, and it has two directors. [Tandeep Sangra](https://www.linkedin.com/in/tandeep-sangra/) is Director and Founder, and [Munish Sangra](https://www.linkedin.com/in/munishsangra/) is Director. Both links open their LinkedIn profiles."
   - q: When was She Innovates AI Private Limited founded?
@@ -42,7 +42,7 @@ Both come from performance marketing, across Google Ads, Meta and LinkedIn.
 ## What we do
 
 - **AI Search Marketing** Five services that help AI find, trust and name your brand. [See all services](/services/)
-- **Mentikat** Our product that checks AI answers about your brand and keeps track of them. [See how it helps](/ai-visibility-tool/)
+- **Mentikat** Our AI search monitoring tool. It shows where you stand against competitors, what you’re missing and what to fix. [See how it helps](/ai-visibility-tool/)
 - **Women Founders Programme** Practical AI help for women who run a business. [Read about it](/women-founders/)
 {:.cards}
 

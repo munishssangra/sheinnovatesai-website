@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How to get ChatGPT to recommend your business"
+title: "ChatGPT SEO: get ChatGPT to recommend your business"
 description: "ChatGPT names a few brands and leaves the rest out. See how it chooses, what helps a small business get recommended and how to check your own name."
 h1: How do you get ChatGPT to recommend your business?
 crumb: How ChatGPT ranks brands
@@ -12,7 +12,7 @@ tint: "#D6D4FF"
 updated: "2026-12-26"
 box: mentikat
 redirect_from: [/blog/how-to-rank-in-chatgpt/, /blog/how-startups-outrank-competitors-in-chatgpt-perplexity/]
-tldr: "ChatGPT doesn’t keep a ranking list, so there’s no top spot to buy. It builds each answer from what it learned in training and what it finds on the web at that moment. Brands get named when several sources describe them clearly, for the exact thing the person asked."
+tldr: "ChatGPT doesn’t keep a ranking list, so there’s no top spot to buy. It builds each answer from what it learned in training and what it finds on the web at that moment. Brands get named when several sources describe them clearly, for the exact thing the person asked. Working on that is often called ChatGPT SEO."
 faq:
   - q: Can I pay to be recommended by ChatGPT?
     a: "No. You can buy an [ad below the answer](/how-chatgpt-ads-work/), marked as sponsored. The answer itself isn’t for sale."

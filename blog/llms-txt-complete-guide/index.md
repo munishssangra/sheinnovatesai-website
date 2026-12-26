@@ -1,7 +1,7 @@
 ---
 layout: post
 section: blog
-title: "What is llms.txt, and do you need it? What data says"
+title: "llms.txt: what it is and whether you need it"
 description: "llms.txt describes your website to AI tools, but Ahrefs found 97% of these files got no visits in a month. See when it’s worth making one and an example."
 h1: "Do you need an llms.txt file?"
 crumb: Do you need an llms.txt file?

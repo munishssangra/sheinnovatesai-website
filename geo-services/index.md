@@ -1,5 +1,5 @@
 ---
-title: "GEO services | Generative Engine Optimization agency"
+title: "GEO SEO services | Generative Engine Optimization agency"
 description: "AI recommends a few vendors and leaves the rest out. Our GEO agency builds the clear facts, content and mentions that help it trust and name your brand."
 h1: Be a brand AI trusts.
 crumb: GEO
@@ -15,6 +15,8 @@ proof: [["4 of 5 question types", "where Perplexity now names a UK B2B company, 
 service: Generative Engine Optimization (GEO)
 tldr: "GEO is the work of making your whole brand easy for AI to understand and trust, on your website and on others. As your GEO agency, we work on three parts: entity clarity, authority content and mentions on other websites."
 faq:
+  - q: Is GEO SEO the same as GEO?
+    a: "Most people who say “GEO SEO” mean Generative Engine Optimization, which is this service. Some mean SEO for one city or area, which is local SEO. If you need local SEO, start with your [business listings](/blog/ai-local-citation-cleanup-nap-correction/)."
   - q: What is entity clarity?
     a: "It means AI can tell exactly who you are: your name, what you sell, who runs the company and where you work. It breaks when your website, LinkedIn and listings say different things. [Read the guide](/blog/entity-seo-for-ai-search/)."
   - q: What is the difference between AEO and GEO?
@@ -30,7 +32,7 @@ next_title: "Before you decide on GEO"
 proof_title: "What GEO work has changed so far"
 ctatext: "Check your brand on a free call"
 ctanote: "30 minutes. We ask AI about you and show you what it says."
-updated: "2026-12-25"
+updated: "2026-12-26"
 proof_note: "Every business is different, so your result will be too."
 ---
 

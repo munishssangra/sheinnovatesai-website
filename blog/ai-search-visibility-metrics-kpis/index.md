@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "AI visibility metrics: 5 KPIs to track every month"
-description: "How often does AI name, recommend and cite you? Track five AI visibility KPIs, see how to work each one out and which free Google and Bing reports help."
+title: "AI visibility tracking: 5 metrics to check every month"
+description: "How often does AI name, recommend and cite you? AI visibility tracking starts with five metrics. See how to work each one out and which free reports help."
 h1: "Which AI visibility numbers should you track?"
 crumb: AI visibility numbers
 card: Which AI visibility numbers should you track?
@@ -14,7 +14,7 @@ published_on: "2026-09-06"
 updated: "2026-12-26"
 box: mentikat
 redirect_from: [/blog/ai-citation-monitoring-guide/]
-tldr: "Track five numbers: how often you’re named, how often you’re recommended, your share against competitors, how often your pages are cited, and enquiries that came through AI. Check them monthly with the same questions."
+tldr: "AI visibility tracking means checking the same buyer questions regularly and recording what AI says. Track five numbers: how often you’re named, how often you’re recommended, your share against competitors, how often your pages are cited, and enquiries that came through AI. Check them monthly with the same questions."
 faq:
   - q: What is a good AI visibility score?
     a: "There’s no universal number. Compare yourself with your two closest competitors on the same questions, and with your own result last month."

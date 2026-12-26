@@ -1,5 +1,5 @@
 ---
-title: "AI SEO for consultants and professional services"
+title: "AI SEO for consultants: get named when clients ask AI"
 description: "“Who are the best consultants for a small company?” Clients now ask AI. See how advisers get named, what to publish and which question to win first."
 h1: Be the expert AI recommends.
 crumb: Consultants and professional services

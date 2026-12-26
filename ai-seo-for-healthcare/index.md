@@ -1,5 +1,5 @@
 ---
-title: "AI SEO for healthcare: doctors, clinics and health tech"
+title: "AI SEO for healthcare: get your clinic named by AI"
 description: "“Why does my knee hurt?” Patients ask AI first, then choose a clinic. See what doctors and health companies should publish to be named, and what to avoid."
 h1: Be the clinic AI can vouch for.
 crumb: Healthcare and clinics

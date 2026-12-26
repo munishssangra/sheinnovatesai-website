@@ -1,6 +1,6 @@
 ---
-title: "AI SEO services: AEO, GEO, citations and ChatGPT Ads"
-description: "When buyers ask AI who to hire or what to buy, is your brand named? Compare our AI SEO services: AEO, GEO, citation work and ChatGPT Ads, with prices."
+title: "AI SEO and AI search optimization services: AEO, GEO"
+description: "When buyers ask AI who to hire or what to buy, are you named? Compare our AI search optimization services: AEO, GEO, citation work and ChatGPT Ads."
 h1: Get your brand into the answer.
 crumb: All services
 card: All AI Search Marketing services
@@ -13,6 +13,8 @@ proof: [["7 of 10 questions", "where Perplexity now cites a US software company,
 tldr: "Not sure what you need? Start with the [AI Visibility Audit](/ai-seo-pricing/), from US$247. It shows which AI answers leave you out and why, so you only pay for the work that fixes it."
 redirect_from: [/ai-visibility-consultant/, /ai-seo-for-agencies/]
 faq:
+  - q: What is AI search optimization?
+    a: "It is another name for AI SEO: the work of getting your brand found, trusted and named in AI answers. We do it through AEO, GEO, citation analysis and Citation Outcome Engineering. ChatGPT Ads are paid, so they sit beside it."
   - q: Do I need all five services?
     a: "No. Most brands start with one or two. The audit tells you which gap matters most, and we work on that first."
   - q: Do you work on my website, or only advise?
