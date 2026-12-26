@@ -1,5 +1,5 @@
 ---
-title: "AI SEO and AI search optimization services: AEO, GEO"
+title: "AI SEO services | AI SEO company for AEO, GEO, AI search"
 description: "When buyers ask AI who to hire or what to buy, are you named? Compare our AI search optimization services: AEO, GEO, citation work and ChatGPT Ads."
 h1: Get your brand into the answer.
 crumb: All services
