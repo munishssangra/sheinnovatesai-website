@@ -11,7 +11,7 @@ tint: "#FFC4DE"
 lede: "Before AI names a brand, it needs to know who you are and see that others vouch for you. We work on both."
 cta: call
 pic: geo
-proof: [["4 of 5 question types", "where Perplexity now names a UK B2B company, seven weeks after we fixed its facts and review profiles", "/case-studies/"], ["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks, five gaps fixed", "/case-studies/"], ["Our own research", "shows why self-made “best of” lists are a weak base, so we earn real mentions", "/newsroom/research/"]]
+proof: [["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks, five gaps fixed", "/case-studies/"], ["Our own research", "shows why self-made “best of” lists are a weak base, so we earn real mentions", "/newsroom/research/"]]
 service: Generative Engine Optimization (GEO)
 tldr: "GEO is the work of making your whole brand easy for AI to understand and trust, on your website and on others. We work on three parts: entity clarity, authority content and mentions on other websites."
 faq:

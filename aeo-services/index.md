@@ -11,7 +11,7 @@ tint: "#D6D4FF"
 lede: "Your buyers ask AI a question. We make sure your page holds the clearest answer, so AI can find it and quote it."
 cta: call
 pic: aeo
-proof: [["7 of 10 questions", "cited in Perplexity after 12 pages were rewritten to answer first. US software company, eight weeks", "/case-studies/"], ["303 citations", "in 30 days in Microsoft Copilot came from one clear page on our own website", "/case-studies/"]]
+proof: [["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"], ["303 of them", "came from one clear page that puts its answer first", "/case-studies/"]]
 service: Answer Engine Optimization (AEO)
 tldr: "AEO means writing and structuring your pages so AI tools can lift a clear answer from them. We find the questions buyers ask, answer them first, and check whether AI starts using your page."
 faq:
@@ -58,7 +58,7 @@ We start with questions people ask just before they buy.
 
 ## What we do
 
-1. **Find the questions** We use your sales calls, support emails, reviews and the communities your buyers read. Then we check who AI quotes today.
+1. **Find the questions** We use the prompt research in Mentikat, our own tool. It starts with real Google searches, then adds ideas from who you sell to and the searches AI runs. Then we check who AI quotes today.
 2. **Answer first** We put the answer at the top of the section and the detail below it. Each section makes sense on its own.
 3. **Make it readable** Clear headings, short lists, tables where people compare, and text that loads without scripts, so AI tools can read it.
 4. **Show who is speaking** A named author, a real date and links to evidence. Readers check these, and so do AI tools.

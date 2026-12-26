@@ -22,8 +22,8 @@ faq:
   - q: Is this different from SEO for B2B?
     a: "It builds on it. The new part is the questions: longer, more specific and often about risk. [Compare the two](/ai-seo-vs-traditional-seo/)."
   - q: How long before we appear in vendor lists?
-    a: "Nobody can give you a date. In our UK project the first clear change came after seven weeks. Review profiles and other people’s lists usually take longer than your own pages."
-next_links: [["/case-studies/", "The full UK project: the problem, the work, seven weeks."], ["/citation-analysis/", "See which analyst pages and directories AI uses in your field."], ["/llm-content-strategy/", "Turn locked PDFs into pages AI can read and quote."]]
+    a: "Nobody can give you a date. Review profiles and other people’s lists usually take longer than your own pages."
+next_links: [["/case-studies/", "Two projects: the problem, the work and what changed."], ["/citation-analysis/", "See which analyst pages and directories AI uses in your field."], ["/llm-content-strategy/", "Turn locked PDFs into pages AI can read and quote."]]
 next_title: "Next steps for a B2B team"
 ctatext: "Book a free call about your company"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
@@ -56,7 +56,3 @@ audience: "B2B technology companies"
 3. **Answer the security questions openly** A missing answer here can end the conversation.
 4. **Get onto the lists AI cites** Our [citation analysis](/citation-analysis/) shows which analyst pages, directories and magazines matter in your field.
 {:.steps}
-
-## A result from this field
-
-A UK B2B platform was missing from AI’s vendor answers. We worked on its page labels, comparison answers and review profiles. Seven weeks later it appeared for 4 of its 5 main question types in Perplexity. [Read the case study](/case-studies/).

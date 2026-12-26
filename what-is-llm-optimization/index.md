@@ -18,7 +18,7 @@ faq:
   - q: How much does LLM optimization cost?
     a: "With us, an audit starts at US$247, a project at US$1,200 and a monthly plan at US$697. [See what each includes](/ai-seo-pricing/). Many basics cost nothing but your time."
   - q: How long does LLM optimization take?
-    a: "There’s no fixed time. A changed page can be picked up in days, while being widely known takes months. In our own [projects](/case-studies/), the first clear changes came after seven to nine weeks."
+    a: "There’s no fixed time. A changed page can be picked up in days, while being widely known takes months. In one [client project](/case-studies/), the first clear change came after nine weeks."
   - q: Can I do it myself?
     a: "Yes, the first steps. Use our [free checklist](/ai-seo-checklist/). Get help when you’ve done the basics and AI still leaves you out."
   - q: Should I hire an LLM optimization consultant?

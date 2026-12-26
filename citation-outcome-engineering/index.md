@@ -11,7 +11,7 @@ tint: "#D6D4FF"
 lede: "To get recommended by AI, you need to know what it says now. Most AI search advice stops at “do this and hope.” We measure first, fix what the evidence shows, then measure again."
 cta: call
 pic: coe
-proof: [["0 to 7 of 10", "questions cited in Perplexity. Software company, US, eight weeks", "/case-studies/"], ["4 of 5", "question types where Perplexity names the brand. B2B technology, UK, seven weeks", "/case-studies/"], ["Now named", "by ChatGPT in its chosen comparisons. AI startup, Canada, nine weeks", "/case-studies/"]]
+proof: [["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"]]
 service: Citation Outcome Engineering
 price: 697
 tldr: "Citation Outcome Engineering is the method behind all our work. AEO, GEO and citation analysis are the tools. This is how we decide which one to use, and how we prove whether it worked."
@@ -26,7 +26,7 @@ faq:
     a: "The monthly plan starts at US$697, with a 3-month minimum, because one month is rarely enough to see a pattern. [See what’s included](/ai-seo-pricing/)."
 next_links: [["/geo-vis-framework/", "The six checks we score with. Free to use yourself."], ["/blog/ai-search-visibility-metrics-kpis/", "How the numbers in your monthly report are worked out."], ["/ai-seo-pricing/", "What the monthly plan includes, next to a one-time project."]]
 next_title: "See the method up close"
-proof_title: "Before and after, in three projects"
+proof_title: "What the method has changed so far"
 ctatext: "Talk through the monthly plan"
 updated: "2026-12-26"
 monthly: true

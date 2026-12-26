@@ -11,12 +11,12 @@ tint: "#FFE58A"
 cta: ref
 faq:
   - q: Are these reviews real?
-    a: "Yes. The first one is on Upwork, which checks that the client paid for the work. The other clients asked us not to show their names, so you can’t check those here. Ask us for a reference instead."
+    a: "Yes. The first one is on Upwork, which checks that the client paid for the work. The other client asked us not to show its name, so you can’t check that one here. Ask us for a reference instead."
   - q: Can I speak to a client?
     a: "Ask us on the call. We’ll check with a client first, and connect you if they agree."
-next_links: [["/case-studies/", "The same projects, with what we did and what we measured."], ["/ai-seo-pricing/", "What the first step costs and what you get for it."]]
+next_links: [["/case-studies/", "What we did in two projects, and what we measured."], ["/ai-seo-pricing/", "What the first step costs and what you get for it."]]
 next_title: "The work behind these words"
-updated: "2026-12-25"
+updated: "2026-12-26"
 ---
 
 ## Verified on Upwork
@@ -27,16 +27,8 @@ updated: "2026-12-25"
 
 ## Shared with us directly
 
-> “We went from zero AI citations to appearing in Perplexity for 7 of our top 10 target queries in under 8 weeks.”
->
-> Founder, software company, United States
-
-> “Our sales team noticed a significant increase in inbound leads who heard about us through AI research.”
->
-> Head of Growth, B2B technology company, United Kingdom
-
 > “We had no idea how invisible we were to AI systems despite ranking well on Google. Tandeep mapped every gap and gave us a week-by-week plan to fix it.”
 >
 > Co-founder, AI start-up, Canada
 
-The work behind these three is in our [case studies](/case-studies/).
+The work behind this one is in our [case studies](/case-studies/).

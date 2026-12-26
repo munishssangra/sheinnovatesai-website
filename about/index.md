@@ -24,7 +24,7 @@ faq:
     a: "We work with businesses anywhere in the world, online. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
   - q: Where is She Innovates AI Private Limited based?
     a: "In India. The registered office is at Office No. 28, First Floor, Plot 191, Industrial Area Phase II, Chandigarh 160002. The company is also incubated at the Technology Business Incubator (TBI) of IISER Mohali, Knowledge City, Sector 81, SAS Nagar (Mohali), Punjab 140306."
-next_links: [["/case-studies/", "Four projects with the starting point, the work and the numbers."], ["/testimonials/", "What clients said, and which review you can verify."], ["/newsroom/research/", "The two papers behind how we work, in plain English."]]
+next_links: [["/case-studies/", "Two projects with the starting point, the work and the numbers."], ["/testimonials/", "What clients said, and which review you can verify."], ["/newsroom/research/", "The two papers behind how we work, in plain English."]]
 next_title: "Check us for yourself"
 updated: "2026-12-26"
 ---

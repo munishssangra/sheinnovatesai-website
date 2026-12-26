@@ -12,7 +12,7 @@ lede: "Our team asks AI the questions your buyers ask, checks your website, and 
 cta: audit
 ctanote: "If you continue with us, the price comes off your next project."
 pic: audit
-proof: [["4 projects", "with the problem, the work and the result", "/case-studies/"], ["1 verified review", "on Upwork, and how to ask for a client reference", "/testimonials/"], ["2 papers", "on AI citations by the person who leads the work", "/newsroom/research/"]]
+proof: [["2 projects", "with the problem, the work and the result", "/case-studies/"], ["1 verified review", "on Upwork, and how to ask for a client reference", "/testimonials/"], ["2 papers", "on AI citations by the person who leads the work", "/newsroom/research/"]]
 service: AI Visibility Audit
 price: 247
 tldr: "An AI Visibility Audit costs from US$247. You get 20 buyer questions checked in ChatGPT, Gemini and Google AI, a competitor comparison, a website check, a 90-day plan and a one-hour call. It takes 3 working days."

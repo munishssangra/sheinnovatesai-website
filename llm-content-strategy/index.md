@@ -25,7 +25,7 @@ faq:
 next_links: [["/what-is-aeo/", "See a weak page next to one AI can quote."], ["/blog/what-is-query-fanout-ai-search/", "Find the smaller questions your page should also answer."], ["/aeo-services/", "The full service: questions, pages, checks before and after."]]
 next_title: "Try it on one page first"
 ctatext: "Talk about your pages"
-updated: "2026-12-25"
+updated: "2026-12-26"
 ---
 
 ## What makes a page worth quoting
@@ -39,7 +39,7 @@ updated: "2026-12-25"
 ## What we do
 
 1. **Sort your pages** Keep, improve, combine or remove. Weak copies of the same page compete with each other.
-2. **List the questions** From sales calls, support emails and what AI is asked in your field.
+2. **List the questions** We find what buyers ask AI in your field, using the prompt research in Mentikat, our own tool.
 3. **Collect your knowledge** A short interview with the person who knows the topic best.
 4. **Write or brief** We rewrite the page, or hand your writer a one-page brief.
 5. **Link and label** Each page points to the next useful one, with [schema](/schema-markup-services/) that matches.
