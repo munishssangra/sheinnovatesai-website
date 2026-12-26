@@ -58,7 +58,7 @@ We start with questions people ask just before they buy.
 
 ## What we do
 
-1. **Find the questions** We use the prompt research in Mentikat, our own tool. It starts with real Google searches, then adds ideas from who you sell to and the searches AI runs. Then we check who AI quotes today.
+1. **Find the questions** We use your sales calls, support emails, reviews and the communities your buyers read. Then we check who AI quotes today.
 2. **Answer first** We put the answer at the top of the section and the detail below it. Each section makes sense on its own.
 3. **Make it readable** Clear headings, short lists, tables where people compare, and text that loads without scripts, so AI tools can read it.
 4. **Show who is speaking** A named author, a real date and links to evidence. Readers check these, and so do AI tools.
