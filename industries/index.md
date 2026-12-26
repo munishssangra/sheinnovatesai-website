@@ -24,7 +24,7 @@ next_title: "Where to start in your industry"
 proof_title: "What changed for clients in these industries"
 ctatext: "Ask about your industry"
 ctanote: "A free 30-minute call. If AI search isn’t worth it for you yet, we’ll say so."
-updated: "2026-12-26"
+updated: "2026-12-25"
 webpage: CollectionPage
 lists: [/ai-seo-for-saas/, /ai-seo-for-b2b-tech/, /ai-seo-for-web3/, /ai-seo-for-healthcare/, /ai-seo-for-law-firms/, /ai-seo-for-fintech/, /ai-seo-for-consultants/, /ai-seo-for-real-estate/, /ai-seo-for-ecommerce/]
 proof_note: "Every business is different, so your result will be too."

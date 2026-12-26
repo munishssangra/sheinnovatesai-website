@@ -28,7 +28,7 @@ next_links: [["/schema-markup-services/", "Labels that show price and stock corr
 next_title: "Next steps for an online shop"
 ctatext: "See what AI says about your shop"
 ctanote: "A free 30-minute call. We ask AI the questions your shoppers ask."
-updated: "2026-12-26"
+updated: "2026-12-25"
 topic: "Electronic commerce"
 service: "AI Search Marketing for online shops"
 audience: "Online shops"

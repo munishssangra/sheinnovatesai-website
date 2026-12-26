@@ -28,7 +28,7 @@ next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Correct your p
 next_title: "Next steps for a law firm"
 ctatext: "See what AI says about your firm"
 ctanote: "A free 30-minute call. We ask AI the questions your clients ask."
-updated: "2026-12-26"
+updated: "2026-12-25"
 topic: "Legal services"
 service: "AI Search Marketing for law firms"
 audience: "Law firms"

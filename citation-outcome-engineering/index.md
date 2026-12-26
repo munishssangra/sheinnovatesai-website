@@ -28,7 +28,7 @@ next_links: [["/geo-vis-framework/", "The six checks we score with. Free to use 
 next_title: "See the method up close"
 proof_title: "Before and after, in three projects"
 ctatext: "Talk through the monthly plan"
-updated: "2026-12-26"
+updated: "2026-12-25"
 monthly: true
 proof_note: "Every business is different, so your result will be too."
 ---

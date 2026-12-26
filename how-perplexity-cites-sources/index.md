@@ -24,6 +24,7 @@ faq:
     a: "Not at the moment. It checks ChatGPT, Gemini, Google AI Overviews and Google AI Mode."
 next_links: [["/citation-analysis/", "Turn a list of sources into a list of actions."], ["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "Check that PerplexityBot can open your pages."], ["/how-chatgpt-ranks-brands/", "How ChatGPT differs, and where the same work helps."]]
 next_title: "What to do with the sources you find"
+published_on: "2026-04-09"
 ---
 
 ## What happens when someone asks a question?

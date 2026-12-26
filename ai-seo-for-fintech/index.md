@@ -25,7 +25,7 @@ next_links: [["/blog/entity-seo-for-ai-search/", "Test in two minutes if AI has 
 next_title: "Next steps for a fintech brand"
 ctatext: "See what AI says about your brand"
 ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
-updated: "2026-12-26"
+updated: "2026-12-25"
 topic: "Financial technology"
 service: "AI Search Marketing for Fintech companies"
 audience: "Fintech companies"

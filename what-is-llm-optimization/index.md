@@ -27,6 +27,7 @@ faq:
     a: "No. Google says it ignores it, and other AI companies haven’t confirmed they use it. [Read more](/blog/llms-txt-complete-guide/)."
 next_links: [["/ai-seo-checklist/", "50 checks, free. Find your weak spot first."], ["/blog/why-your-brand-is-invisible-to-ai/", "AI leaves you out? Find your reason with three tests."], ["/services/", "Agency, tool or your own team? How to choose."]]
 next_title: "Start with one of these"
+published_on: "2026-04-09"
 ---
 
 ## Why does it matter now?

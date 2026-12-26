@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Organic traffic drop: AI Overviews or competitors?"
-description: "Fewer clicks can come from AI Overviews or a lost position. See how to tell the difference in Google Search Console and what to do in each case."
+title: "Organic traffic drop: AI, competitors or an update?"
+description: "Fewer clicks can come from AI Overviews, a competitor or a Google update. See how to tell in Search Console, with the latest update dates."
 h1: "Fewer clicks from Google: AI or competitors?"
 crumb: "Fewer clicks: AI or competitors?"
 card: "Fewer clicks from Google: AI or competitors?"
@@ -14,7 +14,7 @@ published_on: "2026-06-13"
 updated: "2026-12-26"
 box: audit
 redirect_from: [/blog/ai-overviews-stealing-transactional-traffic-how-to-get-it-back/]
-tldr: "Open Search Console and compare position with clicks. Same position, fewer clicks: an AI answer is probably taking them. Lower position, fewer clicks: a competitor passed you. The two need different fixes."
+tldr: "Open Search Console and compare position with clicks. Same position, fewer clicks: an AI answer is probably taking them. Lower position, fewer clicks: a competitor passed you. If many pages fell on the same days, check the dates of Google’s updates."
 faq:
   - q: Do AI Overviews always reduce clicks?
     a: "Usually, but not equally. Seer Interactive found about 2.1% of searches led to a click when the brand was cited in the AI Overview, and 0.9% when it wasn’t. Without an AI Overview it was about 3.3%."
@@ -22,6 +22,8 @@ faq:
     a: "For most businesses, no. Google now has a switch in Search Console that removes you from its AI answers without changing your normal results, but then a competitor is named there instead. It can make sense for publishers who live from page views."
   - q: Will the clicks come back?
     a: "Some did. Clicks on searches with AI Overviews rose from 1.3% in December 2025 to 2.4% in February 2026 in the same study. Plan as if most simple questions will stay on Google’s page."
+  - q: Did a Google update cause my traffic drop?
+    a: "Check the dates. If clicks fell while an update was rolling out and your position fell too, it may be the cause. If your position stayed the same, look for an AI answer or another box above you instead."
 next_links: [["/google-ai-mode-seo/", "It was an AI answer: how to be cited in it."], ["/what-is-aeo/", "Your page buries the answer: how to put it first."], ["/blog/ai-search-visibility-metrics-kpis/", "Clicks tell half the story: what else to count."]]
 next_title: "Once you know the cause"
 ---
@@ -53,6 +55,24 @@ Seer Interactive looked at [5.47 million searches from 53 brands](https://search
 | AI Overview, brand not cited | About 0.9% |
 
 Being cited doesn’t bring all clicks back. It’s still more than twice as good as being left out.
+
+## Was it a Google update?
+
+Compare the day your clicks fell with these dates.
+
+| Google update | Started | Finished |
+|---|---|---|
+| November 2026 core update | 10 November | 24 November |
+| December 2026 core update | 2 December | 18 December |
+| December 2026 spam update | 8 December | 9 December |
+| January 2027 core update | Announced for January 2027 | |
+
+Dates are from Google’s [Search Status Dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history), as [reported here](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html). We last checked on 26 December 2026.
+
+- **A core update** changes how Google judges all pages. [Google’s advice](https://developers.google.com/search/docs/appearance/core-updates) is to wait a full week after it ends, then compare with the week before it began. Avoid quick fixes.
+- **A spam update** goes after pages that break Google’s [spam policies](https://developers.google.com/search/docs/essentials/spam-policies), such as mass-produced pages or hidden text.
+- **The January update** looks at freshness, among other things. Changing the date on an old page doesn’t make it fresh. Correct what is out of date, then change the date.
+{:.ticks}
 
 ## If an AI answer took your clicks
 

@@ -30,7 +30,7 @@ next_title: "Before you decide on GEO"
 proof_title: "What GEO work has changed so far"
 ctatext: "Check your brand on a free call"
 ctanote: "30 minutes. We ask AI about you and show you what it says."
-updated: "2026-12-26"
+updated: "2026-12-25"
 proof_note: "Every business is different, so your result will be too."
 ---
 

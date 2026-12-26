@@ -25,7 +25,7 @@ faq:
 next_links: [["/what-is-aeo/", "See a weak page next to one AI can quote."], ["/blog/what-is-query-fanout-ai-search/", "Find the smaller questions your page should also answer."], ["/aeo-services/", "The full service: questions, pages, checks before and after."]]
 next_title: "Try it on one page first"
 ctatext: "Talk about your pages"
-updated: "2026-12-26"
+updated: "2026-12-25"
 ---
 
 ## What makes a page worth quoting

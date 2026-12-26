@@ -30,7 +30,7 @@ next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Fix wrong phon
 next_title: "Next steps for a clinic"
 ctatext: "See what AI says about your clinic"
 ctanote: "A free 30-minute call. We ask AI the questions your patients ask."
-updated: "2026-12-26"
+updated: "2026-12-25"
 topic: "Healthcare"
 service: "AI Search Marketing for doctors, clinics and health technology companies"
 audience: "Doctors, clinics and health technology companies"

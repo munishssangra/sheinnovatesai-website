@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ChatGPT Ads cost: minimum spend, CPC, CPM and budget"
-description: "ChatGPT Ads need at least US$25 a day. See minimum spend by currency, reported CPC and CPM, what changes in January 2027 and a sample first budget."
+description: "ChatGPT Ads need at least US$25 a day. See minimum spend by currency, reported CPC and CPM, the January 2027 bidding rule and a sample first budget."
 h1: What do ChatGPT Ads cost?
 card: What do ChatGPT Ads cost?
 blurb: The daily minimum, how bids work and a sensible first budget.
@@ -76,11 +76,11 @@ OpenAI says it doesn’t publish average prices. These ranges come from [adverti
 
 Be careful with anyone who promises you a fixed price per click.
 
-## What changes on 1 January 2027?
+## Can you set a maximum price per click?
 
-Until now you could set the most you’d pay for a click. [From 1 January 2027](https://searchengineland.com/chatgpt-ads-adds-target-cpa-and-cpc-bidding-expands-product-campaign-controls-501868) that setting goes away. You’ll set a **target** instead: a target price per click or per action. The system aims for that average, so a single click can cost more or less.
+Only until 31 December 2026. [From 1 January 2027](https://searchengineland.com/chatgpt-ads-adds-target-cpa-and-cpc-bidding-expands-product-campaign-controls-501868) you set a **target** instead: a target price per click or per action. The system aims for that average, so a single click can cost more or less.
 
-If your campaign uses a maximum bid, choose your target before that date and watch the first week closely.
+If your campaign started with a maximum bid, choose a target and watch the first week closely.
 
 ## How much should a first test cost?
 

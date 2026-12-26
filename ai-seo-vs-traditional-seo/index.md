@@ -24,6 +24,7 @@ faq:
     a: "Usually not at first. Move part of your content budget from new posts to improving your best pages."
 next_links: [["/blog/organic-ctr-decline-ai-overviews-or-competitors/", "“My clicks are falling. Is it AI?” How to tell in ten minutes."], ["/google-ai-mode-seo/", "“How do I show up in Google’s AI answers?”"], ["/what-is-llm-optimization/", "“What does the AI part involve?” Six things that work."]]
 next_title: "Your next question, probably"
+published_on: "2026-04-09"
 ---
 
 ## What stays the same?

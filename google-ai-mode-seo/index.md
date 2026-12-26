@@ -24,6 +24,7 @@ faq:
     a: "They can, mostly for simple questions that Google can answer on the page. Being named inside the answer matters more there. [How to tell what caused your drop](/blog/organic-ctr-decline-ai-overviews-or-competitors/)."
 next_links: [["/blog/what-is-query-fanout-ai-search/", "Why AI Mode rewards pages that answer the next question too."], ["/blog/organic-ctr-decline-ai-overviews-or-competitors/", "Fewer clicks already? Find out what took them."], ["/blog/schema-markup-for-ai-citations/", "What schema still does for you in Google."]]
 next_title: "Keep going"
+published_on: "2026-04-09"
 ---
 
 ## AI Overviews and AI Mode are different

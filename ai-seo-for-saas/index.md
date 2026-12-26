@@ -28,7 +28,7 @@ next_links: [["/case-studies/", "How a US software company went from zero to 7 o
 next_title: "Next steps for a SaaS team"
 ctatext: "See what AI says about your product"
 ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
-updated: "2026-12-26"
+updated: "2026-12-25"
 topic: "Software as a service (SaaS)"
 service: "AI Search Marketing for SaaS and AI product companies"
 audience: "SaaS and AI product companies"

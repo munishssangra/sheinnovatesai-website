@@ -25,6 +25,7 @@ faq:
     a: "Fixing wrong facts can show in weeks. Earning trust from other websites takes months. Any fixed promise is a guess."
 next_links: [["/blog/entity-seo-for-ai-search/", "Step two and three in detail: get your facts straight."], ["/how-chatgpt-ranks-brands/", "Why ChatGPT names some brands and skips others."], ["/geo-services/", "Rather have it done? What we work on, in order."]]
 next_title: "Go one step deeper"
+published_on: "2026-04-09"
 ---
 
 ## How does GEO work?

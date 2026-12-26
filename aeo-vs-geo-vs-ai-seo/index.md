@@ -22,6 +22,7 @@ faq:
     a: "They’re other names for the same kind of work. Ask what someone will actually do, not which letters they use."
 next_links: [["/what-is-aeo/", "AI quotes other people’s pages? Start with AEO."], ["/what-is-geo/", "AI doesn’t know you, or gets you wrong? Start with GEO."], ["/ai-seo-vs-traditional-seo/", "Wondering if SEO still matters? The short answer is yes."]]
 next_title: "Read the one you need"
+published_on: "2026-04-09"
 ---
 
 ## Side by side

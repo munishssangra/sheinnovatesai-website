@@ -27,7 +27,7 @@ next_links: [["/blog/entity-seo-for-ai-search/", "Write down who you are once, a
 next_title: "Next steps for a Web3 project"
 ctatext: "See what AI says about your project"
 ctanote: "A free 30-minute call. We ask AI the questions your users ask."
-updated: "2026-12-26"
+updated: "2026-12-25"
 topic: "Web3"
 service: "AI Search Marketing for Web3 projects"
 audience: "Web3 projects"

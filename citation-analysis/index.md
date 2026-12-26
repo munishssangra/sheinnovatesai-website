@@ -29,7 +29,7 @@ faq:
 next_links: [["/citation-outcome-engineering/", "We fix the gaps with you, then ask AI the same questions again."], ["/ai-visibility-tool/", "Watch the same sources yourself, from US$25 a month."], ["/blog/which-social-platforms-improve-ai-search-visibility/", "Reddit, YouTube or LinkedIn on your list? How to choose one."]]
 next_title: "Once you have the list of sources"
 proof_title: "The research behind this service"
-updated: "2026-12-26"
+updated: "2026-12-25"
 ---
 
 ## What you find out

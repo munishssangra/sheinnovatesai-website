@@ -22,6 +22,7 @@ faq:
     a: "Ask AI the same questions before and after your changes. Look for your name, your link and whether the answer is correct. [Which numbers to track](/blog/ai-search-visibility-metrics-kpis/)."
 next_links: [["/ai-seo-checklist/", "Check your own pages. Section 3 is all about clear answers."], ["/what-is-geo/", "The other half: getting your brand trusted and named."], ["/aeo-services/", "Rather have it done? What we change and what it costs."]]
 next_title: "Now try it"
+published_on: "2026-04-09"
 ---
 
 ## A quick example

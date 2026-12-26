@@ -24,6 +24,7 @@ faq:
     a: "llms.txt, voice markup and review stars added by hand. Newer evidence shows they don’t help, or they break Google’s rules."
 next_links: [["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "Low on section 1? Check if a firewall keeps AI out."], ["/blog/why-your-brand-is-invisible-to-ai/", "Good score, still not named? Look for one of these seven reasons."], ["/ai-seo-pricing/", "Want someone to check it for you? The audit starts at US$247."]]
 next_title: "What to do with your score"
+published_on: "2026-04-09"
 ---
 
 <p class="score"><span>0</span> of 50 done</p>

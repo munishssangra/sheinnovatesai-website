@@ -26,6 +26,7 @@ faq:
     a: "Nobody can give you a fixed time. A page change can be picked up in days. Being widely known takes months. Check monthly and look at the trend."
 next_links: [["/blog/what-is-query-fanout-ai-search/", "The hidden searches behind one question, and how to cover them."], ["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "Make sure ChatGPT’s crawler isn’t locked out."], ["/blog/which-social-platforms-improve-ai-search-visibility/", "Where a mention outside your website helps most."]]
 next_title: "Put it to work"
+published_on: "2026-04-09"
 ---
 
 ## Where do the names come from?

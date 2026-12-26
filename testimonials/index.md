@@ -16,7 +16,7 @@ faq:
     a: "Ask us on the call. We’ll check with a client first, and connect you if they agree."
 next_links: [["/case-studies/", "The same projects, with what we did and what we measured."], ["/ai-seo-pricing/", "What the first step costs and what you get for it."]]
 next_title: "The work behind these words"
-updated: "2026-12-26"
+updated: "2026-12-25"
 ---
 
 ## Verified on Upwork

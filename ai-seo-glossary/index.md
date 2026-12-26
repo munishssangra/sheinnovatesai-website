@@ -19,6 +19,7 @@ faq:
 next_links: [["/aeo-vs-geo-vs-ai-seo/", "The three terms people mix up most, side by side."], ["/how-chatgpt-ranks-brands/", "How mentions and citations turn into a recommendation."]]
 next_title: "Know the words? See them at work"
 terms: true
+published_on: "2026-04-09"
 ---
 
 ## The names for the work

@@ -9,7 +9,7 @@ eyebrow: Guides
 tint: "#E9E7FF"
 lede: "Pick the question you have. Each guide starts with the answer."
 redirect_from: [/blog/blog-post-template/]
-updated: "2026-12-26"
+updated: "2026-12-25"
 webpage: CollectionPage
 lists: guides
 ---

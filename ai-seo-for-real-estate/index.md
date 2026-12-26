@@ -26,7 +26,7 @@ next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Match your nam
 next_title: "Next steps for an agent"
 ctatext: "See what AI says about your agency"
 ctanote: "A free 30-minute call. We ask AI the questions your buyers ask."
-updated: "2026-12-26"
+updated: "2026-12-25"
 topic: "Real estate"
 service: "AI Search Marketing for real estate agents and agencies"
 audience: "Real estate agents and agencies"

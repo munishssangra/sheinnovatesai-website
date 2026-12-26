@@ -30,7 +30,7 @@ next_title: "Before you decide on AEO"
 proof_title: "What AEO work has changed so far"
 ctatext: "Check your pages on a free call"
 ctanote: "30 minutes. We ask AI your buyers’ questions with you."
-updated: "2026-12-26"
+updated: "2026-12-25"
 proof_note: "Every business is different, so your result will be too."
 ---
 
