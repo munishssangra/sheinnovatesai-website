@@ -2,6 +2,7 @@
 title: "AI SEO services | AI SEO company for AEO, GEO, AI search"
 description: "When buyers ask AI who to hire or what to buy, are you named? Compare our AI search optimization services: AEO, GEO, citation work and ChatGPT Ads."
 h1: Get your brand into the answer.
+schema_extra: '{"@type":"Service","@id":"https://sheinnovatesai.com/services/#service","name":"AI SEO services","alternateName":"AI Search Marketing","serviceType":"AI SEO","description":"AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads, done by our team for brands that want to be named in AI answers.","provider":{"@id":"https://sheinnovatesai.com/#organization"},"areaServed":"Worldwide","url":"https://sheinnovatesai.com/services/"}'
 crumb: All services
 card: All AI Search Marketing services
 blurb: Compare the five services and find the one that fits.
