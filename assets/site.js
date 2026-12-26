@@ -123,13 +123,19 @@ document.querySelectorAll('.prose table').forEach((t) => {
   t.querySelectorAll('tbody tr').forEach((r) => [...r.cells].forEach((c, i) => { if (i && heads[i]) c.dataset.label = heads[i]; }));
 });
 
-// Homepage banner: soft water ripples follow the cursor. The drawing stops when the water is still, and never starts with reduced motion.
+// Homepage banner: soft water ripples follow the cursor. Nothing is created until the first move, the drawing stops when the
+// water is still or the banner is off screen, and it turns itself off on a slow device. It never starts with reduced motion.
 const banner = document.querySelector('[data-hero]');
-if (banner && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const canvas = document.createElement('canvas'), ctx = canvas.getContext('2d'), cell = 5;
-  canvas.setAttribute('aria-hidden', 'true'); canvas.className = 'ripple'; banner.prepend(canvas);
+if (banner) {
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
+  let canvas, ctx, cell = 5, off = false, cost = 0, drawn = 0;
   let w = 0, h = 0, now, before, image, running = false, last = 0, lastX = null, lastY = null;
   const size = () => {
+    if (!canvas) {
+      canvas = document.createElement('canvas'); ctx = canvas.getContext('2d');
+      canvas.setAttribute('aria-hidden', 'true'); canvas.className = 'ripple'; banner.prepend(canvas);
+    }
+    cell = Math.max(5, Math.sqrt(banner.clientWidth * banner.clientHeight / 50000)); // big screens keep the same amount of work
     w = Math.ceil(banner.clientWidth / cell) + 2; h = Math.ceil(banner.clientHeight / cell) + 2;
     canvas.width = w; canvas.height = h; now = new Float32Array(w * h); before = new Float32Array(w * h); image = ctx.createImageData(w, h);
   };
@@ -160,10 +166,15 @@ if (banner && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const frame = (t) => {
     if (t - last < 15) { requestAnimationFrame(frame); return; }
     last = t;
-    if (step() < 0.05) { now.fill(0); before.fill(0); ctx.clearRect(0, 0, w, h); running = false; return; }
-    paint(); requestAnimationFrame(frame);
+    const start = performance.now(), still = !w || off || calm.matches || banner.getBoundingClientRect().bottom < 0 || step() < 0.05;
+    if (still) { now.fill(0); before.fill(0); ctx.clearRect(0, 0, canvas.width, canvas.height); running = false; return; }
+    paint();
+    cost += performance.now() - start; drawn++;
+    if (drawn === 20) { if (cost / drawn > 8) off = true; cost = drawn = 0; }
+    requestAnimationFrame(frame);
   };
   const touch = (x, y, r, force) => {
+    if (off || calm.matches) return;
     if (!w) size();
     drop(x / cell, y / cell, r, force);
     if (!running) { running = true; requestAnimationFrame(frame); }
