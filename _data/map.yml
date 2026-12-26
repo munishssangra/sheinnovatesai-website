@@ -1,0 +1,31 @@
+# Every page of the website, grouped. The site map and the "All guides" page read this list.
+- name: Start here
+  guide: true
+  text: New to AI search? Begin with these.
+  urls: [/what-is-llm-optimization/, /what-is-aeo/, /what-is-geo/, /aeo-vs-geo-vs-ai-seo/, /ai-seo-vs-traditional-seo/, /ai-seo-checklist/, /ai-seo-glossary/]
+- name: ChatGPT Ads
+  guide: true
+  text: Costs, rules and your first campaign.
+  urls: [/what-does-chatgpt-ads-cost/, /how-chatgpt-ads-work/, /blog/chatgpt-ads-101/]
+- name: How AI tools choose
+  guide: true
+  text: Why some brands get named and others don’t.
+  urls: [/how-chatgpt-ranks-brands/, /google-ai-mode-seo/, /how-perplexity-cites-sources/, /blog/what-is-query-fanout-ai-search/, /blog/which-social-platforms-improve-ai-search-visibility/, /blog/llm-recommendations-bias-self-promotion/]
+- name: Fix a problem
+  guide: true
+  text: Something isn’t working? Find the cause.
+  urls: [/blog/why-your-brand-is-invisible-to-ai/, /blog/geo-problem-firewall-cloudflare-ai-crawlers/, /blog/entity-seo-for-ai-search/, /blog/ai-local-citation-cleanup-nap-correction/, /blog/schema-markup-for-ai-citations/, /blog/llms-txt-complete-guide/]
+- name: Measure it
+  guide: true
+  text: Numbers worth tracking, and how to read them.
+  urls: [/blog/ai-search-visibility-metrics-kpis/, /blog/organic-ctr-decline-ai-overviews-or-competitors/, /geo-vis-framework/]
+- name: AI Search Marketing
+  urls: [/services/, /aeo-services/, /geo-services/, /citation-analysis/, /citation-outcome-engineering/, /chatgpt-ads/, /ai-seo-pricing/, /schema-markup-services/, /llm-content-strategy/]
+- name: By industry
+  guide: true
+  text: What buyers ask AI in your field, and what to do.
+  urls: [/industries/, /ai-seo-for-saas/, /ai-seo-for-b2b-tech/, /ai-seo-for-healthcare/, /ai-seo-for-real-estate/, /ai-seo-for-law-firms/, /ai-seo-for-ecommerce/, /ai-seo-for-fintech/, /ai-seo-for-consultants/, /ai-seo-for-web3/]
+- name: Product and programme
+  urls: [/ai-visibility-tool/, /women-founders/]
+- name: Company
+  urls: [/about/, /tandeep-sangra/, /case-studies/, /testimonials/, /newsroom/, /newsroom/research/, /blog/, /contact/, /privacy-policy/, /terms-of-service/]

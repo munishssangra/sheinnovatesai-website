@@ -1,0 +1,1 @@
+{% assign t = nil %}{% for p in site.pages %}{% assign pu = p.url | replace: 'index.html', '' %}{% if pu == include.link %}{% assign t = p %}{% break %}{% endif %}{% endfor %}{"@type":"ListItem","position":{{ include.n }},"name":{{ t.card | default: t.h1 | jsonify }},"url":{{ include.link | prepend: site.url | jsonify }}}

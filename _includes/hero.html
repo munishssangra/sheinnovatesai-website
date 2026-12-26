@@ -1,0 +1,23 @@
+{% assign co = site.data.company %}
+<section class="hero{% if page.pic or page.chat or page.photo %} two{% endif %}" style="--t:{{ page.tint | default: '#E9E7FF' }}">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{% if page.parent %}<a href="{{ page.parent[1] }}">{{ page.parent[0] }}</a>{% endif %}<span aria-current="page">{{ page.crumb | default: page.h1 }}</span></nav>
+<div class="hg"><div>
+{% if page.eyebrow %}<p class="eye">{{ page.eyebrow }}</p>{% endif %}
+<h1>{{ page.h1 }}</h1>
+{% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+{% if page.layout == 'post' %}<p class="by"><img src="/assets/img/tandeep-sangra.jpg" alt="" width="40" height="40"><span>By <a href="/tandeep-sangra/">Tandeep Sangra</a>, Director and Founder<br>{% if page.published_on %}Published {{ page.published_on | date: "%-d %B %Y" }} · {% endif %}Updated {{ page.updated | date: "%-d %B %Y" }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read</span></p>{% endif %}
+{% case page.cta %}
+{% when 'audit' %}{% assign l = co.wa | append: co.audit %}{% include btn.html link=l text="Book from US$247" %}
+{% when 'ads' %}{% assign l = co.wa | append: co.ads %}{% include btn.html link=l text="Plan your first campaign" %}
+{% when 'women' %}{% assign l = co.wa | append: co.women %}{% include btn.html link=l text="Ask about the programme" %}
+{% when 'trial' %}{% include btn.html link=co.trial text="Start your 7-day free trial" class="v" %}
+{% when 'ref' %}{% assign l = co.wa | append: co.ref %}{% include btn.html link=l text="Ask for a client reference" %}
+{% when 'call' %}{% assign ct = page.ctatext | default: "Book a free strategy call" %}{% assign l = co.wa | append: co.call %}{% include btn.html link=l text=ct %}
+{% endcase %}
+{% if page.ctanote %}<p class="cn">{{ page.ctanote }}</p>{% endif %}
+</div>
+{% if page.chat %}<div class="chat"><p class="q">{{ page.chat.q }}</p><p class="a">{{ page.chat.a }}</p><p class="ex">{{ page.chat.note | default: "A made-up answer, to show the idea." }}</p></div>{% elsif page.pic %}<div class="pic">{% assign f = page.pic | append: '.html' | prepend: 'pics/' %}{% include {{ f }} %}</div>{% elsif page.photo %}<img class="ph" src="{{ page.photo }}" alt="{{ page.photo_alt }}" width="720" height="720">{% endif %}
+</div></div>
+</section>
+{% if page.tldr %}<div class="wrap"><div class="tldr"><strong>In short</strong><div>{{ page.tldr | markdownify }}</div></div></div>{% endif %}

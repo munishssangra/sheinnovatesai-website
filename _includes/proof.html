@@ -1,0 +1,1 @@
+{% comment %}proof: a list of [headline, sentence, link] chosen for this page only.{% endcomment %}<section class="proof"><div class="wrap"><h2>{{ page.proof_title }}</h2><ul>{% for i in page.proof %}<li><a href="{{ i[2] }}"><b>{{ i[0] }}</b>{{ i[1] }}</a></li>{% endfor %}</ul>{% if page.proof_note %}<p>{{ page.proof_note }}</p>{% endif %}</div></section>

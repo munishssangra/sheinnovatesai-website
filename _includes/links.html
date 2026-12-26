@@ -1,0 +1,1 @@
+<div class="hub">{% for l in include.urls %}{% assign t = nil %}{% for p in site.pages %}{% assign pu = p.url | replace: 'index.html', '' %}{% if pu == l %}{% assign t = p %}{% break %}{% endif %}{% endfor %}<a href="{{ l }}"><b>{{ t.card | default: t.h1 }}</b><span>{{ t.blurb | default: t.description }}</span></a>{% endfor %}</div>

@@ -1,0 +1,40 @@
+# The top menu. Each item: name, link, one plain line.
+- name: AI Search Marketing
+  tint: "#FFE58A"
+  card: { title: Find out where you stand., link: /ai-seo-pricing/, button: "Book audit, from US$247", kind: result }
+  items:
+    - [AEO, /aeo-services/, Make your pages easy for AI to find and quote.]
+    - [GEO, /geo-services/, Strengthen what other websites say about you.]
+    - [Citation analysis, /citation-analysis/, See which websites AI trusts on your topic.]
+    - [Citation Outcome Engineering, /citation-outcome-engineering/, "Measure, fix, then measure again."]
+    - [ChatGPT Ads, /chatgpt-ads/, Appear below the answer while buyers choose.]
+    - [All services, /services/, "Schema markup, content, industries and prices."]
+- name: AI Visibility Tool
+  small: true
+  tint: "#DEDCFF"
+  card: { title: Is AI recommending your competitor?, link: "https://mentikat.ai/", button: Try Mentikat free, kind: ask }
+  items:
+    - [Does AI name you?, /ai-visibility-tool/#does-ai-name-you, "See how often, in ChatGPT, Gemini and Google AI."]
+    - [Who does it name instead?, /ai-visibility-tool/#who-does-it-name-instead, See which competitors AI recommends.]
+    - [Which websites does it trust?, /ai-visibility-tool/#which-websites-does-it-trust, See the pages AI quotes in its answers.]
+    - [What should you fix?, /ai-visibility-tool/#what-should-you-fix, "Get clear suggestions, then check again."]
+- name: Resources
+  tint: "#DEDCFF"
+  card: { title: Is your website ready for AI?, link: /ai-seo-checklist/, button: Get the free checklist, kind: checks }
+  items:
+    - [What is AEO?, /what-is-aeo/, Getting your pages quoted in AI answers.]
+    - [What is GEO?, /what-is-geo/, Getting your brand named in AI answers.]
+    - [Show up in Google AI, /google-ai-mode-seo/, "AI Overviews and AI Mode, step by step."]
+    - [What ChatGPT Ads cost, /what-does-chatgpt-ads-cost/, "Daily minimum, bids and a sensible first budget."]
+    - [All guides and articles, /blog/, "Browse by topic, AI tool or industry."]
+    - [For Women Founders, /women-founders/, Practical help to use AI in your business.]
+- name: About Us
+  tint: "#FFC4DE"
+  card: { title: Meet the people behind our work., link: /about/#team, button: Meet the team, kind: team }
+  items:
+    - [Who we are, /about/, The team behind She Innovates AI Private Limited.]
+    - [Case studies, /case-studies/, "What we did, and what changed."]
+    - [Client testimonials, /testimonials/, What clients say about our work.]
+    - [Newsroom, /newsroom/, Company news and announcements.]
+    - [Published research, /newsroom/research/, Our papers on how brands appear in AI answers.]
+    - [Contact us, /contact/, "Call, WhatsApp or book a free call."]
