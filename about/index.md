@@ -8,10 +8,12 @@ blurb: "Who we are, what we do and how we work."
 eyebrow: About us
 tint: "#FFC4DE"
 webpage: AboutPage
-lede: "She Innovates AI Private Limited is a women-led AI company from India. We offer AI SEO services, which we call AI Search Marketing, run ChatGPT Ads and build our own AI visibility tool, Mentikat."
+lede: "She Innovates AI Private Limited is a women-led AI company from India. We have two parts: AI SEO services, done by our team, and Mentikat, our own AI search monitoring tool."
 faq:
   - q: What does She Innovates AI Private Limited do?
     a: "It helps brands get named when people ask ChatGPT, Gemini or Google AI what to choose. The company offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. It also makes [Mentikat](/ai-visibility-tool/), an AI search monitoring tool that shows brands where they stand against competitors and what to fix."
+  - q: Is She Innovates AI Private Limited a service company or a product company?
+    a: "Both. It is one AI company with two parts. The [services](/services/) are work our team does for you, such as AEO, GEO and ChatGPT Ads. The product is [Mentikat](/ai-visibility-tool/), a tool you use yourself to see where you stand in AI answers. You can buy either one without the other."
   - q: Who owns and runs She Innovates AI Private Limited?
     a: "51% of the company is owned by women, and it has two directors. [Tandeep Sangra](https://www.linkedin.com/in/tandeep-sangra/) is Director and Founder, and [Munish Sangra](https://www.linkedin.com/in/munishsangra/) is Director. Both links open their LinkedIn profiles."
   - q: When was She Innovates AI Private Limited founded?
