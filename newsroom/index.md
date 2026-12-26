@@ -23,7 +23,7 @@ updated: "2026-12-26"
 
 | Date | News |
 |---|---|
-| 3 November 2026 | She Innovates AI Private Limited is incorporated in India |
+| 3 November 2026 | She Innovates AI Private Limited is incorporated in India, as a private limited company |
 | 14 July 2026 | We launch a free AI visibility check. [Mentikat](/ai-visibility-tool/) has since replaced it |
 | 18 April 2026 | Tandeep Sangra publishes a [paper on self-promotion in AI recommendations](/newsroom/research/) |
 | 17 January 2026 | Tandeep speaks at the Bharat AI pre-summit in Mohali |
@@ -34,7 +34,7 @@ updated: "2026-12-26"
 
 - **DPIIT Startup India** Recognised as a startup by the Government of India. Certificate DIPP293267, issued 16 November 2026.
 - **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration. Recognition number RUCSP/2026/00037.
-- **TiE Women** Top 10 finalist in the Global Pitch Competition 2026, Chandigarh chapter.
+- **TiE Women** Top 10 finalist, TiE Women Global Pitch Competition 2026 (Chandigarh Chapter).
 - **TBI, IISER Mohali** Incubated at the Technology Business Incubator (TBI) of IISER Mohali, a national science institute in Punjab.
 - **AIVISKAR Award of Excellence** Given to Tandeep Sangra at AI for Bharat, CGC University, Mohali, 2026.
 {:.cards}
@@ -71,7 +71,7 @@ Both of these carried the university’s press release about the event. The publ
 | Directors | Tandeep Sangra (Director and Founder) and Munish Sangra (Director) |
 | Registered office | {{ site.data.company.office }} |
 | Incubated at | {{ site.data.company.incubator }} |
-| Ownership | Women own 51% of the company |
+| Ownership | 51% of the company is owned by women |
 | What we do | AI Search Marketing and AI products |
 | Product | Mentikat |
 | Official profiles | [LinkedIn](https://www.linkedin.com/company/she-innovates-ai/), [YouTube](https://www.youtube.com/@sheinnovatesai), [Crunchbase](https://www.crunchbase.com/organization/she-innovates-ai) |

@@ -9,6 +9,10 @@ layout: null
 - Directors: Tandeep Sangra (Director and Founder) and Munish Sangra (Director)
 - Registered office: {{ site.data.company.office }}
 - Incubated at: {{ site.data.company.incubator }}
+- Ownership: 51% of the company is owned by women
+- DPIIT Startup India: recognised as a startup by the Government of India, certificate DIPP293267, issued 16 November 2026
+- Startup Chandigarh: recognised as a startup by the Chandigarh Administration, recognition number RUCSP/2026/00037
+- Award: Top 10 finalist, TiE Women Global Pitch Competition 2026 (Chandigarh Chapter)
 - Contact: team@sheinnovatesai.com, +91 76966 15666
 {% for g in site.data.map %}
 ## {{ g.name }}

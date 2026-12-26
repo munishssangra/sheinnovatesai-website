@@ -13,15 +13,15 @@ faq:
   - q: What does She Innovates AI Private Limited do?
     a: "It helps brands get named when people ask ChatGPT, Gemini or Google AI what to choose. The company offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. It also makes [Mentikat](/ai-visibility-tool/), an AI visibility tool."
   - q: Who owns and runs She Innovates AI Private Limited?
-    a: "Women own 51% of the company, and it has two directors. [Tandeep Sangra](https://www.linkedin.com/in/tandeep-sangra/) is Director and Founder, and [Munish Sangra](https://www.linkedin.com/in/munishsangra/) is Director. Both links open their LinkedIn profiles."
+    a: "51% of the company is owned by women, and it has two directors. [Tandeep Sangra](https://www.linkedin.com/in/tandeep-sangra/) is Director and Founder, and [Munish Sangra](https://www.linkedin.com/in/munishsangra/) is Director. Both links open their LinkedIn profiles."
   - q: When was She Innovates AI Private Limited founded?
-    a: "It was incorporated on 3 November 2026. Work began on 4 October 2025."
+    a: "It was incorporated on 3 November 2026 in India, as a private limited company. Work began on 4 October 2025."
   - q: Is She Innovates AI Private Limited a registered company?
     a: "Yes. It’s registered in India under company number (CIN) U62090CH2026PTC047280, which you can look up on the website of the Ministry of Corporate Affairs. It’s also recognised as a startup by the Government of India (DPIIT Startup India, certificate DIPP293267) and by the Chandigarh Administration (Startup Chandigarh, recognition number RUCSP/2026/00037)."
   - q: Which countries does She Innovates AI Private Limited serve?
     a: "We work with businesses anywhere in the world, online. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
   - q: Where is She Innovates AI Private Limited based?
-    a: "In India. The registered office is at Office No. 28, First Floor, Plot 191, Industrial Area Phase II, Chandigarh 160002. The company is also incubated at the Technology Business Incubator, IISER Mohali, Knowledge City, Sector 81, SAS Nagar (Mohali), Punjab 140306."
+    a: "In India. The registered office is at Office No. 28, First Floor, Plot 191, Industrial Area Phase II, Chandigarh 160002. The company is also incubated at the Technology Business Incubator (TBI) of IISER Mohali, Knowledge City, Sector 81, SAS Nagar (Mohali), Punjab 140306."
 next_links: [["/case-studies/", "Four projects with the starting point, the work and the numbers."], ["/testimonials/", "What clients said, and which review you can verify."], ["/newsroom/research/", "The two papers behind how we work, in plain English."]]
 next_title: "Check us for yourself"
 updated: "2026-12-26"
@@ -51,7 +51,7 @@ Both come from performance marketing, across Google Ads, Meta and LinkedIn.
 - **DPIIT Startup India** Recognised as a startup by the Government of India. Certificate DIPP293267, issued 16 November 2026.
 - **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration. Recognition number RUCSP/2026/00037.
 - **TBI, IISER Mohali** Incubated at the Technology Business Incubator (TBI) of IISER Mohali, a national science institute in Punjab.
-- **TiE Women** Top 10 finalist in the Global Pitch Competition 2026, Chandigarh chapter.
+- **TiE Women** Top 10 finalist, TiE Women Global Pitch Competition 2026 (Chandigarh Chapter).
 {:.cards}
 
 {% include shots.html ids="iiser-mohali-tbi,tie-women-pitch" %}
