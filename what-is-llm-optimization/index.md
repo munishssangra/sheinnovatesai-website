@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "What is LLM optimization? A plain guide with steps"
-description: "LLM optimization helps ChatGPT, Gemini, Copilot and Perplexity find, understand and name your brand. See what works, what to skip and what it costs."
+title: "What is LLM optimization? How it works, steps and cost"
+description: "LLM optimization helps ChatGPT, Gemini, Copilot and Perplexity find, understand and recommend your brand. See what works, what to skip and what it costs."
 h1: What is LLM optimization?
 card: What is LLM optimization?
 blurb: "What it covers, what works and what you can skip."

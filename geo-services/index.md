@@ -1,6 +1,6 @@
 ---
-title: "GEO services: become a brand AI trusts and names"
-description: "GEO services that help ChatGPT, Gemini and Google AI understand and trust your brand, through entity clarity, authority content and real mentions."
+title: "GEO services | Generative Engine Optimization agency"
+description: "AI recommends a few vendors and leaves the rest out. Our GEO agency builds the clear facts, content and mentions that help it trust and name your brand."
 h1: Be a brand AI trusts.
 crumb: GEO
 card: GEO services
@@ -13,7 +13,7 @@ cta: call
 pic: geo
 proof: [["4 of 5 question types", "where Perplexity now names a UK B2B company, seven weeks after we fixed its facts and review profiles", "/case-studies/"], ["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks, five gaps fixed", "/case-studies/"], ["Our own research", "shows why self-made “best of” lists are a weak base, so we earn real mentions", "/newsroom/research/"]]
 service: Generative Engine Optimization (GEO)
-tldr: "GEO is the work of making your whole brand easy for AI to understand and trust, on your website and on others. It has three parts: entity clarity, authority content and mentions on other websites."
+tldr: "GEO is the work of making your whole brand easy for AI to understand and trust, on your website and on others. As your GEO agency, we work on three parts: entity clarity, authority content and mentions on other websites."
 faq:
   - q: What is entity clarity?
     a: "It means AI can tell exactly who you are: your name, what you sell, who runs the company and where you work. It breaks when your website, LinkedIn and listings say different things. [Read the guide](/blog/entity-seo-for-ai-search/)."

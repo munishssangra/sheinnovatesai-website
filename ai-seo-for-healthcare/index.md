@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for healthcare: doctors, clinics and health tech"
-description: "Patients ask AI about symptoms, treatments and which clinic to choose. See what doctors and health companies should publish, and what to avoid."
+description: "“Why does my knee hurt?” Patients ask AI first, then choose a clinic. See what doctors and health companies should publish to be named, and what to avoid."
 h1: Be the clinic AI can vouch for.
 crumb: Healthcare and clinics
 card: Healthcare and clinics
@@ -32,7 +32,7 @@ ctatext: "Book a free call about your clinic"
 ctanote: "We ask AI the questions your patients ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Healthcare"
-service: "AI Search Marketing for doctors, clinics and health technology companies"
+service: "AI SEO for doctors, clinics and health technology companies"
 audience: "Doctors, clinics and health technology companies"
 ---
 

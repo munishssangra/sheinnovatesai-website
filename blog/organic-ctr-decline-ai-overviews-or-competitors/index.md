@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Organic traffic drop: AI, competitors or an update?"
-description: "Fewer clicks can come from AI Overviews, a competitor or a Google update. See how to tell in Search Console, with the latest update dates."
+title: "Why did my website traffic drop? AI or a Google update?"
+description: "Fewer clicks from Google can mean AI Overviews, a competitor or a core update. See how to tell in Search Console, with the latest update dates."
 h1: "Fewer clicks from Google: AI or competitors?"
 crumb: "Fewer clicks: AI or competitors?"
 card: "Fewer clicks from Google: AI or competitors?"

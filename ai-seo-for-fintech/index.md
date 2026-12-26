@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for fintech: fees and licences AI can check"
-description: "People ask AI about fees, licences and safety before they trust a fintech brand. See what to publish, how to correct old fees and what to fix first."
+title: "AI SEO for fintech: be the brand AI can trust"
+description: "“Is it regulated, and what does it charge?” People ask AI before they trust a fintech. See what to publish, how to fix old fees and where to start."
 h1: Make your facts easy to check.
 crumb: Fintech
 card: Fintech
@@ -27,7 +27,7 @@ ctatext: "Book a free call about your brand"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Financial technology"
-service: "AI Search Marketing for Fintech companies"
+service: "AI SEO for Fintech companies"
 audience: "Fintech companies"
 ---
 

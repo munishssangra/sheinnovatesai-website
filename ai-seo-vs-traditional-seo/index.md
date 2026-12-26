@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "AI SEO vs traditional SEO: is SEO still relevant?"
-description: "Yes, SEO is still relevant, because AI tools use search to find pages. See what stays the same, what changes and how to split your time."
+title: "AI SEO vs traditional SEO: is SEO still worth it?"
+description: "Yes, SEO is still worth it, because AI tools use search to find pages. See what stays the same, what changes with AI SEO and how to split your time."
 h1: Is SEO still relevant in the age of AI?
 crumb: AI SEO vs traditional SEO
 card: AI SEO vs traditional SEO

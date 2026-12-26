@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Is Cloudflare blocking AI crawlers on your website?"
-description: "Cloudflare and other firewalls can block AI crawlers without you knowing. Check yours in five minutes and see which crawlers to allow in 2026."
+title: "Is Cloudflare blocking AI crawlers? How to check"
+description: "If AI crawlers can’t open your website, ChatGPT and others can’t recommend it from there. Check Cloudflare in five minutes and see which bots to allow."
 h1: "Is your firewall hiding you from AI?"
 crumb: Is your firewall hiding you from AI?
 card: Is your firewall hiding you from AI?

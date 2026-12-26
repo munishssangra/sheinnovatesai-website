@@ -1,6 +1,6 @@
 ---
-title: "AI search guides: AEO, GEO and ChatGPT Ads explained"
-description: "Plain-English guides on how ChatGPT and Google AI choose brands, what ChatGPT Ads cost, why you’re missing from AI answers and how to fix it."
+title: "AI SEO guides: AEO, GEO and ChatGPT Ads explained"
+description: "How do ChatGPT and Google AI choose who to recommend? Plain guides to AI SEO, AEO, GEO and ChatGPT Ads, with costs, checklists and fixes."
 h1: "All guides and articles"
 crumb: Guides
 card: All guides and articles

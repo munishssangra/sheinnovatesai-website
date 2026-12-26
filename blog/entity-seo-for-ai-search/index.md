@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Entity SEO for AI search: does AI know who you are?"
-description: "Entity SEO makes sure AI knows who you are, what you sell and who runs the company. Test it in two minutes and see how to fix wrong or mixed-up facts."
+title: "Entity SEO: why AI gets your brand wrong, and the fix"
+description: "Does ChatGPT mix up what you sell or who runs the company? Entity SEO fixes that. Test your brand in two minutes and see how to correct the facts."
 h1: "Entity clarity: does AI know who you are?"
 crumb: Entity clarity
 card: "Entity clarity: does AI know who you are?"

@@ -1,7 +1,7 @@
 ---
 layout: post
 section: blog
-title: "Does schema markup help with AI answers? The facts"
+title: "Does schema markup help AI SEO? What Google says"
 description: "Schema markup helps search engines read your facts, but it’s no shortcut into AI answers. See which types to add and what Google dropped in 2026."
 h1: "Does schema markup help with AI answers?"
 crumb: Schema markup and AI answers

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "AI search glossary: AEO, GEO, LLM and 21 more terms"
+title: "AI SEO glossary: AEO, GEO, LLM and 21 more terms"
 description: "AEO, GEO, LLM, citation, query fan-out, schema and more: 24 AI search terms, each explained in one or two plain sentences, with links to full guides."
 h1: "AI search terms in plain English"
 crumb: Glossary
@@ -32,7 +32,7 @@ published_on: "2026-04-09"
 
 **LLM optimization**: another wide name for the same work. [Guide](/what-is-llm-optimization/)
 
-**AI Search Marketing**: our name for the full set: AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. [Services](/services/)
+**AI Search Marketing**: our name for AI SEO, the full set of work: AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. [Services](/services/)
 
 **Citation Outcome Engineering**: our method. Measure, fix, then measure again. [How it works](/citation-outcome-engineering/)
 

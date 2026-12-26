@@ -1,6 +1,6 @@
 ---
-title: "About She Innovates AI Private Limited: our story and team"
-description: "Meet the women-led AI company from Chandigarh, India, behind Mentikat: our two directors, our recognition, where we’re based and how we work with clients."
+title: "AI SEO company in India | She Innovates AI Private Limited"
+description: "Meet the women-led AI SEO company behind Mentikat: our two directors, recognition and offices in Chandigarh and Mohali, serving clients worldwide."
 h1: "We help brands get named by AI."
 crumb: About Us
 card: About us
@@ -8,7 +8,7 @@ blurb: "Who we are, what we do and how we work."
 eyebrow: About us
 tint: "#FFC4DE"
 webpage: AboutPage
-lede: "She Innovates AI Private Limited is a women-led AI company from India. We do AI search marketing, run ChatGPT Ads and build our own product, Mentikat."
+lede: "She Innovates AI Private Limited is a women-led AI company from India. We offer AI SEO services, which we call AI Search Marketing, run ChatGPT Ads and build our own AI visibility tool, Mentikat."
 faq:
   - q: What does She Innovates AI Private Limited do?
     a: "It helps brands get named when people ask ChatGPT, Gemini or Google AI what to choose. The company offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. It also makes [Mentikat](/ai-visibility-tool/), an AI visibility tool."

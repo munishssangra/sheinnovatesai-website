@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How Perplexity cites sources, and how to be one"
+title: "How Perplexity cites sources and how to get cited"
 description: "Perplexity searches the web for each question and shows numbered sources. See what it tends to cite, how to check your pages and what to change first."
 h1: How does Perplexity choose its sources?
 crumb: How Perplexity cites sources

@@ -1,6 +1,6 @@
 ---
-title: "AI Visibility Audit cost: from US$247, all prices"
-description: "An AI Visibility Audit costs from US$247 and takes 3 working days. See what’s included, what changes the price and what projects and monthly plans cost."
+title: "AI Visibility Audit cost: from US$247 | AI SEO pricing"
+description: "How much does an AI visibility audit cost? Ours starts at US$247 and takes 3 working days. See what’s included, what changes it and all AI SEO prices."
 h1: Find out where you stand.
 crumb: Audit and prices
 card: AI Visibility Audit and prices

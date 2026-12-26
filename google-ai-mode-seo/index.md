@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Google AI Mode and AI Overviews: how to show up"
-description: "AI Overviews and AI Mode are two different Google features. See what Google asks for, what you can ignore and how to use its new AI report."
+title: "How to show up in Google AI Overviews and AI Mode"
+description: "Google now answers many searches before anyone clicks. See how pages get into AI Overviews and AI Mode, what you can ignore and how to measure it."
 h1: How do you show up in Google’s AI answers?
 crumb: Google AI Mode guide
 card: Google AI Mode guide

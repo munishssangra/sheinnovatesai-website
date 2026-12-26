@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "How ChatGPT Ads work: who sees them and the rules"
-description: "ChatGPT Ads appear below an answer, marked as sponsored. See who sees them, how OpenAI picks an ad, which topics are allowed and how to start."
+title: "How do ChatGPT Ads work? Targeting, rules and setup"
+description: "ChatGPT Ads appear below an answer, marked as sponsored. See who sees them, how OpenAI picks an ad, which topics are banned and how to set one up."
 h1: How do ChatGPT Ads work?
 card: How ChatGPT Ads work
 blurb: "Who sees them, how an ad is picked and what isn’t allowed."

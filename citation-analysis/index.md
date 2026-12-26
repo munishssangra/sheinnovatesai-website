@@ -1,6 +1,6 @@
 ---
-title: "Citation analysis: which websites AI cites on your topic"
-description: "See which websites ChatGPT, Gemini and Google AI cite for your buyers’ questions, which competitors they name and where you’re missing. From US$97."
+title: "AI citation analysis service: see who AI cites and why"
+description: "Which websites and competitors does AI name when your buyers ask? Our AI citation service shows the sources, your gaps and what to fix. From US$97."
 h1: Know who gets named instead.
 crumb: Citation analysis
 card: Citation analysis
@@ -8,7 +8,7 @@ blurb: We show which websites AI cites on your topic, and who they name.
 eyebrow: Citation analysis
 parent: [Services, /services/]
 tint: "#FFD0A8"
-lede: "AI answers are built from other people’s pages. We show you which pages, which competitors they name, and where you’re missing."
+lede: "AI answers are built from other people’s pages. Our AI citation service shows you which pages, which competitors they name, and where you’re missing."
 cta: audit
 pic: citations
 proof: [["3.5 million citations", "studied by our founder across five AI tools", "/newsroom/research/"], ["About 4.5 weeks", "is how long it took for half of them to disappear", "/newsroom/research/"], ["Who wrote the source", "matters too. Our other paper shows how companies praise themselves into AI answers", "/blog/llm-recommendations-bias-self-promotion/"]]

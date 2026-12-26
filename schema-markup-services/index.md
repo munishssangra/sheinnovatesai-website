@@ -1,6 +1,6 @@
 ---
-title: "Schema markup services: setup from US$147"
-description: "Schema markup tells search engines who you are, what you sell and who wrote the page. Site-wide setup from US$147, tested, in 5 working days."
+title: "Schema markup services: expert setup from US$147"
+description: "Schema markup tells Google and other search engines who you are, what you sell and what it costs. Site-wide setup from US$147, tested, in 5 working days."
 h1: Label your website so machines get it right.
 crumb: Schema markup
 card: Schema markup setup

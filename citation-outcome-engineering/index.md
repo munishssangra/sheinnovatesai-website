@@ -1,6 +1,6 @@
 ---
-title: "Citation Outcome Engineering: measure, fix, measure again"
-description: "Our method for getting brands named in AI answers: measure what AI says, fix what the evidence shows, then ask again. Monthly plan from US$697."
+title: "Get recommended by AI: Citation Outcome Engineering"
+description: "Want ChatGPT and Google AI to recommend your brand? Our method measures what they say today, fixes the cause and checks again. From US$697 a month."
 h1: See what really changed.
 crumb: Citation Outcome Engineering
 card: Citation Outcome Engineering
@@ -8,7 +8,7 @@ blurb: "Our full method: measure, fix what the evidence shows, measure again."
 eyebrow: Citation Outcome Engineering
 parent: [Services, /services/]
 tint: "#D6D4FF"
-lede: "Most AI search advice stops at “do this and hope.” We measure first, fix what the evidence shows, then measure again."
+lede: "To get recommended by AI, you need to know what it says now. Most AI search advice stops at “do this and hope.” We measure first, fix what the evidence shows, then measure again."
 cta: call
 pic: coe
 proof: [["0 to 7 of 10", "questions cited in Perplexity. Software company, US, eight weeks", "/case-studies/"], ["4 of 5", "question types where Perplexity names the brand. B2B technology, UK, seven weeks", "/case-studies/"], ["Now named", "by ChatGPT in its chosen comparisons. AI startup, Canada, nine weeks", "/case-studies/"]]

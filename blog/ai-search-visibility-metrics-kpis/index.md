@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "AI visibility metrics: 5 numbers to track each month"
-description: "Five AI visibility metrics show if AI names, recommends and cites your brand. See how to work each one out and which free Google and Bing reports help."
+title: "AI visibility metrics: 5 KPIs to track every month"
+description: "How often does AI name, recommend and cite you? Track five AI visibility KPIs, see how to work each one out and which free Google and Bing reports help."
 h1: "Which AI visibility numbers should you track?"
 crumb: AI visibility numbers
 card: Which AI visibility numbers should you track?

@@ -1,6 +1,6 @@
 ---
-title: "Tandeep Sangra, founder of She Innovates AI Private Limited"
-description: "Tandeep Sangra is the founder of She Innovates AI Private Limited. See her two papers on AI citations, her talks, awards, experience and certificates."
+title: "Tandeep Sangra | AI SEO and GEO researcher, founder"
+description: "Tandeep Sangra is Director and Founder of She Innovates AI Private Limited. See her research on AI citations, her eBook, talks, awards and certificates."
 h1: "Tandeep Sangra"
 crumb: Tandeep Sangra
 card: Tandeep Sangra

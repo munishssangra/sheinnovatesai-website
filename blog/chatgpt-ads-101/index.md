@@ -1,7 +1,7 @@
 ---
 layout: post
 section: blog
-title: "ChatGPT Ads for beginners: your first campaign"
+title: "How to advertise on ChatGPT: your first ad in 7 steps"
 description: "Plan your first ChatGPT Ads campaign in seven steps: check the rules, choose one audience, write the ad, set a test budget and decide when to stop."
 h1: "Your first ChatGPT Ads campaign, step by step"
 crumb: First ChatGPT Ads campaign

@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for B2B tech companies: get on the vendor list"
-description: "Buying teams ask AI for vendors before they talk to sales. See the pages each buyer needs, why good vendors get left out and a result from the UK."
+title: "AI SEO for B2B tech: get on the vendor shortlist"
+description: "“Which tool solves this problem?” Buying teams ask AI before they talk to sales. See why good vendors get left out, which pages help and a UK result."
 h1: Be on the list before sales gets a call.
 crumb: B2B technology
 card: B2B technology
@@ -29,7 +29,7 @@ ctatext: "Book a free call about your company"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
 updated: "2026-12-26"
 topic: "Business-to-business technology"
-service: "AI Search Marketing for B2B technology companies"
+service: "AI SEO for B2B technology companies"
 audience: "B2B technology companies"
 ---
 

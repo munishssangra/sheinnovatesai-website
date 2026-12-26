@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "AI SEO checklist: 50 free checks for AI visibility"
-description: "A free 50-point AI SEO checklist for ChatGPT, Gemini and Google AI. Tick what you have, see your score and know what to fix first. No sign-up."
+title: "AI SEO checklist: 50 free checks for ChatGPT and Google"
+description: "Can ChatGPT, Gemini and Google AI find and recommend you? Tick off this free 50-point AI SEO checklist, see your score and fix the gaps. No sign-up."
 h1: "The 50-point AI visibility checklist"
 crumb: Free checklist
 card: Free 50-point checklist

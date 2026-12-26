@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "What is AEO? Answer Engine Optimization explained"
-description: "AEO (Answer Engine Optimization) means writing pages so AI tools can find and quote your answer. See a before and after example and five steps."
+title: "What is AEO? Answer Engine Optimization with examples"
+description: "AEO (Answer Engine Optimization) means writing pages that ChatGPT and Google AI can quote as the answer. See a before and after example and five steps."
 h1: What is AEO?
 card: What is AEO?
 blurb: Getting your pages quoted in AI answers.

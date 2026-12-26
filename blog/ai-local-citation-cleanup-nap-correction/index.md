@@ -1,7 +1,7 @@
 ---
 layout: post
 section: blog
-title: "NAP cleanup: fix your business listings for AI search"
+title: "NAP cleanup: fix your listings for local SEO and AI"
 description: "Wrong name, address or phone details confuse customers, Google and AI tools. See which listings to fix first, in order, and how to stop old ones returning."
 h1: "How to clean up your business listings"
 crumb: Clean up your business listings

@@ -1,6 +1,6 @@
 ---
-title: "AI search case studies: AEO and GEO results"
-description: "Four AI search projects: the problem, the work and the result. Includes 900 Microsoft Copilot citations in 30 days for our own site, with screenshots."
+title: "AI SEO case studies: real AEO and GEO results"
+description: "What happens when a brand works on AI visibility? Four projects with the problem, the work and the result, including 900 Copilot citations in 30 days."
 h1: "What we did, and what changed."
 crumb: Case studies
 card: Case studies

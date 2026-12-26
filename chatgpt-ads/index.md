@@ -1,6 +1,6 @@
 ---
-title: "ChatGPT Ads agency: setup, management and measurement"
-description: "We set up and manage ChatGPT Ads in your own account: one audience, a small test budget and weekly reviews. See who sees the ads and what they cost."
+title: "ChatGPT Ads agency: setup, management and costs"
+description: "Reach buyers while they ask ChatGPT what to choose. Our ChatGPT Ads agency sets up and manages campaigns in your own account. See costs and how we start."
 h1: Show up while they choose.
 crumb: ChatGPT Ads
 card: ChatGPT Ads management

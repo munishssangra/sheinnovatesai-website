@@ -1,13 +1,13 @@
 ---
-title: "AI Search Marketing services: AEO, GEO and ChatGPT Ads"
-description: "AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. See what each service does, which one fits you and how to choose a partner."
+title: "AI SEO services: AEO, GEO, citations and ChatGPT Ads"
+description: "When buyers ask AI who to hire or what to buy, is your brand named? Compare our AI SEO services: AEO, GEO, citation work and ChatGPT Ads, with prices."
 h1: Get your brand into the answer.
 crumb: All services
 card: All AI Search Marketing services
 blurb: Compare the five services and find the one that fits.
 eyebrow: AI Search Marketing
 tint: "#FFE58A"
-lede: "Five services, one goal: when your buyers ask AI what to choose, it finds you, trusts you and names you."
+lede: "Five AI SEO services, one goal: when your buyers ask AI what to choose, it finds you, trusts you and names you."
 cta: call
 proof: [["7 of 10 questions", "where Perplexity now cites a US software company, after eight weeks", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"], ["2 published papers", "on how AI chooses and forgets its sources", "/newsroom/research/"]]
 tldr: "Not sure what you need? Start with the [AI Visibility Audit](/ai-seo-pricing/), from US$247. It shows which AI answers leave you out and why, so you only pay for the work that fixes it."

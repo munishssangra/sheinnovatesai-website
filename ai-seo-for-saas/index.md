@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for SaaS: get your software on AI’s shortlist"
-description: "Buyers ask AI to shortlist software before they see a pricing page. See what AI looks for in SaaS and AI products, what to fix first and a real result."
+title: "AI SEO for SaaS: get on AI’s software shortlist"
+description: "Buyers ask AI which software to shortlist before they see a pricing page. See how SaaS brands get recommended, what to fix first and a real result."
 h1: Get on the shortlist before the demo.
 crumb: SaaS and AI products
 card: SaaS and AI products
@@ -30,7 +30,7 @@ ctatext: "Book a free call about your product"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Software as a service (SaaS)"
-service: "AI Search Marketing for SaaS and AI product companies"
+service: "AI SEO for SaaS and AI product companies"
 audience: "SaaS and AI product companies"
 ---
 

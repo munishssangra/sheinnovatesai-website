@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ChatGPT Ads cost: minimum spend, CPC, CPM and budget"
-description: "ChatGPT Ads need at least US$25 a day. See minimum spend by currency, reported CPC and CPM, the January 2027 bidding rule and a sample first budget."
+description: "How much do ChatGPT Ads cost? At least US$25 a day. See minimum spend by currency, reported CPC and CPM, the January 2027 bidding rule and a sample budget."
 h1: What do ChatGPT Ads cost?
 card: What do ChatGPT Ads cost?
 blurb: The daily minimum, how bids work and a sensible first budget.

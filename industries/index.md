@@ -1,6 +1,6 @@
 ---
-title: "AI SEO by industry: who benefits most from AI search"
-description: "See what buyers ask AI in nine industries, from SaaS and healthcare to law and real estate, and four signs that AI search is worth your time."
+title: "AI SEO by industry: SaaS, healthcare, law and more"
+description: "Buyers now ask AI which firm, clinic or software to choose. See what they ask in nine industries and four signs that AI SEO is worth your time."
 h1: What do your buyers ask AI?
 crumb: Industries
 card: Industries we focus on

@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for real estate agents: be the first name"
-description: "Most US buyers hire the first agent they speak to, and more now ask AI first. See how agents get named, which pages to write and what to fix first."
+title: "AI SEO for real estate agents: get recommended first"
+description: "“Who is a good real estate agent in my area?” Buyers ask AI, and many hire the first agent they speak to. See how to get named."
 h1: Be the first agent they speak to.
 crumb: Real estate
 card: Real estate
@@ -28,7 +28,7 @@ ctatext: "Book a free call about your agency"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Real estate"
-service: "AI Search Marketing for real estate agents and agencies"
+service: "AI SEO for real estate agents and agencies"
 audience: "Real estate agents and agencies"
 ---
 

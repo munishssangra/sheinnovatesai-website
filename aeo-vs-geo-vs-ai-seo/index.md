@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "AEO vs GEO vs SEO: what’s the difference?"
-description: "AEO gets your page quoted, GEO gets your brand trusted and named, SEO gets you found. Compare all three side by side and see which one to start with."
+title: "GEO vs SEO vs AEO: what’s the difference?"
+description: "SEO gets your page found, AEO gets it quoted and GEO gets your brand named by AI. Compare all three side by side and see which one to start with."
 h1: "AEO, GEO or AI SEO: what’s the difference?"
 crumb: AEO vs GEO vs AI SEO
 card: AEO vs GEO vs AI SEO

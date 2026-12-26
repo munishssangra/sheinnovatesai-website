@@ -1,18 +1,18 @@
 ---
 layout: post
-title: "How ChatGPT chooses brands, and how to get named"
-description: "ChatGPT has no fixed ranking of brands. See where the names come from, how a small brand can compete and how to check if it can open your website."
-h1: How does ChatGPT choose which brands to name?
+title: "How to get ChatGPT to recommend your business"
+description: "ChatGPT names a few brands and leaves the rest out. See how it chooses, what helps a small business get recommended and how to check your own name."
+h1: How do you get ChatGPT to recommend your business?
 crumb: How ChatGPT ranks brands
 card: How ChatGPT ranks brands
 blurb: Why it names some brands and skips others.
 eyebrow: How AI tools choose
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
-updated: "2026-12-25"
+updated: "2026-12-26"
 box: mentikat
 redirect_from: [/blog/how-to-rank-in-chatgpt/, /blog/how-startups-outrank-competitors-in-chatgpt-perplexity/]
-tldr: "ChatGPT doesn’t keep a ranking list. It builds each answer from what it learned in training and what it finds on the web at that moment. Brands get named when several sources describe them clearly, for the exact thing the person asked."
+tldr: "ChatGPT doesn’t keep a ranking list, so there’s no top spot to buy. It builds each answer from what it learned in training and what it finds on the web at that moment. Brands get named when several sources describe them clearly, for the exact thing the person asked."
 faq:
   - q: Can I pay to be recommended by ChatGPT?
     a: "No. You can buy an [ad below the answer](/how-chatgpt-ads-work/), marked as sponsored. The answer itself isn’t for sale."

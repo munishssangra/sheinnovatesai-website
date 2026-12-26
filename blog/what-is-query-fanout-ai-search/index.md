@@ -1,7 +1,7 @@
 ---
 layout: post
 section: blog
-title: "What is query fan-out? How AI splits your question"
+title: "What is query fan-out? Meaning, example and what to do"
 description: "Query fan-out means AI turns one question into several searches. See an example, how to find these hidden searches and what to put on your page."
 h1: "What is query fan-out?"
 crumb: What is query fan-out?

@@ -1,6 +1,6 @@
 ---
-title: "LLM content strategy: pages AI can find and quote"
-description: "We turn your key pages into clear answers that ChatGPT and Google AI can quote. See our process, what you can skip and what it costs. Your writer or ours."
+title: "LLM content strategy: write pages AI can quote"
+description: "Buyers ask AI full questions, and it quotes pages that answer them. See how we plan and write that content, what you can skip and what it costs."
 h1: Pages that answer, so AI can quote them.
 crumb: Content for AI answers
 card: Content for AI answers

@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for law firms: be found when clients ask AI"
-description: "People ask AI if they need a lawyer before they search for one. See the questions they ask, how law firms get named and what to fix first."
+title: "AI SEO for law firms: get found when clients ask AI"
+description: "“Do I need a lawyer?” People ask ChatGPT and Google AI before they call one. See the questions they ask, how law firms get named and what to fix first."
 h1: Be found when people ask, “Do I need a lawyer?”
 crumb: Law firms
 card: Law firms
@@ -30,7 +30,7 @@ ctatext: "Book a free call about your firm"
 ctanote: "We ask AI the questions your clients ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Legal services"
-service: "AI Search Marketing for law firms"
+service: "AI SEO for law firms"
 audience: "Law firms"
 ---
 

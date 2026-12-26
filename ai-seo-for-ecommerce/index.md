@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for ecommerce: be the product AI suggests"
-description: "Shoppers ask AI what to buy before they open a shop. See how online shops get suggested, with clear product facts, reviews and correct prices."
+title: "AI SEO for ecommerce: get your products recommended"
+description: "Shoppers ask AI which product to buy, and where, before they open a shop. See how products get suggested, with clear facts, reviews and prices."
 h1: Be the product AI suggests.
 crumb: Online shops
 card: Online shops
@@ -30,7 +30,7 @@ ctatext: "Book a free call about your shop"
 ctanote: "We ask AI the questions your shoppers ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Electronic commerce"
-service: "AI Search Marketing for online shops"
+service: "AI SEO for online shops"
 audience: "Online shops"
 ---
 

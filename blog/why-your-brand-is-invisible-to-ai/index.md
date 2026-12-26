@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Why AI doesn’t mention your brand: 7 reasons, 7 fixes"
-description: "Seven reasons ChatGPT, Gemini and Google AI leave your brand out, a quick test for each one and what to fix first. Includes a five-day plan."
+title: "Why is my business not showing up in ChatGPT? 7 fixes"
+description: "Buyers ask AI and get a competitor’s name. See seven reasons ChatGPT, Gemini and Google AI leave a business out, a quick test for each and what to fix."
 h1: "Why doesn’t AI mention your brand?"
 crumb: Why AI doesn’t mention your brand
 card: Why doesn’t AI mention your brand?

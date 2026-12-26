@@ -1,6 +1,6 @@
 ---
-title: "AI SEO for Web3: show AI your project can be trusted"
-description: "Users ask AI if a Web3 project is safe before they join. See a real Google AI Mode answer, what AI looks for and what your project should publish."
+title: "AI SEO for Web3 projects: get trusted and named by AI"
+description: "“Is this Web3 project safe?” Users ask AI before they join. See a real Google AI Mode answer, what AI looks for and what your project should publish."
 h1: Show AI you can be trusted.
 crumb: Web3
 card: Web3
@@ -29,7 +29,7 @@ ctatext: "Book a free call about your project"
 ctanote: "We ask AI the questions your users ask, and show you who it names."
 updated: "2026-12-25"
 topic: "Web3"
-service: "AI Search Marketing for Web3 projects"
+service: "AI SEO for Web3 projects"
 audience: "Web3 projects"
 ---
 

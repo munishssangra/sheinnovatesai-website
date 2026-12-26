@@ -1,8 +1,8 @@
 ---
 layout: post
 section: blog
-title: "Can you trust AI recommendations? 5 checks to make"
-description: "AI often repeats “top 10” lists that companies wrote about themselves. See what our founder’s research found and five checks before you hire anyone."
+title: "Can you trust ChatGPT recommendations? 5 checks"
+description: "Asking AI which vendor to hire? It often repeats “top 10” lists that companies wrote about themselves. See the research and five checks before you decide."
 h1: "Can you trust AI when it recommends a company?"
 crumb: Can you trust AI recommendations?
 card: Can you trust AI when it recommends a company?

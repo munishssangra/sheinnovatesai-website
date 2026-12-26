@@ -1,7 +1,7 @@
 ---
 layout: post
 section: blog
-title: "Which social media do AI tools cite most in 2026?"
+title: "Which social media do ChatGPT and Google AI cite most?"
 description: "Reddit, YouTube and LinkedIn are among the websites AI cites most. See what two 2026 studies found, which one fits your business and what to post."
 h1: "Which social platforms do AI tools cite?"
 crumb: Social platforms AI cites

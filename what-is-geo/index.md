@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "What is GEO? Generative Engine Optimization explained"
-description: "GEO (Generative Engine Optimization) helps AI tools understand, trust and name your brand. See how it works, what research shows and six steps to start."
+title: "What is GEO? Generative Engine Optimization guide"
+description: "GEO (Generative Engine Optimization) helps ChatGPT, Gemini and Google AI trust and name your brand. See how it works, what research shows and six steps."
 h1: What is GEO?
 card: What is GEO?
 blurb: Getting your brand named in AI answers.

@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for consultants and professional services"
-description: "Clients ask AI who to hire before they ask their network. See how consultants and advisers get named, what to publish and which question to win first."
+description: "“Who are the best consultants for a small company?” Clients now ask AI. See how advisers get named, what to publish and which question to win first."
 h1: Be the expert AI recommends.
 crumb: Consultants and professional services
 card: Consultants and professional services
@@ -29,7 +29,7 @@ ctatext: "Book a free 30-minute call"
 ctanote: "We ask AI the questions your clients ask, and show you who it names."
 updated: "2026-12-26"
 topic: "Professional services"
-service: "AI Search Marketing for consultants and professional services firms"
+service: "AI SEO for consultants and professional services firms"
 audience: "Consultants and professional services firms"
 ---
 
