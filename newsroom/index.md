@@ -35,7 +35,7 @@ updated: "2026-12-26"
 - **DPIIT Startup India** Recognised as a startup by the Government of India. Certificate DIPP293267, issued 16 November 2026.
 - **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration. Recognition number RUCSP/2026/00037.
 - **TiE Women** Top 10 finalist in the Global Pitch Competition 2026, Chandigarh chapter.
-- **TBI, IISER Mohali** The company is incubated at this technology business incubator.
+- **TBI, IISER Mohali** Incubated at the Technology Business Incubator (TBI) of IISER Mohali, a national science institute in Punjab.
 - **AIVISKAR Award of Excellence** Given to Tandeep Sangra at AI for Bharat, CGC University, Mohali, 2026.
 {:.cards}
 

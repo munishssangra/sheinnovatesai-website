@@ -50,7 +50,7 @@ Both come from performance marketing, across Google Ads, Meta and LinkedIn.
 
 - **DPIIT Startup India** Recognised as a startup by the Government of India. Certificate DIPP293267, issued 16 November 2026.
 - **Startup Chandigarh** Recognised as a startup by the Chandigarh Administration. Recognition number RUCSP/2026/00037.
-- **TBI, IISER Mohali** The company is incubated at this technology business incubator.
+- **TBI, IISER Mohali** Incubated at the Technology Business Incubator (TBI) of IISER Mohali, a national science institute in Punjab.
 - **TiE Women** Top 10 finalist in the Global Pitch Competition 2026, Chandigarh chapter.
 {:.cards}
 
