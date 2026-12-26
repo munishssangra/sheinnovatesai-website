@@ -122,3 +122,63 @@ document.querySelectorAll('.prose table').forEach((t) => {
   if (heads.length < 3) return;
   t.querySelectorAll('tbody tr').forEach((r) => [...r.cells].forEach((c, i) => { if (i && heads[i]) c.dataset.label = heads[i]; }));
 });
+
+// Homepage banner: soft water ripples follow the cursor. The drawing stops when the water is still, and never starts with reduced motion.
+const banner = document.querySelector('[data-hero]');
+if (banner && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const canvas = document.createElement('canvas'), ctx = canvas.getContext('2d'), cell = 5;
+  canvas.setAttribute('aria-hidden', 'true'); canvas.className = 'ripple'; banner.prepend(canvas);
+  let w = 0, h = 0, now, before, image, running = false, last = 0, lastX = null, lastY = null;
+  const size = () => {
+    w = Math.ceil(banner.clientWidth / cell) + 2; h = Math.ceil(banner.clientHeight / cell) + 2;
+    canvas.width = w; canvas.height = h; now = new Float32Array(w * h); before = new Float32Array(w * h); image = ctx.createImageData(w, h);
+  };
+  const drop = (x, y, r, force) => {
+    for (let j = -r; j <= r; j++) for (let i = -r; i <= r; i++) {
+      const a = Math.round(x) + i, b = Math.round(y) + j, d = Math.hypot(i, j) / r;
+      if (d < 1 && a > 0 && b > 0 && a < w - 1 && b < h - 1) now[b * w + a] -= force * (1 + Math.cos(Math.PI * d)) / 2;
+    }
+  };
+  const step = () => {
+    let most = 0;
+    for (let y = 1; y < h - 1; y++) for (let x = 1, i = y * w + 1; x < w - 1; x++, i++) {
+      const v = ((now[i - 1] + now[i + 1] + now[i - w] + now[i + w]) / 2 - before[i]) * 0.972;
+      before[i] = v; if (v > most) most = v; else if (-v > most) most = -v;
+    }
+    [now, before] = [before, now];
+    return most;
+  };
+  const paint = () => {
+    const px = image.data;
+    for (let y = 1; y < h - 1; y++) for (let x = 1, i = y * w + 1; x < w - 1; x++, i++) {
+      const s = now[i - 1] - now[i + 1] + now[i - w] - now[i + w], light = s > 0, p = i * 4;
+      px[p] = light ? 255 : 86; px[p + 1] = light ? 255 : 86; px[p + 2] = light ? 255 : 240;
+      px[p + 3] = light ? Math.min(235, s * 34) : Math.min(100, -s * 13);
+    }
+    ctx.putImageData(image, 0, 0);
+  };
+  const frame = (t) => {
+    if (t - last < 15) { requestAnimationFrame(frame); return; }
+    last = t;
+    if (step() < 0.05) { now.fill(0); before.fill(0); ctx.clearRect(0, 0, w, h); running = false; return; }
+    paint(); requestAnimationFrame(frame);
+  };
+  const touch = (x, y, r, force) => {
+    if (!w) size();
+    drop(x / cell, y / cell, r, force);
+    if (!running) { running = true; requestAnimationFrame(frame); }
+  };
+  const at = (e) => { const box = banner.getBoundingClientRect(); return [e.clientX - box.left, e.clientY - box.top]; };
+  banner.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const [x, y] = at(e);
+    if (lastX === null) { lastX = x; lastY = y; }
+    const far = Math.hypot(x - lastX, y - lastY), n = Math.min(12, Math.floor(far / 8));
+    if (!n) return;
+    for (let k = 1; k <= n; k++) touch(lastX + (x - lastX) * k / n, lastY + (y - lastY) * k / n, 5, 2.4);
+    lastX = x; lastY = y;
+  });
+  banner.addEventListener('pointerleave', () => { lastX = null; });
+  banner.addEventListener('pointerdown', (e) => touch(...at(e), 6, 14));
+  addEventListener('resize', () => { w = 0; });
+}

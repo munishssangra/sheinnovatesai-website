@@ -62,6 +62,8 @@ h1,h2,h3,h4,p{margin:0}a{color:#4B4BE8;text-underline-offset:3px}a:hover{color:v
 /* event photos */
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px 14px;margin-top:20px}.shots figure{margin:0}.shots img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:18px;background:#E3E4F6}.shots figcaption{margin-top:10px;font-size:16px;line-height:1.4;color:#4B4E69}.shots.shotrow{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
 @media(max-width:640px){.shots.shotrow{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-right:-24px;padding-right:24px}.shots.shotrow figure{flex:0 0 78%;scroll-snap-align:start}}
+/* homepage: water ripples behind the banner text */
+[data-hero]{position:relative;overflow:hidden}.ripple{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 /* homepage: company facts */
 .wins{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.wins li{margin:0;padding:24px 22px 26px;border-radius:22px;background:#D6D4FF;font-size:18px;font-weight:500;line-height:1.35;color:#181B34}.wins b{display:block;margin-bottom:12px;font-size:36px;font-weight:700;line-height:1;letter-spacing:-.04em}.wins li:nth-child(2){background:#B9F1E6}.wins li:nth-child(3){background:#FFE58A}.wins li:nth-child(4){background:#D3E6FF}.wins li:nth-child(5){background:#FFC4DE}.wins li:nth-child(6){background:#fff}
 @media(max-width:1119px){.wins,.shots.shotrow{grid-template-columns:repeat(2,1fr)}}
