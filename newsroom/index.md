@@ -71,7 +71,7 @@ Both of these carried the university’s press release about the event. The publ
 | Directors | Tandeep Sangra (Director and Founder) and Munish Sangra (Director) |
 | Registered office | {{ site.data.company.office }} |
 | Incubated at | {{ site.data.company.incubator }} |
-| Ownership | 51% women-owned |
+| Ownership | Women own 51% of the company |
 | What we do | AI Search Marketing and AI products |
 | Product | Mentikat |
 | Official profiles | [LinkedIn](https://www.linkedin.com/company/she-innovates-ai/), [YouTube](https://www.youtube.com/@sheinnovatesai), [Crunchbase](https://www.crunchbase.com/organization/she-innovates-ai) |

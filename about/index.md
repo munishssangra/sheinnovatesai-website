@@ -13,7 +13,7 @@ faq:
   - q: What does She Innovates AI Private Limited do?
     a: "It helps brands get named when people ask ChatGPT, Gemini or Google AI what to choose. The company offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. It also makes [Mentikat](/ai-visibility-tool/), an AI visibility tool."
   - q: Who owns and runs She Innovates AI Private Limited?
-    a: "The company is 51% women-owned and has two directors. [Tandeep Sangra](https://www.linkedin.com/in/tandeep-sangra/) is Director and Founder, and [Munish Sangra](https://www.linkedin.com/in/munishsangra/) is Director. Both links open their LinkedIn profiles."
+    a: "Women own 51% of the company, and it has two directors. [Tandeep Sangra](https://www.linkedin.com/in/tandeep-sangra/) is Director and Founder, and [Munish Sangra](https://www.linkedin.com/in/munishsangra/) is Director. Both links open their LinkedIn profiles."
   - q: When was She Innovates AI Private Limited founded?
     a: "It was incorporated on 3 November 2026. Work began on 4 October 2025."
   - q: Is She Innovates AI Private Limited a registered company?
