@@ -17,7 +17,7 @@ faq:
   - q: When was She Innovates AI Private Limited founded?
     a: "It was incorporated on 3 November 2026. Work began on 4 October 2025."
   - q: Is She Innovates AI Private Limited a registered company?
-    a: "Yes. It’s registered in India under company number (CIN) U62090CH2026PTC047280, which you can look up on the website of the Ministry of Corporate Affairs. It’s also recognised as a startup by DPIIT (DIPP293267) and by the Chandigarh Administration (RUCSP/2026/00037)."
+    a: "Yes. It’s registered in India under company number (CIN) U62090CH2026PTC047280, which you can look up on the website of the Ministry of Corporate Affairs. It’s also recognised as a startup by the Government of India (DPIIT Startup India, certificate DIPP293267) and by the Chandigarh Administration (Startup Chandigarh, recognition number RUCSP/2026/00037)."
   - q: Which countries does She Innovates AI Private Limited serve?
     a: "We work with businesses anywhere in the world, online. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
   - q: Where is She Innovates AI Private Limited based?
