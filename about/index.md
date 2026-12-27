@@ -8,7 +8,7 @@ blurb: "Who we are, what we do and how we work."
 eyebrow: About us
 tint: "#FFC4DE"
 webpage: AboutPage
-lede: "She Innovates AI Private Limited is a women-led AI company from India. We build Mentikat, an AI search monitoring tool, and offer AI SEO services to businesses that want to be found when buyers ask AI."
+lede: "She Innovates AI Private Limited is a women-led AI company from India. We build Mentikat, an AI search monitoring tool, and offer AI SEO services to act on what it shows."
 faq:
   - q: What does She Innovates AI Private Limited do?
     a: "It builds [Mentikat](/ai-visibility-tool/), an AI search monitoring tool that shows brands where they stand against competitors in ChatGPT, Gemini and Google AI, and what to fix. It also offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads for brands that want help."
