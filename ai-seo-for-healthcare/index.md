@@ -16,6 +16,8 @@ chat:
 tldr: "AI is more careful with health than with any other topic. Clear doctor profiles, correct listings, real reviews and pages reviewed by a named doctor do more for you than any trick."
 redirect_from: [/blog/seo-for-doctors-and-medical-clinics/, /blog/how-patients-use-chatgpt-to-pick-doctors/]
 faq:
+  - q: Do patients really ask AI about their health?
+    a: "Many do. In June 2026, 34% of US adults told [Pew Research Center](https://www.pewresearch.org/internet/2026/08/25/from-diagnoses-to-treatments-why-americans-use-ai-chatbots-for-health/) they use AI chatbots for health reasons. 25% use them to find out what is causing a symptom, and 15% to decide whether to see a doctor."
   - q: Can a small clinic appear next to big hospitals?
     a: "Yes, for specific questions. “Knee specialist open on Saturday in your area” is a question a small clinic can answer better than a hospital."
   - q: Can we use patient stories?
@@ -30,7 +32,7 @@ next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Fix wrong phon
 next_title: "Next steps for a clinic"
 ctatext: "Book a free call about your clinic"
 ctanote: "We ask AI the questions your patients ask, and show you who it names."
-updated: "2026-12-25"
+updated: "2026-12-27"
 topic: "Healthcare"
 service: "AI SEO for doctors, clinics and health technology companies"
 audience: "Doctors, clinics and health technology companies"

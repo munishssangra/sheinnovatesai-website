@@ -20,4 +20,4 @@
 {% if page.chat %}<div class="chat"><p class="q">{{ page.chat.q }}</p><p class="a">{{ page.chat.a }}</p><p class="ex">{{ page.chat.note | default: "A made-up answer, to show the idea." }}</p></div>{% elsif page.pic %}<div class="pic">{% assign f = page.pic | append: '.html' | prepend: 'pics/' %}{% include {{ f }} %}</div>{% elsif page.photo %}<img class="ph" src="{{ page.photo }}" alt="{{ page.photo_alt }}" width="720" height="720">{% endif %}
 </div></div>
 </section>
-{% if page.tldr %}<div class="wrap"><div class="tldr"><strong>In short</strong><div>{{ page.tldr | markdownify }}</div></div></div>{% endif %}
+{% if page.tldr %}<div class="wrap"><div class="tldr"><strong>In short{% if page.layout == "page" and page.updated %}<small>Updated {{ page.updated | date: "%-d %B %Y" }}</small>{% endif %}</strong><div>{{ page.tldr | markdownify }}</div></div></div>{% endif %}

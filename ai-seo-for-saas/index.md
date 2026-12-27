@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for SaaS: get on AI’s software shortlist"
-description: "Buyers ask AI which software to shortlist before they see a pricing page. See how SaaS brands get recommended, what to fix first and a real result."
+description: "Buyers ask AI which software to shortlist before they see a pricing page. See how SaaS brands get recommended, what to fix first and which pages AI needs."
 h1: Get on the shortlist before the demo.
 crumb: SaaS and AI products
 card: SaaS and AI products
@@ -16,6 +16,8 @@ chat:
 tldr: "AI recommends software it can describe: who it’s for, what it costs, what it connects to and what users say. Put those four things in plain text on your website, then get them confirmed on review websites."
 redirect_from: [/blog/ai-seo-for-saas-companies/, /ai-seo-for-ai-products/]
 faq:
+  - q: Do software buyers really start with AI?
+    a: "About half do. In March 2026, 51% of 1,076 business software buyers told [G2](https://company.g2.com/news/g2-research-the-answer-economy) they start research with an AI chatbot more often than with Google. A year earlier it was 29%."
   - q: We have few reviews. Is it too early?
     a: "No. A clear page about one specific use can get you named for that use. Ask happy users for honest reviews as you go."
   - q: Should we name competitors on our website?
@@ -28,7 +30,7 @@ next_links: [["/case-studies/", "How a Canadian AI startup came to be named by C
 next_title: "Next steps for a SaaS team"
 ctatext: "Book a free call about your product"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
-updated: "2026-12-26"
+updated: "2026-12-27"
 topic: "Software as a service (SaaS)"
 service: "AI SEO for SaaS and AI product companies"
 audience: "SaaS and AI product companies"

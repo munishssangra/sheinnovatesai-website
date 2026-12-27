@@ -16,6 +16,8 @@ chat:
 tldr: "Write for the question before “find me a lawyer.” Name the lawyer who wrote each page, say which place and law it covers, and keep your directory profiles correct."
 redirect_from: [/blog/seo-for-law-firms-ai-search-guide/]
 faq:
+  - q: Do people really ask AI before they call a lawyer?
+    a: "Many plan to. In Clio’s [2026 Legal Trends Report](https://www.clio.com/about/press/2026-legal-trends-report/), 46% of US consumers said they would consult AI before contacting a lawyer. Nearly one in four US adults had already used AI to answer a legal question."
   - q: Will clear legal pages lose us paid work?
     a: "Usually not. People who understand their problem ask better questions and choose the firm that helped them. General information is not legal advice, and you should say so on the page."
   - q: Which directories matter for lawyers?
@@ -28,7 +30,7 @@ next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Correct your p
 next_title: "Next steps for a law firm"
 ctatext: "Book a free call about your firm"
 ctanote: "We ask AI the questions your clients ask, and show you who it names."
-updated: "2026-12-25"
+updated: "2026-12-27"
 topic: "Legal services"
 service: "AI SEO for law firms"
 audience: "Law firms"

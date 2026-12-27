@@ -15,6 +15,8 @@ chat:
   a: "Consultant A works only with small companies and has published a step-by-step guide on it."
 tldr: "Pick a narrow field, say it the same way everywhere, and publish what you’ve learned from real work. AI names specialists more easily than people who do everything."
 faq:
+  - q: Do clients really look for advisers with AI?
+    a: "Yes. In December 2026 [Clutch](https://clutch.co/resources/zero-click-buyer-report) surveyed 576 employees who had hired an outside business service in the past year. 76% used AI at some point in the search, and 38% started with it. Google was first for 40%."
   - q: Should I build my own name or the company’s?
     a: "Both, linked together. Clients often ask for a person, while contracts go to a company. Your profile page should name the company, and the company page should name you."
   - q: I have no published work. Where do I start?
@@ -27,7 +29,7 @@ next_links: [["/blog/entity-seo-for-ai-search/", "Someone shares your name? How 
 next_title: "Next steps for a consultant"
 ctatext: "Book a free 30-minute call"
 ctanote: "We ask AI the questions your clients ask, and show you who it names."
-updated: "2026-12-26"
+updated: "2026-12-27"
 topic: "Professional services"
 service: "AI SEO for consultants and professional services firms"
 audience: "Consultants and professional services firms"

@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for B2B tech: get on the vendor shortlist"
-description: "“Which tool solves this problem?” Buying teams ask AI before they talk to sales. See why good vendors get left out, which pages help and a UK result."
+description: "“Which tool solves this problem?” Buying teams ask AI before they talk to sales. See why good vendors get left out, which pages help and what to fix first."
 h1: Be on the list before sales gets a call.
 crumb: B2B technology
 card: B2B technology
@@ -15,6 +15,8 @@ chat:
   a: "Competitor A and Competitor B are common choices. Both publish case studies from manufacturing."
 tldr: "Several people research one purchase, and each asks AI a different question. Give each of them a public page: the user, the IT lead, the finance team and the security team."
 faq:
+  - q: Can AI change which vendor a company picks?
+    a: "Yes. In a March 2026 [G2 survey](https://company.g2.com/news/g2-research-the-answer-economy) of 1,076 business software buyers, 69% said they chose a different vendor than they had planned because an AI chatbot recommended it."
   - q: Our case studies are confidential. What can we publish?
     a: "Leave out the client name and keep the useful part: industry, size, problem, what you did and the result. That still gives AI something to use."
   - q: Should we remove forms from our PDFs?
@@ -27,7 +29,7 @@ next_links: [["/case-studies/", "Two projects: the problem, the work and what ch
 next_title: "Next steps for a B2B team"
 ctatext: "Book a free call about your company"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
-updated: "2026-12-26"
+updated: "2026-12-27"
 topic: "Business-to-business technology"
 service: "AI SEO for B2B technology companies"
 audience: "B2B technology companies"
