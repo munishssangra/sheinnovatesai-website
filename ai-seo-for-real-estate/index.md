@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for real estate agents: get recommended first"
 description: "“Who is a good real estate agent in my area?” Buyers ask AI, and many hire the first agent they speak to. See how to get named."
+h1k: "AI SEO for real estate"
 h1: Be the first agent they speak to.
 crumb: Real estate
 card: Real estate
 blurb: "Local knowledge, clear profiles and reviews AI can use."
-eyebrow: Real estate
 parent: [Industries, /industries/]
 tint: "#FFD0A8"
 lede: "Most buyers hire the first agent they talk to. More and more of them get that first name from AI."
@@ -36,7 +36,7 @@ audience: "Real estate agents and agencies"
 
 In the US, [67% of first-time buyers and 76% of repeat buyers](https://nowbam.com/how-home-buyers-and-sellers-find-their-agents-in-2025/) hired the first agent they spoke to, according to the National Association of REALTORS 2025 profile. Being second on the list is often the same as being missing.
 
-## What to fix first
+## What estate agents should fix first
 
 1. **Be specific** “First-time buyers in Mohali under ₹1 crore” is easier to recommend than “residential and commercial.”
 2. **Write about places** Price ranges, schools, transport, building problems, how long homes take to sell.

@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for law firms: get found when clients ask AI"
 description: "“Do I need a lawyer?” People ask ChatGPT and Google AI before they call one. See the questions they ask, how law firms get named and what to fix first."
+h1k: "AI SEO for law firms"
 h1: Be found when people ask, “Do I need a lawyer?”
 crumb: Law firms
 card: Law firms
 blurb: Answer the question people ask before they look for a lawyer.
-eyebrow: Law firms
 parent: [Industries, /industries/]
 tint: "#FFD0A8"
 lede: "People describe their whole situation to AI before they contact anyone. The firm that explains it clearly is the one they remember."
@@ -47,7 +47,7 @@ audience: "Law firms"
 
 Most firm websites start at the last row. AI answers begin at the first.
 
-## What to fix first
+## What law firms should fix first
 
 1. **Name the place** “In Texas, you usually have two years” can be quoted. “Time limits vary” can’t.
 2. **Name the lawyer** Each page shows who wrote it, their licence and the date it was checked.

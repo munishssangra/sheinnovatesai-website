@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for B2B tech: get on the vendor shortlist"
 description: "“Which tool solves this problem?” Buying teams ask AI before they talk to sales. See why good vendors get left out, which pages help and what to fix first."
+h1k: "AI SEO for B2B tech"
 h1: Be on the list before sales gets a call.
 crumb: B2B technology
 card: B2B technology
 blurb: "Get into vendor lists with public proof, not locked PDFs."
-eyebrow: B2B technology
 parent: [Industries, /industries/]
 tint: "#B9F1E6"
 lede: "A buying team asks AI for vendors, cuts the list to three, then contacts them. You only hear about it if you made the list."
@@ -51,7 +51,7 @@ audience: "B2B technology companies"
 - There is no page that compares you with the names buyers already know
 {:.nope}
 
-## What to fix first
+## What B2B tech companies should fix first
 
 1. **Say what you do in one line** Name your category, your buyer and the size of company you suit.
 2. **Publish case studies as pages** Put the industry, the problem and the result near the top.

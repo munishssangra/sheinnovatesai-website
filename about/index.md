@@ -1,6 +1,6 @@
 ---
 title: "About She Innovates AI Private Limited, maker of Mentikat"
-description: "Meet the AI company behind Mentikat, an AI search monitoring tool: our two directors, recognition and offices in India, serving clients worldwide."
+description: "She Innovates AI Private Limited builds Mentikat, an AI search monitoring tool, and offers AI SEO services. Meet our directors and see our recognition."
 h1: "We help brands get named by AI."
 crumb: About Us
 card: About us

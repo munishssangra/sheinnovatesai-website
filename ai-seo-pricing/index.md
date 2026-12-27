@@ -1,11 +1,11 @@
 ---
 title: "AI SEO pricing: audit, project and monthly plan costs"
 description: "How much does AI SEO cost? Compare our prices: a check from US$97, an audit from US$247, a project from US$1,200 and a monthly plan from US$697."
-h1: What AI SEO costs.
+h1k: "AI SEO pricing"
+h1: "What each service costs."
 crumb: Prices
 card: AI SEO prices
 blurb: "Every price in one table, from US$97."
-eyebrow: AI SEO pricing
 parent: [Services, /services/]
 tint: "#FFE58A"
 lede: "Every service and its starting price, in one table. You get the exact price before any work starts."
@@ -29,7 +29,7 @@ next_title: "Before you choose"
 updated: "2026-12-27"
 ---
 
-## All prices, side by side
+## AI SEO prices, side by side
 
 | Service | Price | What you get | Time |
 |---|---|---|---|

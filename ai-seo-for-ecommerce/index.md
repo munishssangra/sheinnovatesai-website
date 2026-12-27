@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for ecommerce: get your products recommended"
 description: "Shoppers ask AI which product to buy, and where, before they open a shop. See how products get suggested, with clear facts, reviews and prices."
+h1k: "AI SEO for ecommerce"
 h1: Be the product AI suggests.
 crumb: Online shops
 card: Online shops
 blurb: "Clear product facts, real reviews, correct prices and stock."
-eyebrow: Online shops
 parent: [Industries, /industries/]
 tint: "#FFE58A"
 lede: "Shoppers now ask AI for “a gift for a coffee lover under US$50.” It picks products it understands, with a price it trusts."
@@ -46,7 +46,7 @@ A shopper writes: “Trainers for standing all day, wide feet, under US$100.” 
 
 A page that says “premium comfort for every step” gives AI none of these.
 
-## What to fix first
+## What online shops should fix first
 
 1. **Start with your best sellers** Ten good product pages beat a thousand thin ones.
 2. **Write who it’s for, and who it isn’t for** This cuts returns too.

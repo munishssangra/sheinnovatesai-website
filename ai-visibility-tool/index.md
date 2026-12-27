@@ -1,11 +1,11 @@
 ---
-title: "AI visibility tool for AI search monitoring | Free trial"
-description: "See where you stand against competitors in ChatGPT, Gemini and Google AI, what you’re missing and how to fix it. Free 7-day trial, no card needed."
-h1: Keep track of where you stand.
+title: "AI visibility tool: track ChatGPT, Gemini and Google AI"
+description: "Mentikat shows how often AI names your brand, which competitors it names instead and what to fix. Start a free 7-day trial, no card needed."
+h1k: "Mentikat, our AI visibility tool"
+h1: "Track your brand in AI search."
 crumb: AI Visibility Tool
 card: AI Visibility Tool
 blurb: See who AI names, which websites it trusts and what to fix.
-eyebrow: Mentikat, our AI Visibility Tool
 tint: "#DEDCFF"
 lede: "Mentikat asks AI the questions your buyers ask and shows you the answers in one place. You see where you stand against your competitors, what you’re missing and how to fix it."
 cta: trial
@@ -37,21 +37,21 @@ next_title: "Get more from your results"
 updated: "2026-12-26"
 ---
 
-## Does AI name you?
+## Does AI name your brand? {#does-ai-name-you}
 {: #does-ai-name-you}
 
 You add the questions your buyers ask. Mentikat puts them to each AI tool and counts how often your brand appears, and whether it is recommended or only mentioned.
 
 **Useful when:** you want one clear number to share with your team each month.
 
-## Who does it name instead?
+## Which competitors does AI name instead? {#who-does-it-name-instead}
 {: #who-does-it-name-instead}
 
 You see which competitors AI recommends for the same questions, and how your share of voice compares with theirs.
 
 **Useful when:** sales calls keep mentioning a rival you never used to hear about.
 
-## Which websites does it trust?
+## Which websites does AI trust? {#which-websites-does-it-trust}
 {: #which-websites-does-it-trust}
 
 Mentikat lists the pages AI uses as sources. Some will be yours. Many will be review websites, magazines and lists where you could appear too.

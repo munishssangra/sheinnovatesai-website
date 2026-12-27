@@ -4,7 +4,7 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>{% if page.parent %}<a href="{{ page.parent[1] }}">{{ page.parent[0] }}</a>{% endif %}<span aria-current="page">{{ page.crumb | default: page.h1 }}</span></nav>
 <div class="hg"><div>
 {% if page.eyebrow %}<p class="eye">{{ page.eyebrow }}</p>{% endif %}
-<h1>{{ page.h1 }}</h1>
+<h1>{% if page.h1k %}<span class="k">{{ page.h1k }}<span class="vh">:</span></span> {% endif %}{{ page.h1 }}</h1>
 {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
 {% if page.layout == 'post' %}<p class="by"><img src="/assets/img/tandeep-sangra.jpg" alt="" width="40" height="40"><span>By <a href="/tandeep-sangra/">Tandeep Sangra</a>, Director and Founder<br>{% if page.published_on %}Published {{ page.published_on | date: "%-d %B %Y" }} · {% endif %}Updated {{ page.updated | date: "%-d %B %Y" }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min read</span></p>{% endif %}
 {% case page.cta %}

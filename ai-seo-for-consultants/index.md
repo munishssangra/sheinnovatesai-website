@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for consultants: get named when clients ask AI"
 description: "“Who are the best consultants for a small company?” Clients now ask AI. See how advisers get named, what to publish and which question to win first."
+h1k: "AI SEO for consultants"
 h1: Be the expert AI recommends.
 crumb: Consultants and professional services
 card: Consultants and professional services
 blurb: "Make your name and your field impossible to confuse."
-eyebrow: Consultants and professional services
 parent: [Industries, /industries/]
 tint: "#FFC4DE"
 lede: "Clients used to ask a friend who to hire. Now many ask AI first. It names people whose work it can find and check."
@@ -43,7 +43,7 @@ audience: "Consultants and professional services firms"
 - Another person has the same name, and AI mixes you up
 {:.nope}
 
-## What to fix first
+## What consultants should fix first
 
 1. **One line about you** “I help 20 to 100-person companies get ISO 27001 certified.” Use it everywhere.
 2. **A real profile page** Photo, background, qualifications, talks and links to each one.

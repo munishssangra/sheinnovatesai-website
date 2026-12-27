@@ -1,11 +1,11 @@
 ---
 title: "ChatGPT Ads management: setup, budgets and costs"
-description: "Reach buyers while they ask ChatGPT what to choose. We set up and manage ChatGPT Ads campaigns in your own account. See costs and how we start."
-h1: Show up while they choose.
+description: "We plan, set up and manage ChatGPT Ads in your own account, so buyers see your brand while they choose. See what it costs and how we start."
+h1k: "ChatGPT Ads management"
+h1: "Advertise while buyers ask ChatGPT."
 crumb: ChatGPT Ads
 card: ChatGPT Ads management
 blurb: We set up and manage your ads in your own account.
-eyebrow: ChatGPT Ads
 parent: [Services, /services/]
 tint: "#B9F1E6"
 lede: "A ChatGPT Ad puts your brand below the answer while your buyer is still deciding. We plan it, set it up and review it every week."
@@ -35,7 +35,7 @@ next_title: "Plan your budget first"
 updated: "2026-12-26"
 ---
 
-## What we do for you
+## What our ChatGPT Ads management includes
 
 - **Setup** We check that you’re eligible, set up the campaign in your account and connect tracking.
 - **Management** We write the ads, choose the conversations to aim for and review results every week.
@@ -43,7 +43,7 @@ updated: "2026-12-26"
 - **Measurement** We track visits and enquiries in your own analytics, not only in the ad account.
 {:.cards}
 
-## Is it right for you now?
+## Are ChatGPT Ads right for you now?
 
 | Good fit | Wait for now |
 |---|---|

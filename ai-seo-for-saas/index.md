@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for SaaS: get on AI’s software shortlist"
 description: "Buyers ask AI which software to shortlist before they see a pricing page. See how SaaS brands get recommended, what to fix first and which pages AI needs."
+h1k: "AI SEO for SaaS"
 h1: Get on the shortlist before the demo.
 crumb: SaaS and AI products
 card: SaaS and AI products
 blurb: "Comparison pages, reviews and clear pricing AI can quote."
-eyebrow: SaaS and AI products
 parent: [Industries, /industries/]
 tint: "#D6D4FF"
 lede: "Buyers now ask AI to compare software before they open a single pricing page. If it can’t explain what you do, it leaves you out."
@@ -44,7 +44,7 @@ audience: "SaaS and AI product companies"
 - **Your docs are behind a login.** The best proof of what you do is hidden.
 {:.nope}
 
-## What to fix first
+## What SaaS companies should fix first
 
 1. **One clear sentence** What it is, who it’s for, what it replaces. Use it on your website, LinkedIn and review profiles.
 2. **Pages by use** “For agencies with 10 to 50 people” is easier to recommend than “for teams of all sizes.”

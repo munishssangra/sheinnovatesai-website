@@ -1,11 +1,11 @@
 ---
-title: "AI visibility audit: what you get and what it costs"
-description: "How much does an AI visibility audit cost? Ours starts at US$247 and takes 3 working days. See what’s included and what changes the price."
-h1: Find out where you stand.
+title: "AI visibility audit: what you get, from US$247"
+description: "We check 20 buyer questions in ChatGPT, Gemini and Google AI, compare you with competitors and give you a 90-day plan. From US$247, in 3 working days."
+h1k: "AI visibility audit, from US$247"
+h1: "Find out how AI sees your brand."
 crumb: AI Visibility Audit
 card: AI Visibility Audit
 blurb: "From US$247. A report, a 90-day plan and a one-hour call in 3 working days."
-eyebrow: AI Visibility Audit, from US$247
 parent: [Services, /services/]
 tint: "#FFE58A"
 lede: "Our team asks AI the questions your buyers ask, checks your website, and tells you what to fix first."
@@ -35,7 +35,7 @@ proof_title: "Check our work before you book"
 updated: "2026-12-27"
 ---
 
-## What’s in the audit
+## What’s in the AI visibility audit
 
 - **20 buyer questions** We agree on them with you, then check them in ChatGPT, Gemini, Google AI Overviews and Google AI Mode.
 - **Who AI names instead** Which competitors appear, how often and what AI says about them.
@@ -52,7 +52,7 @@ updated: "2026-12-27"
 
 The plan is yours. Use it with us, your own team or another partner.
 
-## What changes the price?
+## What changes the audit price?
 
 | | US$247 covers | What costs more |
 |---|---|---|

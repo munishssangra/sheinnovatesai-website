@@ -1,11 +1,11 @@
 ---
 title: "AI SEO by industry: SaaS, healthcare, law and more"
 description: "Buyers now ask AI which firm, clinic or software to choose. See what they ask in nine industries and four signs that AI SEO is worth your time."
+h1k: "AI SEO by industry"
 h1: What do your buyers ask AI?
 crumb: Industries
 card: Industries we focus on
 blurb: Nine industries where AI answers already shape the choice.
-eyebrow: Industries
 tint: "#B9F1E6"
 lede: "AI search doesn’t matter equally to everyone. It matters most when people compare options, ask questions and check trust before they choose."
 cta: call

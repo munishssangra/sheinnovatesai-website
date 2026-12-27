@@ -1,11 +1,11 @@
 ---
-title: "GEO SEO services | Generative Engine Optimization"
-description: "AI recommends a few vendors and leaves the rest out. Our GEO services build the clear facts, content and mentions that help it trust and name your brand."
+title: "GEO services: get your brand recommended by AI"
+description: "We help ChatGPT, Gemini and Google AI trust and name your brand. GEO (Generative Engine Optimization) builds clear facts, content and mentions."
+h1k: "GEO services"
 h1: Be a brand AI trusts.
 crumb: GEO
 card: GEO services
 blurb: We make AI sure who you are, and give it good reasons to name you.
-eyebrow: GEO, Generative Engine Optimization
 parent: [Services, /services/]
 tint: "#FFC4DE"
 lede: "Before AI names a brand, it needs to know who you are and see that others vouch for you. We work on both."
@@ -36,7 +36,7 @@ updated: "2026-12-26"
 proof_note: "Every business is different, so your result will be too."
 ---
 
-## What GEO covers
+## What our GEO services cover
 
 - **Entity clarity** Your name, services, people and location are the same on your website, LinkedIn, directories and in your page code.
 - **Authority content** Pages with something new in them: your own data, tests, prices or experience. AI has no reason to name a page that repeats everyone else.
@@ -49,7 +49,7 @@ When someone asks “who is the best,” AI doesn’t only read your website. Yo
 
 The researchers who gave GEO its name found that adding sources, quotes and statistics raised a page’s visibility in AI answers by up to 40% in their tests ([KDD 2024](https://arxiv.org/abs/2311.09735)). Real AI tools are less predictable than a test, but the lesson holds: evidence works better than claims.
 
-## What we do
+## How our GEO service works
 
 1. **Write your fact sheet** One agreed version of who you are, what you sell and who you help.
 2. **Fix the mismatches** We correct old names, addresses, prices and descriptions across your profiles. For local businesses we also [clean up your listings](/blog/ai-local-citation-cleanup-nap-correction/).

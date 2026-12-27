@@ -1,11 +1,11 @@
 ---
-title: "Get recommended by AI: Citation Outcome Engineering"
-description: "Want ChatGPT and Google AI to recommend your brand? Our method measures what they say today, fixes the cause and checks again. From US$697 a month."
-h1: See what really changed.
+title: "Citation Outcome Engineering: get recommended by AI"
+description: "We help brands get recommended by ChatGPT and Google AI. Our method measures today’s answers, fixes the cause and checks again. From US$697 a month."
+h1k: "Citation Outcome Engineering"
+h1: "Prove what changed in AI answers."
 crumb: Citation Outcome Engineering
 card: Citation Outcome Engineering
 blurb: "Our full method: measure, fix what the evidence shows, measure again."
-eyebrow: Citation Outcome Engineering
 parent: [Services, /services/]
 tint: "#D6D4FF"
 lede: "To get recommended by AI, you need to know what it says now. Most AI search advice stops at “do this and hope.” We measure first, fix what the evidence shows, then measure again."
@@ -33,7 +33,7 @@ monthly: true
 proof_note: "Every business is different, so your result will be too."
 ---
 
-## The three steps
+## How Citation Outcome Engineering works
 
 1. **Measure** We ask AI your buyers’ questions, several times, and score the answers with the six GEO-VIS checks. This is your starting point.
 2. **Fix** We work on the biggest gap first. It could be an unclear page, a wrong fact, a blocked website or a missing mention.
@@ -59,7 +59,7 @@ Citations also fade. Our founder tracked 3.5 million of them and found that half
 
 [How each check works](/geo-vis-framework/).
 
-## What you get each month
+## What the monthly plan includes
 
 - Weekly checks on your agreed questions
 - Two pages improved for AI answers

@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for fintech: be the brand AI can trust"
 description: "“Is it regulated, and what does it charge?” People ask AI before they trust a fintech. See what to publish, how to fix old fees and where to start."
+h1k: "AI SEO for fintech"
 h1: Make your facts easy to check.
 crumb: Fintech
 card: Fintech
 blurb: "Fees, licences and security in plain text AI can check."
-eyebrow: Fintech
 parent: [Industries, /industries/]
 tint: "#D6D4FF"
 lede: "With money, people ask about fees, licences and safety first. If AI can’t find your answer, it names a brand whose answer it can find."
@@ -49,7 +49,7 @@ audience: "Fintech companies"
 
 These lines are examples, not advice on what to claim. Publish only what is true for you.
 
-## What to fix first
+## What fintech companies should fix first
 
 1. **Check what AI says now** Look for old fees, wrong countries and confused brand names.
 2. **Give each fact one home** One page for fees, one for licences, one for security, each with a date.

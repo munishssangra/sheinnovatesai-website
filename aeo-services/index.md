@@ -1,11 +1,11 @@
 ---
-title: "AEO services | Answer Engine Optimization for brands"
-description: "Buyers ask ChatGPT, Gemini or Google AI and get one short answer. Our AEO services help your pages become its source. See the process and the cost."
+title: "AEO services: get quoted by ChatGPT and Google AI"
+description: "We help brands become the answer in ChatGPT, Gemini and Google AI. Our AEO (Answer Engine Optimization) services cover content, structure and schema."
+h1k: "AEO services"
 h1: Be the answer AI quotes.
 crumb: AEO
 card: AEO services
 blurb: We make your pages easy for AI tools to find and quote.
-eyebrow: AEO, Answer Engine Optimization
 parent: [Services, /services/]
 tint: "#D6D4FF"
 lede: "Your buyers ask AI a question. We make sure your page holds the clearest answer, so AI can find it and quote it."
@@ -56,7 +56,7 @@ We start with questions people ask just before they buy.
 - **How to** “How do I switch accounting software?”
 {:.cards}
 
-## What we do
+## How our AEO service works
 
 1. **Find the questions** You tell us what buyers ask your sales and support teams. We add what people search on Google and ask in reviews and online communities.
 2. **Check where you stand** We ask ChatGPT, Gemini and Google AI those questions. You see who they name, which websites they quote and where you’re missing.

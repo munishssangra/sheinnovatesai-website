@@ -1,11 +1,11 @@
 ---
 title: "LLM content strategy: write pages AI can quote"
-description: "Buyers ask AI full questions, and it quotes pages that answer them. See how we plan and write that content, what you can skip and what it costs."
+description: "We plan and write pages that answer your buyers’ questions, so ChatGPT and Google AI can quote them. See how it works, what to skip and what it costs."
+h1k: "LLM content strategy"
 h1: Pages that answer, so AI can quote them.
 crumb: Content for AI answers
 card: Content for AI answers
 blurb: "We rewrite your key pages, or brief your own writer."
-eyebrow: LLM content strategy
 parent: [Services, /services/]
 tint: "#FFC4DE"
 lede: "Most pages warm up for three paragraphs before they say anything. We put the answer first and back it with something only you know."
@@ -36,7 +36,7 @@ updated: "2026-12-26"
 - **A real author** Someone with a name and a reason to be trusted on this topic.
 {:.cards}
 
-## What we do
+## How our content service works
 
 1. **Sort your pages** Keep, improve, combine or remove. Weak copies of the same page compete with each other.
 2. **List the questions** From sales calls, support emails and what AI is asked in your field.

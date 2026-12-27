@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for healthcare: get your clinic named by AI"
 description: "“Why does my knee hurt?” Patients ask AI first, then choose a clinic. See what doctors and health companies should publish to be named, and what to avoid."
+h1k: "AI SEO for healthcare"
 h1: Be the clinic AI can vouch for.
 crumb: Healthcare and clinics
 card: Healthcare and clinics
 blurb: "Doctors, clinics and health companies: facts first, claims never."
-eyebrow: Healthcare and clinics
 parent: [Industries, /industries/]
 tint: "#B9F1E6"
 lede: "Patients ask AI about a symptom, then a treatment, then a doctor. AI is careful with health, so it names clinics whose facts it can check."

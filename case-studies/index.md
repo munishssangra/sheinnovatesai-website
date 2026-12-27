@@ -1,11 +1,11 @@
 ---
 title: "AI SEO case studies: real AEO and GEO results"
 description: "What happens when a brand works on AI visibility? Two projects with the problem, the work and the result, including 900 Copilot citations in 30 days."
+h1k: "AI SEO case studies"
 h1: "What we did, and what changed."
 crumb: Case studies
 card: Case studies
 blurb: "Two projects: the problem, the work and the result."
-eyebrow: Case studies
 parent: [About Us, /about/]
 tint: "#B9F1E6"
 lede: "Two projects. For each one: the problem, the work and what we measured."

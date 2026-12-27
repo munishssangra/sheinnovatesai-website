@@ -1,11 +1,11 @@
 ---
 title: "Schema markup services: expert setup from US$147"
-description: "Schema markup tells Google and other search engines who you are, what you sell and what it costs. Site-wide setup from US$147, tested, in 5 working days."
+description: "We add the labels that tell Google and other search engines who you are, what you sell and what it costs. Tested setup from US$147, in 5 working days."
+h1k: "Schema markup services"
 h1: Label your website so machines get it right.
 crumb: Schema markup
 card: Schema markup setup
 blurb: "Labels in your page code, tested and delivered in 5 working days."
-eyebrow: Schema markup
 parent: [Services, /services/]
 tint: "#D6D4FF"
 lede: "Schema markup is a set of labels in your page code. It tells search engines who you are, what you sell and who wrote the page."
@@ -28,7 +28,7 @@ ctatext: "Ask about schema setup"
 updated: "2026-12-26"
 ---
 
-## What we add
+## Which schema markup we add
 
 | Label | Where it goes | What it says |
 |---|---|---|

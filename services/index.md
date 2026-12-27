@@ -1,12 +1,12 @@
 ---
-title: "AI SEO services | AI SEO company for AEO, GEO, AI search"
-description: "When buyers ask AI who to hire or what to buy, are you named? Compare our AI search optimization services: AEO, GEO, citation work and ChatGPT Ads."
+title: "AI SEO services: AEO, GEO, citations and ChatGPT Ads"
+description: "We help brands get found, trusted and named in ChatGPT, Gemini and Google AI, with AEO, GEO, citation analysis and ChatGPT Ads. Compare all services."
+h1k: "AI SEO services"
 h1: Get your brand into the answer.
 schema_extra: '{"@type":"Service","@id":"https://sheinnovatesai.com/services/#service","name":"AI SEO services","alternateName":"AI Search Marketing","serviceType":"AI SEO","description":"AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads, done by our team for brands that want to be named in AI answers.","provider":{"@id":"https://sheinnovatesai.com/#organization"},"areaServed":"Worldwide","url":"https://sheinnovatesai.com/services/"}'
 crumb: All services
 card: All AI Search Marketing services
 blurb: Compare the five services and find the one that fits.
-eyebrow: AI Search Marketing
 tint: "#FFE58A"
 lede: "Five AI SEO services, one goal: when your buyers ask AI what to choose, it finds you, trusts you and names you."
 cta: call
@@ -48,7 +48,7 @@ proof_note: "Every business is different, so your result will be too."
 | You’ve tried fixes and can’t tell what worked | Nobody measured before and after | [Citation Outcome Engineering](/citation-outcome-engineering/) |
 | You need to be seen this month | The work above takes time | [ChatGPT Ads](/chatgpt-ads/) |
 
-## The five services
+## Our five AI SEO services
 
 - [AEO, Answer Engine Optimization](/aeo-services/) We rewrite and structure your pages so AI can find the answer and quote it.
 - [GEO, Generative Engine Optimization](/geo-services/) We make your brand easy to understand and trust: entity clarity, authority content and mentions on other websites.

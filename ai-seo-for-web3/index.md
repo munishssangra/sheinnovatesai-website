@@ -1,11 +1,11 @@
 ---
 title: "AI SEO for Web3 projects: get trusted and named by AI"
 description: "“Is this Web3 project safe?” Users ask AI before they join. See a real Google AI Mode answer, what AI looks for and what your project should publish."
+h1k: "AI SEO for Web3"
 h1: Show AI you can be trusted.
 crumb: Web3
 card: Web3
 blurb: "Audits, team and legal status in public text AI can read."
-eyebrow: Web3
 parent: [Industries, /industries/]
 tint: "#D6D4FF"
 lede: "In Web3, people ask if you’re safe before they ask what you do. AI answers from what it can check, not from your Discord."

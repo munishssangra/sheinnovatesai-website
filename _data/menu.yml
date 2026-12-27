@@ -14,9 +14,9 @@
   tint: "#DEDCFF"
   card: { title: Is AI recommending your competitor?, link: "https://mentikat.ai/", button: Try Mentikat free, kind: ask }
   items:
-    - [Does AI name you?, /ai-visibility-tool/#does-ai-name-you, "See how often, in ChatGPT, Gemini and Google AI."]
-    - [Who does it name instead?, /ai-visibility-tool/#who-does-it-name-instead, See which competitors AI recommends.]
-    - [Which websites does it trust?, /ai-visibility-tool/#which-websites-does-it-trust, See the pages AI quotes in its answers.]
+    - [Does AI name your brand?, /ai-visibility-tool/#does-ai-name-you, "See how often, in ChatGPT, Gemini and Google AI."]
+    - [Which competitors does it name?, /ai-visibility-tool/#who-does-it-name-instead, See which competitors AI recommends.]
+    - [Which websites does AI trust?, /ai-visibility-tool/#which-websites-does-it-trust, See the pages AI quotes in its answers.]
     - [What should you fix?, /ai-visibility-tool/#what-should-you-fix, "Get clear suggestions, then check again."]
 - name: Resources
   tint: "#DEDCFF"

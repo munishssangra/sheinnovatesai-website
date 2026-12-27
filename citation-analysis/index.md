@@ -1,11 +1,11 @@
 ---
-title: "AI citation analysis service: see who AI cites and why"
-description: "Which websites and competitors does AI name when your buyers ask? Our AI citation service shows the sources, your gaps and what to fix. From US$97."
-h1: Know who gets named instead.
+title: "AI citation analysis: see which websites AI trusts"
+description: "We show which websites and competitors ChatGPT, Gemini and Google AI rely on for your topic, where you’re missing and what to fix. From US$97."
+h1k: "AI citation analysis"
+h1: "See which competitors AI names."
 crumb: Citation analysis
 card: Citation analysis
 blurb: We show which websites AI cites on your topic, and who they name.
-eyebrow: Citation analysis
 parent: [Services, /services/]
 tint: "#FFD0A8"
 lede: "AI answers are built from other people’s pages. Our AI citation service shows you which pages, which competitors they name, and where you’re missing."
@@ -32,7 +32,7 @@ proof_title: "The research behind this service"
 updated: "2026-12-25"
 ---
 
-## What you find out
+## What AI citation analysis shows you
 
 - **Which sources AI uses** The review websites, magazines, directories and forums behind the answers in your field.
 - **Who they name** The competitors on those pages, and how often AI repeats them.
@@ -52,7 +52,7 @@ Say AI answers your buyers from three sources. Each one needs a different action
 
 Without this list, most brands write another blog post. Often the gap is on someone else’s website.
 
-## How we do it
+## How we run the analysis
 
 1. **Pick the questions** We agree on the questions a real buyer asks, without your brand name in them.
 2. **Ask AI** We record each answer, each brand and each source.
