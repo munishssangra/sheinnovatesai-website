@@ -1,6 +1,6 @@
 ---
 title: "Citation Outcome Engineering: get recommended by AI"
-description: "We help brands get recommended by ChatGPT and Google AI. Our method measures today’s answers, fixes the cause and checks again. From US$697 a month."
+description: "We help businesses get recommended by ChatGPT and Google AI. Our method measures today’s answers, fixes the cause and checks again. From US$697 a month."
 h1k: "Citation Outcome Engineering"
 h1: "Prove what changed in AI answers."
 crumb: Citation Outcome Engineering

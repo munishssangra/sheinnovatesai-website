@@ -1,6 +1,6 @@
 ---
 title: "AI SEO services: AEO, GEO, citations and ChatGPT Ads"
-description: "We help brands get found, trusted and named in ChatGPT, Gemini and Google AI, with AEO, GEO, citation analysis and ChatGPT Ads. Compare all services."
+description: "We help businesses get found, trusted and named in ChatGPT, Gemini and Google AI, with AEO, GEO, citation analysis and ChatGPT Ads. Compare all services."
 h1k: "AI SEO services"
 h1: Get your brand into the answer.
 schema_extra: '{"@type":"Service","@id":"https://sheinnovatesai.com/services/#service","name":"AI SEO services","alternateName":"AI Search Marketing","serviceType":"AI SEO","description":"AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads, done by our team for brands that want to be named in AI answers.","provider":{"@id":"https://sheinnovatesai.com/#organization"},"areaServed":"Worldwide","url":"https://sheinnovatesai.com/services/"}'

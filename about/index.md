@@ -1,14 +1,14 @@
 ---
 title: "About She Innovates AI Private Limited, maker of Mentikat"
 description: "She Innovates AI Private Limited builds Mentikat, an AI search monitoring tool, and offers AI SEO services. Meet our directors and see our recognition."
-h1: "We help brands get named by AI."
+h1: "We help businesses get found when buyers ask AI."
 crumb: About Us
 card: About us
 blurb: "Who we are, what we do and how we work."
 eyebrow: About us
 tint: "#FFC4DE"
 webpage: AboutPage
-lede: "She Innovates AI Private Limited is a women-led AI company from India. We build Mentikat, an AI search monitoring tool, and offer AI SEO services to brands that want to be named in AI answers."
+lede: "She Innovates AI Private Limited is a women-led AI company from India. We build Mentikat, an AI search monitoring tool, and offer AI SEO services to businesses that want to be found when buyers ask AI."
 faq:
   - q: What does She Innovates AI Private Limited do?
     a: "It builds [Mentikat](/ai-visibility-tool/), an AI search monitoring tool that shows brands where they stand against competitors in ChatGPT, Gemini and Google AI, and what to fix. It also offers AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads for brands that want help."

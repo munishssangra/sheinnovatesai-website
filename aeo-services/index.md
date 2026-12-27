@@ -1,6 +1,6 @@
 ---
 title: "AEO services: get quoted by ChatGPT and Google AI"
-description: "We help brands become the answer in ChatGPT, Gemini and Google AI. Our AEO (Answer Engine Optimization) services cover content, structure and schema."
+description: "We help businesses become the answer in ChatGPT, Gemini and Google AI. Our AEO (Answer Engine Optimization) services cover content, structure and schema."
 h1k: "AEO services"
 h1: Be the answer AI quotes.
 crumb: AEO
