@@ -18,7 +18,7 @@ faq:
   - q: Which hours do you work?
     a: "Monday to Friday, with call times that suit the US, the UK and India."
   - q: What happens after the call?
-    a: "You get a short email with the three actions. If you’d like our help, the usual next step is an [AI Visibility Audit](/ai-seo-pricing/)."
+    a: "You get a short email with the three actions. If you’d like our help, the usual next step is an [AI Visibility Audit](/ai-visibility-audit/)."
 updated: "2026-12-26"
 ---
 

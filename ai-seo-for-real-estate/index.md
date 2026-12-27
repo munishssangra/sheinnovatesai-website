@@ -55,4 +55,4 @@ In the US, [67% of first-time buyers and 76% of repeat buyers](https://nowbam.co
 
 ## Check it in two minutes
 
-Ask ChatGPT and Google AI Mode: “Who is a good real estate agent in [your area] for [your type of client]?” If other names appear, look at which websites AI used. Those are the places to work on first. Our [audit](/ai-seo-pricing/) does this for 20 questions.
+Ask ChatGPT and Google AI Mode: “Who is a good real estate agent in [your area] for [your type of client]?” If other names appear, look at which websites AI used. Those are the places to work on first. Our [audit](/ai-visibility-audit/) does this for 20 questions.

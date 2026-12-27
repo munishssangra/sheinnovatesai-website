@@ -60,4 +60,4 @@ Look at why each one was named. OpenZeppelin for its widely used code libraries.
 
 ## How we can help
 
-Most Web3 projects need [GEO](/geo-services/) first, because the gap is trust, not content. We start with the [audit](/ai-seo-pricing/) to see what AI says about you now, including anything out of date or wrong.
+Most Web3 projects need [GEO](/geo-services/) first, because the gap is trust, not content. We start with the [audit](/ai-visibility-audit/) to see what AI says about you now, including anything out of date or wrong.

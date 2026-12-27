@@ -90,5 +90,5 @@ You need both. AI tools use search to find pages, so [SEO still matters](/ai-seo
 - **You’ve never checked:** ask ChatGPT and Google AI Mode five questions your buyers ask.
 - **AI gets your facts wrong:** start with [entity clarity](/blog/entity-seo-for-ai-search/).
 - **AI knows you but names others:** find out [which websites it trusts](/citation-analysis/).
-- **You want a plan made for you:** book the [audit](/ai-seo-pricing/).
+- **You want a plan made for you:** book the [audit](/ai-visibility-audit/).
 {:.ticks}

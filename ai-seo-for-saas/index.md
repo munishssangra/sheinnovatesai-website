@@ -64,4 +64,4 @@ Buyers ask extra questions. Answer each one on a public page:
 
 ## How we can help
 
-Start with the [audit](/ai-seo-pricing/) to see which rivals AI names for your 20 most important questions. For most SaaS brands the next step is [AEO](/aeo-services/) on comparison and use pages, then [GEO](/geo-services/) on review websites. [ChatGPT Ads](/chatgpt-ads/) can bring trials while that builds.
+Start with the [audit](/ai-visibility-audit/) to see which rivals AI names for your 20 most important questions. For most SaaS brands the next step is [AEO](/aeo-services/) on comparison and use pages, then [GEO](/geo-services/) on review websites. [ChatGPT Ads](/chatgpt-ads/) can bring trials while that builds.

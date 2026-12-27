@@ -15,7 +15,7 @@ faq:
     a: "Yes. The first one is on Upwork, which checks that the client paid for the work. The other client asked us not to show its name, so you can’t check that one here. Ask us for a reference instead."
   - q: Can I speak to a client?
     a: "Ask us on the call. We’ll check with a client first, and connect you if they agree."
-next_links: [["/case-studies/", "What we did in two projects, and what we measured."], ["/ai-seo-pricing/", "What the first step costs and what you get for it."]]
+next_links: [["/case-studies/", "What we did in two projects, and what we measured."], ["/ai-visibility-audit/", "What the first step costs and what you get for it."]]
 next_title: "The work behind these words"
 updated: "2026-12-26"
 ---

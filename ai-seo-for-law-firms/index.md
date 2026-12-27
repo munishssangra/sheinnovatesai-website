@@ -65,4 +65,4 @@ Most firm websites start at the last row. AI answers begin at the first.
 
 ## How we can help
 
-The [audit](/ai-seo-pricing/) checks 20 questions your clients ask, in your city and area of law. For most firms, [AEO](/aeo-services/) on the main practice pages and a listings clean-up come next.
+The [audit](/ai-visibility-audit/) checks 20 questions your clients ask, in your city and area of law. For most firms, [AEO](/aeo-services/) on the main practice pages and a listings clean-up come next.

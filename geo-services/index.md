@@ -26,7 +26,7 @@ faq:
   - q: How do you measure GEO?
     a: "With the [GEO-VIS framework](/geo-vis-framework/): six simple checks on whether AI mentions you, cites you, describes you well and names you when people are ready to buy."
   - q: How much does GEO cost?
-    a: "A one-time project starts at US$1,200 and a monthly plan at US$697. We suggest the [audit](/ai-seo-pricing/) first, so you know which part needs work."
+    a: "A one-time project starts at US$1,200 and a monthly plan at US$697. We suggest the [audit](/ai-visibility-audit/) first, so you know which part needs work."
 next_links: [["/what-is-geo/", "What GEO means, what the research says and six steps to start."], ["/blog/entity-seo-for-ai-search/", "Take the two-minute test, and see how to fix wrong facts."], ["/citation-analysis/", "See which websites need to mention you, before you chase any."]]
 next_title: "Before you decide on GEO"
 proof_title: "What GEO work has changed so far"

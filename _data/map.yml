@@ -20,7 +20,7 @@
   text: Numbers worth tracking, and how to read them.
   urls: [/blog/ai-search-visibility-metrics-kpis/, /blog/organic-ctr-decline-ai-overviews-or-competitors/, /geo-vis-framework/]
 - name: AI Search Marketing
-  urls: [/services/, /aeo-services/, /geo-services/, /citation-analysis/, /citation-outcome-engineering/, /chatgpt-ads/, /ai-seo-pricing/, /schema-markup-services/, /llm-content-strategy/]
+  urls: [/services/, /aeo-services/, /geo-services/, /citation-analysis/, /citation-outcome-engineering/, /chatgpt-ads/, /ai-visibility-audit/, /ai-seo-pricing/, /schema-markup-services/, /llm-content-strategy/]
 - name: By industry
   guide: true
   text: What buyers ask AI in your field, and what to do.

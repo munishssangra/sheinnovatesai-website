@@ -55,4 +55,4 @@ Miss one, and the other two work less well. The price is made up for the example
 | Your pages aren’t in Google at all | SEO |
 | You’re on page one, but AI quotes others | [AEO](/aeo-services/) |
 | AI doesn’t know you or gets you wrong | [GEO](/geo-services/) |
-| You don’t know which of these is true | The [audit](/ai-seo-pricing/) |
+| You don’t know which of these is true | The [audit](/ai-visibility-audit/) |

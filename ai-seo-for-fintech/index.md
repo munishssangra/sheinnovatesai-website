@@ -57,4 +57,4 @@ These lines are examples, not advice on what to claim. Publish only what is true
 4. **Explain the difficult parts** Refunds, limits and failed payments cause the most questions.
 {:.steps}
 
-Our [audit](/ai-seo-pricing/) starts with step one and shows where each wrong fact comes from.
+Our [audit](/ai-visibility-audit/) starts with step one and shows where each wrong fact comes from.

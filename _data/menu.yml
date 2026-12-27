@@ -1,7 +1,7 @@
 # The top menu. Each item: name, link, one plain line.
 - name: AI Search Marketing
   tint: "#FFE58A"
-  card: { title: Find out where you stand., link: /ai-seo-pricing/, button: "Book audit, from US$247", kind: result }
+  card: { title: Find out where you stand., link: /ai-visibility-audit/, button: "Book audit, from US$247", kind: result }
   items:
     - [AEO, /aeo-services/, Make your pages easy for AI to find and quote.]
     - [GEO, /geo-services/, Strengthen what other websites say about you.]

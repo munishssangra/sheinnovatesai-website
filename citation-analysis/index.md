@@ -21,7 +21,7 @@ faq:
   - q: Is citation analysis the same as a backlink report?
     a: "No. A backlink report lists websites that link to you. Citation analysis lists websites AI relies on when it answers your buyers, whether or not they link to you."
   - q: How many questions do you check?
-    a: "10 in the Citation Snapshot (from US$97) and 20 in the full [audit](/ai-seo-pricing/) (from US$247)."
+    a: "10 in the Citation Snapshot (from US$97) and 20 in the full [audit](/ai-visibility-audit/) (from US$247)."
   - q: How often should I repeat it?
     a: "At least every few months. In our founder’s study of 3.5 million citations, half were gone after about [4.5 weeks](/newsroom/research/). To watch it all the time, use [Mentikat](/ai-visibility-tool/)."
   - q: Which AI tools do you check?

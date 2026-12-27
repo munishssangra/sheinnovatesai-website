@@ -31,7 +31,7 @@ faq:
   - q: Will Mentikat improve my visibility on its own?
     a: "No. It shows where you stand and suggests what to fix. You make the changes, or [our team](/services/) does."
   - q: Do I need the audit if I use Mentikat?
-    a: "Not always. If you’re happy to read the results and act on them, start with Mentikat. If you’d like experts to find the causes and write a plan, take the [audit](/ai-seo-pricing/)."
+    a: "Not always. If you’re happy to read the results and act on them, start with Mentikat. If you’d like experts to find the causes and write a plan, take the [audit](/ai-visibility-audit/)."
 next_links: [["/blog/ai-search-visibility-metrics-kpis/", "The five numbers to watch, and the ones that mislead."], ["/citation-analysis/", "How to act on the list of websites AI trusts."], ["/blog/why-your-brand-is-invisible-to-ai/", "Not named at all? Seven reasons and the fix for each."]]
 next_title: "Get more from your results"
 updated: "2026-12-26"
@@ -73,6 +73,6 @@ You get suggestions based on the gaps it found, such as a question none of your 
 | Who does it | Our team | You, in the tool |
 | How often | Once, in 3 working days | Continuous monitoring |
 | You get | A 90-day plan and a call | Your results, competitors and fixes |
-| Price | [From US$247, one time](/ai-seo-pricing/) | From US$25 a month |
+| Price | [From US$247, one time](/ai-visibility-audit/) | From US$25 a month |
 
 Not sure? Start with the audit. Fix what it finds, then use Mentikat to see if it’s working.

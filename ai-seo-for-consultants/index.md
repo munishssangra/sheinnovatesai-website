@@ -59,4 +59,4 @@ audience: "Consultants and professional services firms"
 - “What should I ask before I hire one?”
 {:.ticks}
 
-The third is the easiest to win. Few experts answer it, and it puts you in the room early. If you want to know what AI says about you today, start with the [Citation Snapshot](/ai-seo-pricing/), from US$97.
+The third is the easiest to win. Few experts answer it, and it puts you in the room early. If you want to know what AI says about you today, start with the [Citation Snapshot](/citation-analysis/), from US$97.

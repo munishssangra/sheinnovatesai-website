@@ -19,7 +19,7 @@ faq:
   - q: Which websites do you support?
     a: "WordPress, Webflow, Shopify, Squarespace, Wix, Framer and custom websites. If you can add code to your pages, we can add schema."
   - q: Do I need the audit first?
-    a: "No. You can book this alone. If you’re not sure schema is your problem, the [audit](/ai-seo-pricing/) will tell you."
+    a: "No. You can book this alone. If you’re not sure schema is your problem, the [audit](/ai-visibility-audit/) will tell you."
   - q: How do I check my schema?
     a: "Paste a page address into Google’s [Rich Results Test](https://search.google.com/test/rich-results). It shows what Google found and any errors."
 next_links: [["/blog/schema-markup-for-ai-citations/", "What schema does, and what it can’t do for AI answers."], ["/aeo-services/", "If AI skips your pages, the words usually need work first."], ["/ai-seo-checklist/", "Check 50 points yourself and see where the gap is."]]

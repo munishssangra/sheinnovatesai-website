@@ -11,7 +11,7 @@ tint: "#FFE58A"
 lede: "Five AI SEO services, one goal: when your buyers ask AI what to choose, it finds you, trusts you and names you."
 cta: call
 proof: [["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"], ["2 published papers", "on how AI chooses and forgets its sources", "/newsroom/research/"]]
-tldr: "Not sure what you need? Start with the [AI Visibility Audit](/ai-seo-pricing/), from US$247. It shows which AI answers leave you out and why, so you only pay for the work that fixes it."
+tldr: "Not sure what you need? Start with the [AI Visibility Audit](/ai-visibility-audit/), from US$247. It shows which AI answers leave you out and why, so you only pay for the work that fixes it."
 redirect_from: [/ai-visibility-consultant/, /ai-seo-for-agencies/]
 faq:
   - q: What is AI search optimization?
@@ -61,7 +61,7 @@ proof_note: "Every business is different, so your result will be too."
 
 - **[Schema markup setup](/schema-markup-services/)**, from US$147. Labels in your website’s code that say who you are and what each page is about.
 - **[Content for AI answers](/llm-content-strategy/)**. Rewriting your key pages, or a clear brief for your own writer.
-- **[Citation Snapshot](/ai-seo-pricing/)**, from US$97. Ten questions checked in two days, if you only want to know whether you have a problem.
+- **[Citation Snapshot](/citation-analysis/)**, from US$97. Ten questions checked in two days, if you only want to know whether you have a problem.
 
 ## How we work with you
 
@@ -77,7 +77,7 @@ proof_note: "Every business is different, so your result will be too."
 |---|---|---|
 | **Your own team** | Someone can write, edit the website and give it a few hours a week | Time. Start with our [free checklist](/ai-seo-checklist/) |
 | **A tool** | You can act on the results and only need the checking done | [Mentikat](/ai-visibility-tool/), our own tool, starts at US$25 a month |
-| **An agency or consultant** | You don’t know the cause, or nobody has the time to fix it | With us, from US$247 for the [audit](/ai-seo-pricing/) |
+| **An agency or consultant** | You don’t know the cause, or nobody has the time to fix it | With us, from US$247 for the [audit](/ai-visibility-audit/) |
 
 You can mix them. A common start is one audit, fixes by your own team, and a tool to keep watch.
 

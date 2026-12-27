@@ -24,7 +24,7 @@ faq:
   - q: Can you guarantee AI will quote my page?
     a: "No. ChatGPT, Gemini and Google choose their own sources. We can make your page a better source and measure the result."
   - q: What does AEO cost?
-    a: "Start with the [audit, from US$247](/ai-seo-pricing/). A project that covers up to 10 pages starts at US$1,200, and the audit price comes off it."
+    a: "Start with the [audit, from US$247](/ai-visibility-audit/). A project that covers up to 10 pages starts at US$1,200, and the audit price comes off it."
 next_links: [["/what-is-aeo/", "New to the idea? A before and after example and five steps."], ["/llm-content-strategy/", "How we rewrite a page, or brief your own writer."], ["/geo-services/", "If AI doesn’t know your brand at all, start here instead."]]
 next_title: "Before you decide on AEO"
 proof_title: "What AEO work has changed so far"
