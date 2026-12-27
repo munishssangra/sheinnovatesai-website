@@ -3,7 +3,7 @@ title: "AI SEO services: AEO, GEO, citations and ChatGPT Ads"
 description: "We help businesses get found, trusted and named in ChatGPT, Gemini and Google AI, with AEO, GEO, citation analysis and ChatGPT Ads. Compare all services."
 h1k: "AI SEO services"
 h1: Get your brand into the answer.
-schema_extra: '{"@type":"Service","@id":"https://sheinnovatesai.com/services/#service","name":"AI SEO services","alternateName":"AI Search Marketing","serviceType":"AI SEO","description":"AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads, done by our team for brands that want to be named in AI answers.","provider":{"@id":"https://sheinnovatesai.com/#organization"},"areaServed":"Worldwide","url":"https://sheinnovatesai.com/services/"}'
+schema_extra: '{"@type":"Service","@id":"https://sheinnovatesai.com/services/#service","name":"AI SEO services","alternateName":["AI search optimization","AI Search Marketing"],"serviceType":"AI SEO","description":"AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads, done by our team for brands that want to be named in AI answers.","provider":{"@id":"https://sheinnovatesai.com/#organization"},"areaServed":"Worldwide","url":"https://sheinnovatesai.com/services/"}'
 crumb: All services
 card: All AI Search Marketing services
 blurb: Compare the five services and find the one that fits.
@@ -49,6 +49,8 @@ proof_note: "Every business is different, so your result will be too."
 | You need to be seen this month | The work above takes time | [ChatGPT Ads](/chatgpt-ads/) |
 
 ## Our five AI SEO services
+
+AI SEO, also called AI search optimization, is the work of getting your business found and named in AI answers. The first four services do that. ChatGPT Ads are the paid option.
 
 - [AEO, Answer Engine Optimization](/aeo-services/) We rewrite and structure your pages so AI can find the answer and quote it.
 - [GEO, Generative Engine Optimization](/geo-services/) We make your brand easy to understand and trust: entity clarity, authority content and mentions on other websites.
