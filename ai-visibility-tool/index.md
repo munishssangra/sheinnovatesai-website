@@ -65,7 +65,7 @@ You get suggestions based on the gaps it found, such as a question none of your 
 
 **Useful when:** you have an hour a week and want to spend it on the right thing.
 
-## Audit or Mentikat?
+## One-time audit or continuous monitoring?
 
 | | AI Visibility Audit | Mentikat |
 |---|---|---|
