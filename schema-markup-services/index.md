@@ -12,7 +12,7 @@ lede: "Schema markup is a set of labels in your page code. It tells search engin
 cta: call
 service: Schema markup setup
 price: 147
-tldr: "Schema helps search engines read your facts without guessing, and it can earn richer Google results. It is not a shortcut into AI answers. Google says no special markup is needed for its AI features. Do it as good housekeeping."
+tldr: "Our schema markup service adds labels that help search engines read your facts without guessing. It can earn richer Google results. It is not a shortcut into AI answers: Google says no special markup is needed for its AI features."
 faq:
   - q: Will schema get me into AI answers?
     a: "Not by itself. [Google’s guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says its AI features need no special markup. Schema keeps your facts clear and can improve your normal Google results. For AI answers, [clear content](/aeo-services/) matters more."
@@ -25,7 +25,7 @@ faq:
 next_links: [["/blog/schema-markup-for-ai-citations/", "What schema does, and what it can’t do for AI answers."], ["/aeo-services/", "If AI skips your pages, the words usually need work first."], ["/ai-seo-checklist/", "Check 50 points yourself and see where the gap is."]]
 next_title: "Is schema really your problem?"
 ctatext: "Ask about schema setup"
-updated: "2026-12-26"
+updated: "2026-12-27"
 ---
 
 ## Which schema markup we add

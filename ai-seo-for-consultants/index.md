@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for consultants: get named when clients ask AI"
-description: "“Who are the best consultants for a small company?” Clients now ask AI. See how advisers get named, what to publish and which question to win first."
+description: "We help consultants and advisers get named when clients ask AI who to hire. See why good experts get missed, what to publish and what to fix first."
 h1k: "AI SEO for consultants"
 h1: Be the expert AI recommends.
 crumb: Consultants and professional services
@@ -13,7 +13,7 @@ cta: call
 chat:
   q: Who can help a 50-person company get ISO 27001 certified?
   a: "Consultant A works only with small companies and has published a step-by-step guide on it."
-tldr: "Pick a narrow field, say it the same way everywhere, and publish what you’ve learned from real work. AI names specialists more easily than people who do everything."
+tldr: "AI SEO for consultants means making your expertise easy for AI to find and check. Pick a narrow field, say it the same way everywhere, and publish what you’ve learned from real work. AI names specialists more easily than people who do everything."
 faq:
   - q: Do clients really look for advisers with AI?
     a: "Yes. In December 2026 [Clutch](https://clutch.co/resources/zero-click-buyer-report) surveyed 576 employees who had hired an outside business service in the past year. 76% used AI at some point in the search, and 38% started with it. Google was first for 40%."

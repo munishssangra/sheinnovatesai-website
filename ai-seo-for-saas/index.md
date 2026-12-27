@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for SaaS: get on AI’s software shortlist"
-description: "Buyers ask AI which software to shortlist before they see a pricing page. See how SaaS brands get recommended, what to fix first and which pages AI needs."
+description: "We help SaaS companies get on the shortlist when buyers ask AI to compare software. See where brands lose buyers, which pages AI needs and what to fix."
 h1k: "AI SEO for SaaS"
 h1: Get on the shortlist before the demo.
 crumb: SaaS and AI products
@@ -13,7 +13,7 @@ cta: call
 chat:
   q: What is the best project management tool for a remote team of 40?
   a: "Most teams compare Competitor A and Competitor B. Both have clear pricing and strong reviews."
-tldr: "AI recommends software it can describe: who it’s for, what it costs, what it connects to and what users say. Put those four things in plain text on your website, then get them confirmed on review websites."
+tldr: "AI SEO for SaaS means making your software easy for AI to describe: who it’s for, what it costs, what it connects to and what users say. Put those four things in plain text on your website, then get them confirmed on review websites."
 redirect_from: [/blog/ai-seo-for-saas-companies/, /ai-seo-for-ai-products/]
 faq:
   - q: Do software buyers really start with AI?

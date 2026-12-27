@@ -2,17 +2,17 @@
 layout: post
 title: "How to show up in Google AI Overviews and AI Mode"
 description: "Google now answers many searches before anyone clicks. See how pages get into AI Overviews and AI Mode, what you can ignore and how to measure it."
-h1: How do you show up in Google’s AI answers?
+h1: "How do you show up in Google AI Overviews and AI Mode?"
 crumb: Google AI Mode guide
 card: Google AI Mode guide
 blurb: "What Google asks for, and what you can ignore."
 eyebrow: How AI tools choose
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
-updated: "2026-12-26"
+updated: "2026-12-27"
 box: mentikat
 redirect_from: [/blog/google-ai-overviews-optimization/]
-tldr: "There’s no special trick. Your page must be in Google’s index, allowed to show a snippet and more useful than the pages it competes with. Google says you can ignore llms.txt files, “chunking” and special AI markup."
+tldr: "To show up in Google AI Overviews and AI Mode, your page must be in Google’s index, allowed to show a snippet and more useful than the pages it competes with. There’s no special trick. Google says you can ignore llms.txt files, “chunking” and special AI markup."
 faq:
   - q: Are AI Overviews and AI Mode the same?
     a: "No. An AI Overview is a short answer at the top of normal Google results. AI Mode is a separate tab where people have a conversation with Google. They can name different brands for the same question."
@@ -38,7 +38,7 @@ published_on: "2026-04-09"
 
 Check both. A brand can appear in one and be missing in the other.
 
-## What does Google ask for?
+## What does Google ask websites to do?
 
 This comes from Google’s own [guide to AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
 
@@ -49,7 +49,7 @@ This comes from Google’s own [guide to AI search](https://developers.google.co
 - **Connect your data** Google Business Profile for local businesses, Merchant Center for shops.
 {:.cards}
 
-## What can you ignore?
+## Which AI Overview tips can you ignore?
 
 Google names these as things you don’t need for its AI features:
 
@@ -61,7 +61,7 @@ Google names these as things you don’t need for its AI features:
 
 Structured data isn’t required for AI answers either. It’s still useful for normal results, such as prices and stars.
 
-## A simple plan
+## A simple plan for Google AI
 
 1. **Find questions that show an AI answer** Search your ten best keywords and note which ones do.
 2. **See who is named** Those are your real competitors for that question.
@@ -70,7 +70,7 @@ Structured data isn’t required for AI answers either. It’s still useful for 
 5. **Look again after a few weeks** Compare with your notes.
 {:.steps}
 
-## How do you measure it?
+## How do you measure your visibility in Google AI?
 
 Google Search Console now has a [report for its AI features](https://searchengineland.com/google-search-console-ai-performance-reports-and-search-generative-ai-control-rolling-out-globally-486269). It reached all websites at the end of August 2026.
 

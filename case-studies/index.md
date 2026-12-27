@@ -10,7 +10,7 @@ parent: [About Us, /about/]
 tint: "#B9F1E6"
 lede: "Two projects. For each one: the problem, the work and what we measured."
 cta: audit
-tldr: "Our own website and one client project. The client asked us not to use its name. Our own numbers come from Microsoft’s report, with screenshots. Your result will differ."
+tldr: "These AI SEO case studies cover our own website and one client project. The client asked us not to use its name. Our own numbers come from Microsoft’s report, with screenshots. Your result will differ."
 faq:
   - q: Why don’t you name the client?
     a: "It asked us not to share which competitors were ahead of it in AI answers. Ask us on the call, and we’ll see if a client can speak to you."
@@ -22,7 +22,7 @@ faq:
     a: "Bing Webmaster Tools is free and has an AI Performance report for Microsoft Copilot. Verify your website there first."
 next_links: [["/citation-outcome-engineering/", "The three steps behind every project here."], ["/testimonials/", "What clients said, in their words."], ["/blog/ai-search-visibility-metrics-kpis/", "Measure your own website the same way, for free."]]
 next_title: "How these results were made"
-updated: "2026-12-26"
+updated: "2026-12-27"
 ---
 
 ## Our own website: 900 citations in 30 days

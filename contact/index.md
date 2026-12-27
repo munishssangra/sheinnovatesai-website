@@ -1,11 +1,11 @@
 ---
 title: "Contact She Innovates AI Private Limited: book a free call"
 description: "Book a free 30-minute call, send a WhatsApp message or call +91 76966 15666. Offices in Chandigarh and Mohali, India. See what happens on the call."
+h1k: "Contact us"
 h1: "Let’s look at what AI says about you."
 crumb: Contact
 card: Book a free call
 blurb: "30 minutes, free. Leave with the first things to fix."
-eyebrow: Contact
 tint: "#B9F1E6"
 webpage: ContactPage
 lede: "A free 30-minute call. Tell us your brand and what you sell. You’ll leave with three things to do next."
@@ -19,7 +19,7 @@ faq:
     a: "Monday to Friday, with call times that suit the US, the UK and India."
   - q: What happens after the call?
     a: "You get a short email with the three actions. If you’d like our help, the usual next step is an [AI Visibility Audit](/ai-visibility-audit/)."
-updated: "2026-12-26"
+updated: "2026-12-27"
 ---
 
 ## Choose what suits you

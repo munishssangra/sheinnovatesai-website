@@ -9,7 +9,7 @@ eyebrow: ChatGPT Ads
 parent: [Guides, /blog/]
 tint: "#B9F1E6"
 published_on: "2026-09-25"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: ads
 tldr: "A ChatGPT Ad appears below an answer and is marked as sponsored. It doesn’t change the answer. OpenAI picks ads by how well they fit the conversation and by your bid, not by exact keywords."
 faq:
@@ -27,13 +27,13 @@ next_links: [["/what-does-chatgpt-ads-cost/", "What a small first test costs, wo
 next_title: "Thinking of trying one?"
 ---
 
-## Where does the ad appear?
+## Where do ChatGPT Ads appear?
 
 Below the answer, in its own box, with the word “Sponsored.” It shows your name, a small logo, a headline, a short text, an image and a link.
 
 The answer above it stays the same whether you pay or not.
 
-## Who sees the ads?
+## Who sees ChatGPT Ads?
 
 | Sees ads | Doesn’t see ads |
 |---|---|
@@ -63,7 +63,7 @@ They’re short descriptions of when your product helps. Think of a situation, n
 
 Hints help the system understand you. They don’t guarantee that your ad appears in a certain chat.
 
-## What can’t you advertise?
+## What can’t you advertise on ChatGPT?
 
 - **Not allowed:** alcohol, gambling, tobacco, adult content and political ads
 - **Needs approval:** health and financial services

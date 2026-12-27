@@ -2,7 +2,7 @@
 layout: post
 title: "AI search research: citation half-life and AI bias"
 description: "Two papers by Tandeep Sangra: half of AI citations are gone after about 4.5 weeks, and AI repeats self-promotion. Read the findings in plain English."
-h1: "Our research, in plain English"
+h1: "AI search research, in plain English"
 crumb: Research
 card: Our published research
 blurb: "Two papers on how brands appear in AI answers."
@@ -10,10 +10,10 @@ eyebrow: Research
 parent: [Newsroom, /newsroom/]
 tint: "#D6D4FF"
 published_on: "2026-04-18"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
 schema_extra: '{"@type":"ScholarlyArticle","name":"Visibility ≠ Credibility: Self-Promotion Bias in LLM-Generated Recommendations","headline":"Visibility ≠ Credibility: Self-Promotion Bias in LLM-Generated Recommendations","author":{"@id":"https://sheinnovatesai.com/tandeep-sangra/#person"},"datePublished":"2026-04-18","url":"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6598718"},{"@type":"ScholarlyArticle","name":"AI Citations Are Not Permanent: Citation Volatility, Half-Life, and What Actually Predicts Citation Persistence Across AI Platforms","headline":"AI Citations Are Not Permanent","author":{"@id":"https://sheinnovatesai.com/tandeep-sangra/#person"},"url":"https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7344201"}'
-tldr: "AI can recommend a company because the company praised itself often enough. And when AI cites a page, that citation is often gone in weeks. Being seen once isn’t the same as being trusted."
+tldr: "Our two research papers found that AI can recommend a company because it praised itself often enough. They also found that when AI cites a page, that citation is often gone in weeks. Being seen once isn’t the same as being trusted."
 faq:
   - q: Are the papers peer reviewed?
     a: "No. They’re working papers on SSRN. Treat them as early research and read the method before you quote them."

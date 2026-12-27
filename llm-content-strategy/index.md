@@ -11,7 +11,7 @@ tint: "#FFC4DE"
 lede: "Most pages warm up for three paragraphs before they say anything. We put the answer first and back it with something only you know."
 cta: call
 service: LLM content strategy
-tldr: "An LLM is the technology behind ChatGPT and Gemini. Content for it is simply good content: a direct answer, real experience, sources and a named author. We plan it, write it or brief your team."
+tldr: "An LLM content strategy is a plan for pages that ChatGPT and Gemini can quote. It is simply good content: a direct answer, real experience, sources and a named author. We plan it, write it or brief your team."
 redirect_from: [/blog/ai-seo-content-strategy/]
 faq:
   - q: Do I need lots of new content?
@@ -25,7 +25,7 @@ faq:
 next_links: [["/what-is-aeo/", "See a weak page next to one AI can quote."], ["/blog/what-is-query-fanout-ai-search/", "Find the smaller questions your page should also answer."], ["/aeo-services/", "The full service: questions, pages, checks before and after."]]
 next_title: "Try it on one page first"
 ctatext: "Talk about your pages"
-updated: "2026-12-26"
+updated: "2026-12-27"
 ---
 
 ## What makes a page worth quoting

@@ -9,7 +9,7 @@ blurb: What it tends to cite, and how to become a source.
 eyebrow: How AI tools choose
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
 redirect_from: [/blog/how-perplexity-ranks-content/]
 tldr: "Perplexity searches the web for your question, reads a handful of pages and shows them as numbered sources. It tends to use pages that answer directly, are up to date and offer a fact others don’t."
@@ -27,7 +27,7 @@ next_title: "What to do with the sources you find"
 published_on: "2026-04-09"
 ---
 
-## What happens when someone asks a question?
+## What happens when someone asks Perplexity a question?
 
 1. **It breaks the question into searches** One question often becomes [several smaller ones](/blog/what-is-query-fanout-ai-search/).
 2. **It opens the pages it finds** Usually more pages than it shows.
@@ -36,7 +36,7 @@ published_on: "2026-04-09"
 
 You can click those numbers. That makes Perplexity one of the easiest AI tools to learn from.
 
-## What does it tend to cite?
+## What does Perplexity tend to cite?
 
 Perplexity doesn’t publish its rules. These patterns come up often when you read its answers:
 
@@ -46,7 +46,7 @@ Perplexity doesn’t publish its rules. These patterns come up often when you re
 - **Independent voices** Reviews, forums and industry websites appear often next to brand websites.
 {:.cards}
 
-## How do you become a source?
+## How do you become a Perplexity source?
 
 1. **Ask it your top five questions** Save the sources it shows.
 2. **Read the top two** What do they answer that you don’t? It’s often a number, a table or a clear yes or no.

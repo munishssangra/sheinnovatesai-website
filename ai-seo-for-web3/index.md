@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for Web3 projects: get trusted and named by AI"
-description: "“Is this Web3 project safe?” Users ask AI before they join. See a real Google AI Mode answer, what AI looks for and what your project should publish."
+description: "We help Web3 projects get trusted and named when users ask AI “Is this project safe?” See a real Google AI Mode answer and what to publish."
 h1k: "AI SEO for Web3"
 h1: Show AI you can be trusted.
 crumb: Web3
@@ -13,7 +13,7 @@ cta: call
 chat:
   q: Which DeFi lending protocol is audited and safe for a company treasury?
   a: "Competitor A and Competitor B are often named. Both publish their audits and explain who runs them."
-tldr: "AI looks for proof it can read: who runs the project, who audited it, where it is registered and what it really does. Put all four on normal web pages, not only in Telegram, PDFs or X posts."
+tldr: "AI SEO for Web3 means giving AI proof it can read: who runs the project, who audited it, where it is registered and what it really does. Put all four on normal web pages, not only in Telegram, PDFs or X posts."
 faq:
   - q: Our team is anonymous. Is that a problem?
     a: "It makes trust harder. If names can’t be public, publish everything else: audits, the legal entity, a security contact and a clear history of releases."
@@ -27,7 +27,7 @@ next_links: [["/blog/entity-seo-for-ai-search/", "Write down who you are once, a
 next_title: "Next steps for a Web3 project"
 ctatext: "Book a free call about your project"
 ctanote: "We ask AI the questions your users ask, and show you who it names."
-updated: "2026-12-25"
+updated: "2026-12-27"
 topic: "Web3"
 service: "AI SEO for Web3 projects"
 audience: "Web3 projects"

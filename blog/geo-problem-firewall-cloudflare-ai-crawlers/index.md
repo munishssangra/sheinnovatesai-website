@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "Is Cloudflare blocking AI crawlers? How to check"
 description: "If AI crawlers can’t open your website, ChatGPT and others can’t recommend it from there. Check Cloudflare in five minutes and see which bots to allow."
-h1: "Is your firewall hiding you from AI?"
+h1: "Is Cloudflare blocking AI crawlers from your website?"
 crumb: Is your firewall hiding you from AI?
 card: Is your firewall hiding you from AI?
 blurb: Check in five minutes if Cloudflare blocks AI crawlers.
@@ -11,9 +11,9 @@ eyebrow: Fix it
 parent: [Guides, /blog/]
 tint: "#FFD0A8"
 published_on: "2026-09-06"
-updated: "2026-12-26"
+updated: "2026-12-27"
 box: audit
-tldr: "Your website can look fine to you and be closed to AI. Cloudflare has blocked AI crawlers by default on new websites since July 2025. Check your firewall first, before you rewrite a single page."
+tldr: "Cloudflare may be blocking AI crawlers from your website. It has blocked them by default on new websites since July 2025, so your website can look fine to you and be closed to AI. Check this before you rewrite a single page."
 faq:
   - q: Does Cloudflare block AI crawlers by default?
     a: "For websites added since July 2025, Cloudflare asks or blocks by default, depending on the setup. From 15 September 2026, new websites also block training and agent bots by default on pages with ads. Older websites keep the settings they had."
@@ -27,13 +27,13 @@ next_links: [["/ai-seo-checklist/", "The other nine access checks, and 40 more."
 next_title: "Door open? Next"
 ---
 
-## Why does this happen?
+## Why does Cloudflare block AI crawlers?
 
 Many websites sit behind a service like Cloudflare, which keeps bad bots out. AI crawlers are bots too, so they can be stopped at the same door.
 
 In [July 2025](https://www.cloudflare.com/press/press-releases/2025/cloudflare-just-changed-how-ai-crawlers-scrape-the-internet-at-large/) Cloudflare started blocking AI crawlers by default on new websites. In [September 2026](https://blog.cloudflare.com/content-independence-day-ai-options/) it split them into three groups, search, agent and training, with separate settings for each.
 
-## How to check in five minutes
+## How to check if AI crawlers are blocked
 
 1. **Open robots.txt** Go to yourwebsite.com/robots.txt. Look for “Disallow: /” under a name like GPTBot or OAI-SearchBot.
 2. **Look in Cloudflare** Open Security, then Bots. See what is set for AI crawlers.
@@ -53,11 +53,11 @@ In [July 2025](https://www.cloudflare.com/press/press-releases/2025/cloudflare-j
 | Bingbot | Microsoft | You disappear from Bing and Copilot |
 | GPTBot, ClaudeBot | OpenAI, Anthropic | Your pages aren’t used for training. Search isn’t affected |
 
-OpenAI explains its own crawlers [here](https://developers.openai.com/api/docs/bots).
+See [OpenAI’s own list of its crawlers](https://developers.openai.com/api/docs/bots).
 
 **Take care with one Cloudflare setting.** If you block training bots, crawlers that do both search and training can be blocked too. Cloudflare’s announcement names Googlebot, Applebot and Bingbot. Read the setting twice before you save it.
 
-## What should you choose?
+## Which AI crawlers should you allow?
 
 - **You sell something:** allow search crawlers. Allowing training is usually fine too.
 - **You sell your content, like a newspaper or a course:** allow search, and think carefully about training.

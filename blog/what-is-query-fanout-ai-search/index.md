@@ -11,7 +11,7 @@ eyebrow: How AI tools choose
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
 published_on: "2026-08-25"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
 image: /assets/img/query-fan-out.jpg
 tldr: "When you ask AI one question, it often runs several searches behind the scenes and combines the results. This is query fan-out. To be named, your page should answer the smaller questions too, not only the main one."
@@ -26,7 +26,7 @@ next_links: [["/google-ai-mode-seo/", "Where fan-out matters most, and what Goog
 next_title: "Use it on your own pages"
 ---
 
-## A simple example
+## A simple query fan-out example
 
 You ask: “What’s the best accounting software for a small shop?”
 
@@ -43,7 +43,7 @@ Then it joins what it finds into one answer. A brand that appears in three of th
 
 <figure><img src="/assets/img/query-fan-out.jpg" alt="Diagram: one search for Tesla Model Y turns into several smaller searches about range, price, comparison, reviews and charging" width="900" height="910" loading="lazy"><figcaption>One question about a car becomes six smaller ones.</figcaption></figure>
 
-## What does it change for you?
+## What does query fan-out change for your website?
 
 | Before | With fan-out |
 |---|---|
@@ -53,7 +53,7 @@ Then it joins what it finds into one answer. A brand that appears in three of th
 
 Most of these small searches never show up in keyword tools. Seer Interactive found that over 95% have no regular search volume. So use real questions, not keyword lists.
 
-## How to find the smaller questions
+## How to find the smaller questions AI searches
 
 1. **Ask Perplexity your main question** Look at the steps it shows.
 2. **Ask AI directly** “What would you need to know before you recommend one of these?”

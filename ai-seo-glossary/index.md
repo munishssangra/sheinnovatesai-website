@@ -2,14 +2,14 @@
 layout: post
 title: "AI SEO glossary: AEO, GEO, LLM and 21 more terms"
 description: "AEO, GEO, LLM, citation, query fan-out, schema and more: 24 AI search terms, each explained in one or two plain sentences, with links to full guides."
-h1: "AI search terms in plain English"
+h1: "AI SEO glossary: 24 terms in plain English"
 crumb: Glossary
 card: "Glossary: 24 AI search terms"
 blurb: Every term in one or two plain sentences.
 eyebrow: Start here
 parent: [Guides, /blog/]
 tint: "#E9E7FF"
-updated: "2026-12-25"
+updated: "2026-12-27"
 tldr: "24 terms you’ll meet when people talk about AI search, each explained in a sentence or two. Look one up here, then follow the link if you want the full guide."
 faq:
   - q: Which three terms should I learn first?

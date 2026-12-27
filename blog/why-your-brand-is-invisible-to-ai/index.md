@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "Why is my business not showing up in ChatGPT? 7 fixes"
 description: "Buyers ask AI and get a competitor’s name. See seven reasons ChatGPT, Gemini and Google AI leave a business out, a quick test for each and what to fix."
-h1: "Why doesn’t AI mention your brand?"
+h1: "Why is my business not showing up in ChatGPT?"
 crumb: Why AI doesn’t mention your brand
 card: Why doesn’t AI mention your brand?
 blurb: "Seven reasons, a quick test for each and the fix."
@@ -11,10 +11,10 @@ eyebrow: Fix it
 parent: [Guides, /blog/]
 tint: "#FFD0A8"
 published_on: "2026-04-03"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: audit
 redirect_from: [/blog/3-mistakes-kill-ai-recommendation-chances/]
-tldr: "Usually it’s one of seven things. AI can’t open your page, doesn’t understand what you do, finds no clear answer, finds nothing new, sees no one else mention you, finds conflicting facts, or was asked a question you never cover."
+tldr: "A business is usually missing from ChatGPT for one of seven reasons. AI can’t open the page, doesn’t understand what you do, finds no clear answer or finds nothing new. Or no one else mentions you, your facts conflict, or you never cover the question."
 faq:
   - q: Which problem should I fix first?
     a: "Access. If AI can’t open your pages, nothing else you do will matter. It’s also the fastest to check."
@@ -26,7 +26,7 @@ next_links: [["/blog/geo-problem-firewall-cloudflare-ai-crawlers/", "AI can’t 
 next_title: "Found your reason?"
 ---
 
-## Find your reason
+## Find out why AI leaves you out
 
 | Test | If it fails, read |
 |---|---|

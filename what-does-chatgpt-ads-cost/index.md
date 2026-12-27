@@ -9,7 +9,7 @@ eyebrow: ChatGPT Ads
 parent: [Guides, /blog/]
 tint: "#B9F1E6"
 published_on: "2026-09-26"
-updated: "2026-12-26"
+updated: "2026-12-27"
 box: ads
 tldr: "The standard US minimum is **US$25 a day**. You pay per click or per 1,000 views, never per sale. OpenAI publishes no average prices. Advertisers report about US$2.50 to US$5 per click and US$16 to US$65 per 1,000 views."
 faq:
@@ -31,7 +31,7 @@ next_links: [["/how-chatgpt-ads-work/", "Check who sees the ads and if your prod
 next_title: "Budget clear? Next"
 ---
 
-## What is the minimum budget?
+## What is the minimum budget for ChatGPT Ads?
 
 The minimum depends on the currency of your account.
 
@@ -54,7 +54,7 @@ No. It’s an average over seven days, Sunday to Saturday. A busy day can cost u
 
 You can also set one total budget for the whole campaign. For a first test, a daily budget is easier to control.
 
-## What do you pay for?
+## What do you pay for in ChatGPT Ads?
 
 You choose a goal, and the goal decides how you’re billed.
 

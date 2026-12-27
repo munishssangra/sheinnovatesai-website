@@ -2,17 +2,17 @@
 layout: post
 title: "AI SEO vs traditional SEO: is SEO still worth it?"
 description: "Yes, SEO is still worth it, because AI tools use search to find pages. See what stays the same, what changes with AI SEO and how to split your time."
-h1: Is SEO still relevant in the age of AI?
+h1: "AI SEO vs traditional SEO: is SEO still worth it?"
 crumb: AI SEO vs traditional SEO
 card: AI SEO vs traditional SEO
 blurb: "What stays the same, what changes and how to split your time."
 eyebrow: Start here
 parent: [Guides, /blog/]
 tint: "#E9E7FF"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
 redirect_from: [/blog/is-seo-still-relevant-for-generative-ai-search/]
-tldr: "Yes. AI tools search the web to find pages, so a healthy, useful website is still the base. What changes is the goal: from getting the click to being named in the answer."
+tldr: "Yes, SEO is still worth it. AI tools search the web to find pages, so a healthy, useful website is still the base. AI SEO changes the goal: from getting the click to being named in the answer."
 faq:
   - q: Should I stop doing SEO?
     a: "No. Google still sends far more visits than AI tools for most websites, and AI tools rely on search to find you."
@@ -27,7 +27,7 @@ next_title: "Your next question, probably"
 published_on: "2026-04-09"
 ---
 
-## What stays the same?
+## What stays the same in AI SEO?
 
 Google says its [AI features use the same basics](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) as normal search:
 
@@ -37,7 +37,7 @@ Google says its [AI features use the same basics](https://developers.google.com/
 - Clear titles and links between related pages
 {:.ticks}
 
-## What changes?
+## What changes with AI SEO?
 
 | | Traditional SEO | With AI answers |
 |---|---|---|
@@ -47,7 +47,7 @@ Google says its [AI features use the same basics](https://developers.google.com/
 | Your number | Clicks | Being named, then clicks |
 | Your rivals | Brands in your field | Also review websites and forums |
 
-## Which old habits should you drop?
+## Which old SEO habits should you drop?
 
 - Writing 2,000 words when 400 answer the question
 - One page for every small change of a keyword

@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "llms.txt: what it is and whether you need it"
 description: "llms.txt describes your website to AI tools, but Ahrefs found 97% of these files got no visits in a month. See when it’s worth making one and an example."
-h1: "Do you need an llms.txt file?"
+h1: "What is llms.txt, and do you need one?"
 crumb: Do you need an llms.txt file?
 card: Do you need an llms.txt file?
 blurb: "What the file does, and why most of them are never read."
@@ -11,9 +11,9 @@ eyebrow: Check the claim
 parent: [Guides, /blog/]
 tint: "#FFE58A"
 published_on: "2026-04-12"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
-tldr: "Probably not. llms.txt is a short text file that tells AI tools what’s on your website. Google says you can ignore it, and Ahrefs found that 97% of the files it checked got no visits at all in May 2026. It does no harm, but do other things first."
+tldr: "llms.txt is a short text file that tells AI tools what’s on your website. You probably don’t need one. Google says you can ignore it, and Ahrefs found that 97% of the files it checked got no visits at all in May 2026. It does no harm, but do other things first."
 faq:
   - q: Will llms.txt help me appear in ChatGPT?
     a: "There’s no evidence for it. OpenAI’s documentation for its crawlers talks about robots.txt, not llms.txt."
@@ -27,11 +27,11 @@ next_title: "Better uses of your time"
 
 > **Correction.** An earlier version of this guide said every website needs this file. The data since then says otherwise, so we changed our advice.
 
-## What is llms.txt?
+## What does an llms.txt file do?
 
 A plain text file at yourwebsite.com/llms.txt. It lists your main pages with one line about each. The idea was to give AI tools a clean map of your website.
 
-## Does anyone read it?
+## Do AI tools read llms.txt?
 
 Ahrefs checked [137,000 websites](https://ahrefs.com/blog/llmstxt-study/) in 2026:
 
@@ -43,14 +43,14 @@ Ahrefs checked [137,000 websites](https://ahrefs.com/blog/llmstxt-study/) in 202
 
 Most of the few visits came from SEO tools and other bots, not from the AI tools your buyers use. Google also [says you can ignore it](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide).
 
-## When is it worth having?
+## When is an llms.txt file worth having?
 
 - You publish technical documents that developers use with AI coding tools
 - Your platform makes it for you, with no work
 - You’ve already done everything on our [checklist](/ai-seo-checklist/)
 {:.ticks}
 
-## If you want one, keep it short
+## An llms.txt example to copy
 
 ```
 # Your company name

@@ -2,15 +2,15 @@
 layout: post
 title: "AI SEO checklist: 50 free checks for ChatGPT and Google"
 description: "Can ChatGPT, Gemini and Google AI find and recommend you? Tick off this free 50-point AI SEO checklist, see your score and fix the gaps. No sign-up."
-h1: "The 50-point AI visibility checklist"
+h1: "AI SEO checklist: 50 free checks"
 crumb: Free checklist
 card: Free 50-point checklist
 blurb: "Tick what you have, see your score and know what to fix first."
 eyebrow: Free checklist
 parent: [Guides, /blog/]
 tint: "#B9F1E6"
-updated: "2026-12-25"
-tldr: "Tick each point you already have. Your score saves on this device, so you can come back. The first section matters most: if AI can’t open your pages, the rest won’t help."
+updated: "2026-12-27"
+tldr: "This free AI SEO checklist has 50 points that help ChatGPT, Gemini and Google AI find and understand your website. Tick what you already have, and your score saves on this device. Start with the first section: if AI can’t open your pages, the rest won’t help."
 faq:
   - q: What is a good score?
     a: "Above 40 is strong. Between 20 and 40 is common. Don’t chase 50, because some points won’t fit your business."

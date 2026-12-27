@@ -11,10 +11,10 @@ eyebrow: Our research
 parent: [Guides, /blog/]
 tint: "#FFC4DE"
 published_on: "2026-04-17"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
 redirect_from: [/blog/top-ai-seo-consultants-and-agencies-in-india/]
-tldr: "Treat it as a starting list, not a verdict. Our founder’s research found that AI can repeat “best company” lists written by the companies themselves. Before you hire, check who wrote the source."
+tldr: "Treat a ChatGPT recommendation as a starting list, not a verdict. Our founder’s research found that AI can repeat “best company” lists written by the companies themselves. Before you hire, check who wrote the source."
 faq:
   - q: Is this research peer reviewed?
     a: "No. It’s a working paper, published on SSRN and ResearchGate in April 2026. You can [read it for free](/newsroom/research/)."
@@ -26,7 +26,7 @@ next_links: [["/services/", "Six questions to ask any AI search agency, includin
 next_title: "If you’re about to hire someone"
 ---
 
-## What we found
+## What our research found about AI recommendations
 
 Tandeep asked ChatGPT for the best AI SEO consultants. It gave a confident list. The sources behind it were mostly “top 10” articles that the companies had written about themselves.
 
@@ -39,7 +39,7 @@ The paper tested this on four AI tools and found three patterns:
 
 AI sees that a name appears often. It can’t always tell who put it there.
 
-## Five checks before you hire
+## Five checks before you hire a company AI names
 
 1. **Open the sources** Click the links under the answer. Who wrote the page?
 2. **Look for others** Reviews, news or event pages that the company didn’t write.

@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for fintech: be the brand AI can trust"
-description: "“Is it regulated, and what does it charge?” People ask AI before they trust a fintech. See what to publish, how to fix old fees and where to start."
+description: "We help fintech companies get named when people ask AI about fees, licences and safety. See what to publish, how to fix old facts and where to start."
 h1k: "AI SEO for fintech"
 h1: Make your facts easy to check.
 crumb: Fintech
@@ -13,7 +13,7 @@ cta: call
 chat:
   q: Which payment gateway is best for a subscription business?
   a: "Competitor A and Competitor B are common choices. Both publish their fees and security standards."
-tldr: "Put fees, licences and security standards on normal web pages, with dates. AI can’t read a price that sits in a sales call, and a wrong fee in an AI answer costs you trust."
+tldr: "AI SEO for fintech means putting fees, licences and security standards on normal web pages, with dates. AI can’t read a price that sits in a sales call. A wrong fee in an AI answer costs you trust."
 faq:
   - q: AI shows an old fee for our product. What can we do?
     a: "Update your fee page with a clear date, then find the other websites that still show the old number and ask them to correct it. AI tools often repeat the page they saw last."
@@ -25,7 +25,7 @@ next_links: [["/blog/entity-seo-for-ai-search/", "Test in two minutes if AI has 
 next_title: "Next steps for a fintech brand"
 ctatext: "Book a free call about your brand"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
-updated: "2026-12-25"
+updated: "2026-12-27"
 topic: "Financial technology"
 service: "AI SEO for Fintech companies"
 audience: "Fintech companies"

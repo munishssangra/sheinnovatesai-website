@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for healthcare: get your clinic named by AI"
-description: "“Why does my knee hurt?” Patients ask AI first, then choose a clinic. See what doctors and health companies should publish to be named, and what to avoid."
+description: "We help clinics, doctors and health companies get found when patients ask AI. See how patients choose now, what to publish and what to avoid."
 h1k: "AI SEO for healthcare"
 h1: Be the clinic AI can vouch for.
 crumb: Healthcare and clinics
@@ -13,7 +13,7 @@ cta: call
 chat:
   q: Which clinic near me treats knee pain, and what do patients say?
   a: "Clinic A has a knee specialist and many recent reviews. Clinic B offers same-week appointments."
-tldr: "AI is more careful with health than with any other topic. Clear doctor profiles, correct listings, real reviews and pages reviewed by a named doctor do more for you than any trick."
+tldr: "AI SEO for healthcare means giving AI medical facts it can check, because it is more careful with health than with other topics. Clear doctor profiles, correct listings, real reviews and pages reviewed by a named doctor do more than any trick."
 redirect_from: [/blog/seo-for-doctors-and-medical-clinics/, /blog/how-patients-use-chatgpt-to-pick-doctors/]
 faq:
   - q: Do patients really ask AI about their health?

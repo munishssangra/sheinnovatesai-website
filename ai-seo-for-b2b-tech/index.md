@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for B2B tech: get on the vendor shortlist"
-description: "“Which tool solves this problem?” Buying teams ask AI before they talk to sales. See why good vendors get left out, which pages help and what to fix first."
+description: "We help B2B tech companies get on the shortlist when buying teams ask AI for vendors. See why good vendors get left out and what to fix first."
 h1k: "AI SEO for B2B tech"
 h1: Be on the list before sales gets a call.
 crumb: B2B technology
@@ -13,7 +13,7 @@ cta: call
 chat:
   q: What are the top data integration platforms for a mid-size manufacturer?
   a: "Competitor A and Competitor B are common choices. Both publish case studies from manufacturing."
-tldr: "Several people research one purchase, and each asks AI a different question. Give each of them a public page: the user, the IT lead, the finance team and the security team."
+tldr: "AI SEO for B2B tech means giving AI a clear answer for everyone in the buying team. Each person asks a different question. Give each of them a public page: the user, the IT lead, the finance team and the security team."
 faq:
   - q: Can AI change which vendor a company picks?
     a: "Yes. In a March 2026 [G2 survey](https://company.g2.com/news/g2-research-the-answer-economy) of 1,076 business software buyers, 69% said they chose a different vendor than they had planned because an AI chatbot recommended it."

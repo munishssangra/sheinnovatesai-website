@@ -11,7 +11,7 @@ tint: "#FFE58A"
 lede: "Five AI SEO services, one goal: when your buyers ask AI what to choose, it finds you, trusts you and names you."
 cta: call
 proof: [["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"], ["2 published papers", "on how AI chooses and forgets its sources", "/newsroom/research/"]]
-tldr: "Not sure what you need? Start with the [AI Visibility Audit](/ai-visibility-audit/), from US$247. It shows which AI answers leave you out and why, so you only pay for the work that fixes it."
+tldr: "She Innovates AI Private Limited offers five AI SEO services: AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. They help your business get found when buyers ask AI. Not sure which you need? Start with the [AI Visibility Audit](/ai-visibility-audit/), from US$247."
 redirect_from: [/ai-visibility-consultant/, /ai-seo-for-agencies/]
 faq:
   - q: What is AI search optimization?
@@ -32,7 +32,7 @@ next_links: [["/ai-seo-pricing/", "Every price in one table, from US$97."], ["/c
 next_title: "Before you choose"
 proof_title: "What our work has changed so far"
 ctatext: "Find the right service on a free call"
-updated: "2026-12-26"
+updated: "2026-12-27"
 webpage: CollectionPage
 lists: [/aeo-services/, /geo-services/, /citation-analysis/, /citation-outcome-engineering/, /chatgpt-ads/]
 proof_note: "Every business is different, so your result will be too."

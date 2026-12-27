@@ -10,7 +10,7 @@ eyebrow: Our framework
 parent: [Services, /services/]
 tint: "#D6D4FF"
 published_on: "2026-10-07"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
 tldr: "GEO-VIS turns “are we visible in AI?” into six yes-or-no questions. Ask AI your buyers’ questions, answer the six checks for each reply, and you’ll see which gap to fix first. It is free to use."
 schema_extra: '{"@type":"DefinedTerm","name":"GEO-VIS framework","description":"Six checks that score how AI tools talk about a brand: Visibility, Inclusion, Source, Influence, Sentiment and Intent."}'
@@ -27,7 +27,7 @@ next_links: [["/blog/why-your-brand-is-invisible-to-ai/", "Many no’s? The like
 next_title: "After you’ve scored your brand"
 ---
 
-## The six checks
+## The six GEO-VIS checks
 
 | Check | Ask yourself | If the answer is no |
 |---|---|---|
@@ -38,7 +38,7 @@ next_title: "After you’ve scored your brand"
 | **S**entiment | Does AI describe us well? | Find the page it learned that from and correct it |
 | **I**ntent | Are we named when people are ready to buy? | You answer “what is” questions but not “which one” questions |
 
-## How to run it yourself
+## How to run GEO-VIS yourself
 
 1. **Write 10 questions** Use questions a buyer asks before choosing. Leave your brand name out of most of them.
 2. **Ask each one three times** Use ChatGPT, Gemini and Google AI, with a fresh chat each time.
@@ -47,7 +47,7 @@ next_title: "After you’ve scored your brand"
 5. **Repeat in a month** Ask the same questions, so you can compare.
 {:.steps}
 
-## An example
+## An example GEO-VIS score
 
 A brand sells accounting software to small shops. In 10 questions:
 

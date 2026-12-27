@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "Entity SEO: why AI gets your brand wrong, and the fix"
 description: "Does ChatGPT mix up what you sell or who runs the company? Entity SEO fixes that. Test your brand in two minutes and see how to correct the facts."
-h1: "Entity clarity: does AI know who you are?"
+h1: "Entity clarity (entity SEO): does AI know who you are?"
 crumb: Entity clarity
 card: "Entity clarity: does AI know who you are?"
 blurb: A two-minute test and how to fix wrong facts.
@@ -11,7 +11,7 @@ eyebrow: Fix it
 parent: [Guides, /blog/]
 tint: "#FFD0A8"
 published_on: "2026-04-13"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
 tldr: "An entity is a thing with clear facts: a company, a person or a product. If those facts are missing or don’t match across the web, AI may leave you out or mix you up with someone else. The fix is one agreed fact sheet, used everywhere."
 faq:
@@ -25,7 +25,7 @@ next_links: [["/blog/ai-local-citation-cleanup-nap-correction/", "Have a shop or
 next_title: "Fix the facts, then build on them"
 ---
 
-## The two-minute test
+## Test what AI knows about you in two minutes
 
 Ask ChatGPT, Gemini and Google AI Mode:
 
@@ -42,7 +42,7 @@ Ask ChatGPT, Gemini and Google AI Mode:
 | Another company | Your name isn’t clear enough |
 | “I don’t know” | There’s too little about you online |
 
-## Write your fact sheet
+## Write a fact sheet about your business
 
 One page your whole team uses. Fill in each line once:
 
@@ -55,7 +55,7 @@ One page your whole team uses. Fill in each line once:
 - Your main products, with the exact spelling
 {:.ticks}
 
-## Put it where AI looks
+## Put your facts where AI looks
 
 1. **Your about page** All of the facts above, in plain text.
 2. **Your page code** [Organization and Person labels](/schema-markup-services/) with the same details.

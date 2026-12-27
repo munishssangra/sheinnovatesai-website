@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "NAP cleanup: fix your listings for local SEO and AI"
 description: "Wrong name, address or phone details confuse customers, Google and AI tools. See which listings to fix first, in order, and how to stop old ones returning."
-h1: "How to clean up your business listings"
+h1: "NAP cleanup: how to fix your business listings"
 crumb: Clean up your business listings
 card: How to clean up your business listings
 blurb: "Fix your name, address and phone everywhere, in the right order."
@@ -11,7 +11,7 @@ eyebrow: Fix it
 parent: [Guides, /blog/]
 tint: "#FFD0A8"
 published_on: "2026-09-22"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: audit
 tldr: "AI tools and Google read your listings to learn who you are. Write your correct name, address and phone once, then copy it everywhere. Start with Google Business Profile, then Bing, Apple, Yelp and the directories in your field."
 faq:
@@ -33,7 +33,7 @@ When someone asks AI for a dentist nearby, it needs an address, hours and review
 
 If two listings disagree, the AI may give a customer the wrong number, or name someone else.
 
-## What to look for
+## Which listing mistakes to look for
 
 | Problem | Example | How serious |
 |---|---|---|
@@ -43,7 +43,7 @@ If two listings disagree, the AI may give a customer the wrong number, or name s
 | Different names | “Smith Dental” and “Smith & Co Dental Clinic” | Medium |
 | Short forms | “Avenue” and “Ave.” | Low |
 
-## Clean up in this order
+## Which listings to fix first
 
 1. **Write the master copy** Exact name, address, phone, website and hours, in one document.
 2. **Search for yourself** Look for your name, your old numbers and your old addresses. List every page you find.

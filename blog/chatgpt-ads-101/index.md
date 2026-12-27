@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "How to advertise on ChatGPT: your first ad in 7 steps"
 description: "Plan your first ChatGPT Ads campaign in seven steps: check the rules, choose one audience, write the ad, set a test budget and decide when to stop."
-h1: "Your first ChatGPT Ads campaign, step by step"
+h1: "How to advertise on ChatGPT, step by step"
 crumb: First ChatGPT Ads campaign
 card: "Your first ChatGPT Ads campaign, step by step"
 blurb: "Seven steps, an example ad and when to stop."
@@ -11,9 +11,9 @@ eyebrow: ChatGPT Ads
 parent: [Guides, /blog/]
 tint: "#B9F1E6"
 published_on: "2026-09-20"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: ads
-tldr: "Start small. One audience, one problem, one page, two or three ads and at least US$25 a day. Run it for two to four weeks, look at enquiries and then decide whether to grow, change or stop."
+tldr: "To advertise on ChatGPT, start small: one audience, one problem, one page, two or three ads and at least US$25 a day. Run it for two to four weeks, look at enquiries and then decide whether to grow, change or stop."
 faq:
   - q: How long should the first test run?
     a: "Two to four weeks. Shorter tests rarely give enough clicks to learn from."
@@ -25,7 +25,7 @@ next_links: [["/what-does-chatgpt-ads-cost/", "The minimum in your currency and 
 next_title: "Check these before you launch"
 ---
 
-## Before you start
+## Before you start a ChatGPT Ads campaign
 
 - Your product is [allowed](/how-chatgpt-ads-work/) and your country is open
 - You know what one new customer is worth to you
@@ -33,7 +33,7 @@ next_title: "Check these before you launch"
 - Your analytics can show where an enquiry came from
 {:.ticks}
 
-## The seven steps
+## Seven steps to your first ChatGPT ad
 
 1. **Choose one audience** “Owners of one to five shops,” not “small businesses.”
 2. **Choose one problem** “Still writes invoices by hand.”
@@ -44,7 +44,7 @@ next_title: "Check these before you launch"
 7. **Write down your stop rule** Decide now what will make you grow, change or end it.
 {:.steps}
 
-## An example ad
+## An example ChatGPT ad
 
 | Part | Weak | Better |
 |---|---|---|
@@ -61,7 +61,7 @@ next_title: "Check these before you launch"
 4. **Do they ask?** No enquiries after 150 clicks or so: change the offer or stop.
 {:.steps}
 
-## Common first mistakes
+## Common first mistakes with ChatGPT Ads
 
 - Advertising everything you sell in one campaign
 - Changing five things at once, so you can’t tell what worked

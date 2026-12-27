@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for law firms: get found when clients ask AI"
-description: "“Do I need a lawyer?” People ask ChatGPT and Google AI before they call one. See the questions they ask, how law firms get named and what to fix first."
+description: "We help law firms get found when people ask AI “Do I need a lawyer?” See what people ask before they call, what to fix first and what to avoid."
 h1k: "AI SEO for law firms"
 h1: Be found when people ask, “Do I need a lawyer?”
 crumb: Law firms
@@ -13,7 +13,7 @@ cta: call
 chat:
   q: My landlord won’t return my deposit. Do I need a lawyer?
   a: "Often a formal letter is enough. Firm A explains the steps for your city and offers a fixed-fee letter."
-tldr: "Write for the question before “find me a lawyer.” Name the lawyer who wrote each page, say which place and law it covers, and keep your directory profiles correct."
+tldr: "AI SEO for law firms means answering what people ask before they search for a lawyer. Name the lawyer who wrote each page. Say which place and law it covers, and keep your directory profiles correct."
 redirect_from: [/blog/seo-for-law-firms-ai-search-guide/]
 faq:
   - q: Do people really ask AI before they call a lawyer?

@@ -1,6 +1,6 @@
 ---
 title: "AI SEO for ecommerce: get your products recommended"
-description: "Shoppers ask AI which product to buy, and where, before they open a shop. See how products get suggested, with clear facts, reviews and prices."
+description: "We help online shops get their products suggested when shoppers ask AI what to buy. See how product facts, prices and reviews help, and what to fix first."
 h1k: "AI SEO for ecommerce"
 h1: Be the product AI suggests.
 crumb: Online shops
@@ -13,7 +13,7 @@ cta: call
 chat:
   q: What is a good fragrance-free moisturiser under US$30?
   a: "Brand A is a popular choice. It lists every ingredient and has many reviews from people with dry skin."
-tldr: "AI needs product facts, not adjectives: who it’s for, what it’s made of, size, price, stock and what buyers say. Keep them correct on your website and in Google Merchant Center."
+tldr: "AI SEO for ecommerce means giving AI product facts, not adjectives: who it’s for, what it’s made of, size, price, stock and what buyers say. Keep them correct on your website and in Google Merchant Center."
 redirect_from: [/blog/black-friday-2026-ai-shopping-visibility/]
 faq:
   - q: Is AI traffic big enough to matter for shops?
@@ -28,7 +28,7 @@ next_links: [["/schema-markup-services/", "Labels that show price and stock corr
 next_title: "Next steps for an online shop"
 ctatext: "Book a free call about your shop"
 ctanote: "We ask AI the questions your shoppers ask, and show you who it names."
-updated: "2026-12-25"
+updated: "2026-12-27"
 topic: "Electronic commerce"
 service: "AI SEO for online shops"
 audience: "Online shops"

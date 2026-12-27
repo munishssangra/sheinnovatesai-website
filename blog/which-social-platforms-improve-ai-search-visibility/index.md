@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "Which social media do ChatGPT and Google AI cite most?"
 description: "Reddit, YouTube and LinkedIn are among the websites AI cites most. See what two 2026 studies found, which one fits your business and what to post."
-h1: "Which social platforms do AI tools cite?"
+h1: "Which social media do ChatGPT and Google AI cite?"
 crumb: Social platforms AI cites
 card: Which social platforms do AI tools cite?
 blurb: "Reddit, YouTube or LinkedIn: choose one that fits."
@@ -11,7 +11,7 @@ eyebrow: How AI tools choose
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
 published_on: "2026-07-15"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: mentikat
 tldr: "Reddit, YouTube and LinkedIn are among the five websites AI tools cite most. LinkedIn suits business topics, Reddit suits honest opinions and YouTube suits “how to” questions. Choose one and do it well."
 faq:
@@ -25,7 +25,7 @@ next_links: [["/citation-analysis/", "See which platforms AI really cites on you
 next_title: "Before you start posting"
 ---
 
-## What do the studies say?
+## What do studies say about AI and social media?
 
 [Peec AI looked at 30 million sources](https://searchengineland.com/ai-search-engines-cite-reddit-youtube-and-linkedin-most-study-473138) in ChatGPT, Gemini, Perplexity and Google’s AI features. The top five were Reddit, YouTube, LinkedIn, Wikipedia and Forbes.
 
@@ -39,7 +39,7 @@ next_title: "Before you start posting"
 
 These numbers move. AI companies change which websites they trust, sometimes within weeks. Don’t build everything on one platform.
 
-## Which one fits you?
+## Which social platform fits your business?
 
 | Platform | Good for | What works |
 |---|---|---|

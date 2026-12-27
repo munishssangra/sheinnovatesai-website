@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "AI visibility tracking: 5 metrics to check every month"
 description: "How often does AI name, recommend and cite you? AI visibility tracking starts with five metrics. See how to work each one out and which free reports help."
-h1: "Which AI visibility numbers should you track?"
+h1: "AI visibility tracking: which numbers should you check?"
 crumb: AI visibility numbers
 card: Which AI visibility numbers should you track?
 blurb: "Five numbers, how to work them out and a free way to start."
@@ -11,7 +11,7 @@ eyebrow: Measure it
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
 published_on: "2026-09-06"
-updated: "2026-12-26"
+updated: "2026-12-27"
 box: mentikat
 redirect_from: [/blog/ai-citation-monitoring-guide/]
 tldr: "AI visibility tracking means checking the same buyer questions regularly and recording what AI says. Track five numbers: how often you’re named, how often you’re recommended, your share against competitors, how often your pages are cited, and enquiries that came through AI. Check them monthly with the same questions."
@@ -28,7 +28,7 @@ next_links: [["/geo-vis-framework/", "Find out which gap to fix first, with six 
 next_title: "When you have your first numbers"
 ---
 
-## The five numbers
+## Five AI visibility metrics to track
 
 | Number | How to work it out | What it tells you |
 |---|---|---|
@@ -38,7 +38,7 @@ next_title: "When you have your first numbers"
 | **Cited** | Answers that link to your website ÷ all answers | Are your pages useful? |
 | **Enquiries** | New customers who say AI told them about you | Does it bring business? |
 
-## An example
+## An example: working out your AI visibility
 
 You ask 10 questions, 3 times each. That’s 30 answers.
 
@@ -50,7 +50,7 @@ You ask 10 questions, 3 times each. That’s 30 answers.
 
 Reading it: AI knows you, but relies on other websites for proof. Your own pages need work. This is a made-up example.
 
-## How to start for free
+## How to track AI visibility for free
 
 1. **Make a sheet** One row per question, one column per AI tool.
 2. **Ask in a new chat** Old chats change the answers.

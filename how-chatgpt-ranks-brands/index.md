@@ -9,7 +9,7 @@ blurb: Why it names some brands and skips others.
 eyebrow: How AI tools choose
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
-updated: "2026-12-26"
+updated: "2026-12-27"
 box: mentikat
 redirect_from: [/blog/how-to-rank-in-chatgpt/, /blog/how-startups-outrank-competitors-in-chatgpt-perplexity/]
 tldr: "ChatGPT doesn’t keep a ranking list, so there’s no top spot to buy. It builds each answer from what it learned in training and what it finds on the web at that moment. Brands get named when several sources describe them clearly, for the exact thing the person asked. Working on that is often called ChatGPT SEO."
@@ -29,7 +29,7 @@ next_title: "Put it to work"
 published_on: "2026-04-09"
 ---
 
-## Where do the names come from?
+## Where does ChatGPT get brand names from?
 
 | Source | What it means | What you can do |
 |---|---|---|
@@ -38,7 +38,7 @@ published_on: "2026-04-09"
 
 Most brands should work on the second one first.
 
-## What helps a brand get named?
+## What helps ChatGPT name your brand?
 
 - **A clear match** Your page says who it’s for and what it does, in the words buyers use.
 - **Agreement** Your website, reviews and industry lists say the same about you.
@@ -76,7 +76,7 @@ You can block GPTBot and still appear in search. Many websites block all three b
 - Fake reviews and paid mentions dressed up as real ones
 {:.nope}
 
-## How do you check it yourself?
+## How do you check if ChatGPT names you?
 
 Open a new chat. Ask five questions a buyer would ask, without your brand name. Ask each one three times. Write down who gets named and which websites are shown.
 

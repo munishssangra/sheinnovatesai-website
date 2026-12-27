@@ -8,7 +8,7 @@ blurb: Getting your pages quoted in AI answers.
 eyebrow: Start here
 parent: [Guides, /blog/]
 tint: "#E9E7FF"
-updated: "2026-12-25"
+updated: "2026-12-27"
 box: audit
 tldr: "AEO stands for Answer Engine Optimization. It means writing and structuring your pages so tools like ChatGPT, Gemini and Google AI can find a clear answer and quote it."
 faq:
@@ -25,7 +25,7 @@ next_title: "Now try it"
 published_on: "2026-04-09"
 ---
 
-## A quick example
+## A quick AEO example
 
 Someone asks: “How much does it cost to paint a two-bedroom flat?”
 
@@ -42,7 +42,7 @@ AI can use page B in one second. Page A never answers. The prices here are made 
 3. **They compare** If five pages say the same, the clearest or best-supported one has the advantage.
 {:.steps}
 
-## Five things to do on your main pages
+## Five AEO steps for your main pages
 
 1. **Use the question as the heading** Write it the way your customers say it.
 2. **Answer in the first two lines** Then explain. Don’t save it for the end.
@@ -51,7 +51,7 @@ AI can use page B in one second. Page A never answers. The prices here are made 
 5. **Show who wrote it and when** A name, a role and a real date.
 {:.steps}
 
-## Common mistakes
+## Common AEO mistakes
 
 - Answering ten questions badly on one page
 - Hiding the answer in an image, a video or a PDF

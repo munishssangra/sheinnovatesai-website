@@ -3,7 +3,7 @@ layout: post
 section: blog
 title: "Why did my website traffic drop? AI or a Google update?"
 description: "Fewer clicks from Google can mean AI Overviews, a competitor or a core update. See how to tell in Search Console, with the latest update dates."
-h1: "Fewer clicks from Google: AI or competitors?"
+h1: "Why did my website traffic drop: AI, competitors or Google?"
 crumb: "Fewer clicks: AI or competitors?"
 card: "Fewer clicks from Google: AI or competitors?"
 blurb: Find the cause in Search Console and choose the right fix.
@@ -11,10 +11,10 @@ eyebrow: Measure it
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
 published_on: "2026-06-13"
-updated: "2026-12-26"
+updated: "2026-12-27"
 box: audit
 redirect_from: [/blog/ai-overviews-stealing-transactional-traffic-how-to-get-it-back/]
-tldr: "Open Search Console and compare position with clicks. Same position, fewer clicks: an AI answer is probably taking them. Lower position, fewer clicks: a competitor passed you. If many pages fell on the same days, check the dates of Google’s updates."
+tldr: "To find out why your website traffic dropped, open Google Search Console and compare position with clicks. Same position, fewer clicks: an AI answer is probably taking them. Lower position, fewer clicks: a competitor passed you. If many pages fell on the same days, check the dates of Google’s updates."
 faq:
   - q: Do AI Overviews always reduce clicks?
     a: "Usually, but not equally. Seer Interactive found about 2.1% of searches led to a click when the brand was cited in the AI Overview, and 0.9% when it wasn’t. Without an AI Overview it was about 3.3%."
@@ -28,7 +28,7 @@ next_links: [["/google-ai-mode-seo/", "It was an AI answer: how to be cited in i
 next_title: "Once you know the cause"
 ---
 
-## Find the cause in ten minutes
+## Find why your traffic dropped in ten minutes
 
 1. **Open Search Console** Go to Search results. Switch on clicks, impressions and average position.
 2. **Compare** The last three months with the same months last year.
@@ -44,7 +44,7 @@ next_title: "Once you know the cause"
 | Lower | Lower | Lower | A competitor passed you |
 | Same | Lower | Lower | Fewer people search for it now |
 
-## How big is the effect of AI Overviews?
+## How many clicks do AI Overviews take?
 
 Seer Interactive looked at [5.47 million searches from 53 brands](https://searchengineland.com/google-ai-overviews-ctr-recovery-study-475566) between January 2025 and February 2026.
 
