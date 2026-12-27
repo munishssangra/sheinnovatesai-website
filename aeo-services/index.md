@@ -30,7 +30,7 @@ next_title: "Before you decide on AEO"
 proof_title: "What AEO work has changed so far"
 ctatext: "Check your pages on a free call"
 ctanote: "30 minutes. We ask AI your buyers’ questions with you."
-updated: "2026-12-26"
+updated: "2026-12-27"
 proof_note: "Every business is different, so your result will be too."
 ---
 
@@ -58,12 +58,13 @@ We start with questions people ask just before they buy.
 
 ## What we do
 
-1. **Find the questions** We use your sales calls, support emails, reviews and the communities your buyers read. Then we check who AI quotes today.
-2. **Answer first** We put the answer at the top of the section and the detail below it. Each section makes sense on its own.
-3. **Make it readable** Clear headings, short lists, tables where people compare, and text that loads without scripts, so AI tools can read it.
-4. **Show who is speaking** A named author, a real date and links to evidence. Readers check these, and so do AI tools.
-5. **Add structured data** [Labels in the code](/schema-markup-services/) that match what the page says.
-6. **Ask again** We put the same questions to AI and compare the answers with the first check.
+1. **Find the questions** You tell us what buyers ask your sales and support teams. We add what people search on Google and ask in reviews and online communities.
+2. **Check where you stand** We ask ChatGPT, Gemini and Google AI those questions. You see who they name, which websites they quote and where you’re missing.
+3. **Answer first** We put the answer at the top of the section and the detail below it. Each section makes sense on its own.
+4. **Make it readable** Clear headings, short lists, tables where people compare, and text that loads without scripts, so AI tools can read it.
+5. **Show who is speaking** A named author, a real date and links to evidence. Readers check these, and so do AI tools.
+6. **Add structured data** [Labels in the code](/schema-markup-services/) that match what the page says.
+7. **Ask again** We put the same questions to AI and compare the answers with the first check.
 {:.steps}
 
 ## See if your new pages get quoted
