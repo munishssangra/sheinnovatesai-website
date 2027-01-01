@@ -14,9 +14,9 @@ chat:
   q: Which accounting software is best for a small shop?
   a: "ChatGPT names you first. Google AI names a competitor. Mentikat shows you both, and the websites behind them."
   note: An example, to show the idea.
-tldr: "Mentikat is an AI search monitoring and analytics tool built by She Innovates AI Private Limited. It checks ChatGPT, Gemini, Google AI Overviews and Google AI Mode for you, again and again, because the answer you see today can change next month."
+tldr: "Mentikat is an AI visibility tool built by She Innovates AI Private Limited. It checks ChatGPT, Gemini, Google AI Overviews and Google AI Mode for you, again and again, because the answer you see today can change next month."
 redirect_from: [/newsroom/product-updates/]
-schema_extra: '{"@type":"SoftwareApplication","@id":"https://mentikat.ai/#software","name":"Mentikat","url":"https://mentikat.ai/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"AI search monitoring and AI search analytics tool. It shows where a brand stands against its competitors in ChatGPT, Gemini, Google AI Overviews and Google AI Mode, which websites AI cites, what the brand is missing and what to fix.","creator":{"@id":"https://sheinnovatesai.com/#organization"},"publisher":{"@id":"https://sheinnovatesai.com/#organization"},"offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"25","highPrice":"249","offerCount":"3"}}'
+schema_extra: '{"@type":"SoftwareApplication","@id":"https://mentikat.ai/#software","name":"Mentikat","url":"https://mentikat.ai/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"AI visibility tool for AI search monitoring and analytics. It shows where a brand stands against its competitors in ChatGPT, Gemini, Google AI Overviews and Google AI Mode, which websites AI cites, what the brand is missing and what to fix.","creator":{"@id":"https://sheinnovatesai.com/#organization"},"publisher":{"@id":"https://sheinnovatesai.com/#organization"},"offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"25","highPrice":"249","offerCount":"3"}}'
 faq:
   - q: What does an AI visibility tool do?
     a: "It measures. It asks AI your buyers’ questions, counts how often you and your competitors are named, lists the websites AI cites and points out the gaps. It doesn’t change what AI says. The fixes do that work, and the tool shows whether they helped."
@@ -34,7 +34,7 @@ faq:
     a: "Not always. If you’re happy to read the results and act on them, start with Mentikat. If you’d like experts to find the causes and write a plan, take the [audit](/ai-visibility-audit/)."
 next_links: [["/blog/ai-search-visibility-metrics-kpis/", "The five numbers to watch, and the ones that mislead."], ["/citation-analysis/", "How to act on the list of websites AI trusts."], ["/blog/why-your-brand-is-invisible-to-ai/", "Not named at all? Seven reasons and the fix for each."]]
 next_title: "Get more from your results"
-updated: "2026-12-26"
+updated: "2027-01-01"
 ---
 
 ## Does AI name your brand? {#does-ai-name-you}

@@ -11,7 +11,7 @@ eyebrow: Fix it
 parent: [Guides, /blog/]
 tint: "#FFD0A8"
 published_on: "2026-04-13"
-updated: "2026-12-27"
+updated: "2027-01-01"
 box: mentikat
 tldr: "An entity is a thing with clear facts: a company, a person or a product. If those facts are missing or don’t match across the web, AI may leave you out or mix you up with someone else. The fix is one agreed fact sheet, used everywhere."
 faq:
@@ -66,6 +66,6 @@ One page your whole team uses. Fill in each line once:
 
 ## A mistake we made ourselves
 
-Our old website called us an agency, a consultancy and an AI company on different pages. AI repeated all three. We now use one line everywhere: She Innovates AI Private Limited is an AI company from India. It builds Mentikat, an AI search monitoring tool, and offers AI SEO services.
+Our old website called us an agency, a consultancy and an AI company on different pages. AI repeated all three. We now use one line everywhere: She Innovates AI Private Limited builds AI tools that help businesses get found in AI search, starting with Mentikat, and offers AI SEO services.
 
 It’s dull work, and it’s often the cheapest fix you can make.

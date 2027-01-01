@@ -16,7 +16,7 @@ faq:
     a: "She Innovates AI Private Limited. The product is Mentikat."
 next_links: [["/newsroom/research/", "Two papers on AI answers, with findings you can quote."], ["/tandeep-sangra/", "Background, talks and awards of our founder."], ["/about/", "Why the company started and what it does."]]
 next_title: "For your story"
-updated: "2026-12-26"
+updated: "2027-01-01"
 ---
 
 ## Latest news
@@ -72,8 +72,8 @@ Both of these carried the university’s press release about the event. The publ
 | Registered office | {{ site.data.company.office }} |
 | Incubated at | {{ site.data.company.incubator }} |
 | Ownership | 51% of the company is owned by women |
-| What we are | An AI company with its own product and AI SEO services |
-| Product | [Mentikat](/ai-visibility-tool/), our AI search monitoring tool |
+| What we are | A company that builds AI tools and offers AI SEO services |
+| First product | [Mentikat](/ai-visibility-tool/), our AI visibility tool |
 | Services | AI SEO, which we call AI Search Marketing: AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads |
 | Official profiles | [LinkedIn](https://www.linkedin.com/company/she-innovates-ai/), [YouTube](https://www.youtube.com/@sheinnovatesai), [Crunchbase](https://www.crunchbase.com/organization/she-innovates-ai) |
 | Contact | [team@sheinnovatesai.com](mailto:team@sheinnovatesai.com), +91 76966 15666 |
