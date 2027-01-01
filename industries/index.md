@@ -9,7 +9,7 @@ blurb: Nine industries where AI answers already shape the choice.
 tint: "#B9F1E6"
 lede: "AI search doesn’t matter equally to everyone. It matters most when people compare options, ask questions and check trust before they choose."
 cta: call
-proof: [["AI product, Canada", "Named by ChatGPT in its chosen comparisons after nine weeks", "/case-studies/"], ["Our own website", "Cited 900 times by Microsoft Copilot in 30 days", "/case-studies/"]]
+proof: [["Cloud consulting, Canada", "Buoyant Cloud, named first by ChatGPT, Perplexity and Google AI Mode", "/case-studies/"], ["Our own website", "Cited 900 times by Microsoft Copilot in 30 days", "/case-studies/"]]
 tldr: "We offer AI SEO for nine industries where a wrong choice is expensive, so buyers ask a lot of questions first. If yours isn’t here, use the four signs below to see if AI search is worth your time."
 redirect_from: [/ai-seo-for-edtech/]
 faq:

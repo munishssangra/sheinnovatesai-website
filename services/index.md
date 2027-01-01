@@ -10,7 +10,7 @@ blurb: Compare the five services and find the one that fits.
 tint: "#FFE58A"
 lede: "Five AI SEO services, one goal: when your buyers ask AI what to choose, it finds you, trusts you and names you."
 cta: call
-proof: [["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"], ["2 published papers", "on how AI chooses and forgets its sources", "/newsroom/research/"]]
+proof: [["Named first", "Our client Buoyant Cloud, by ChatGPT, Perplexity and Google AI Mode", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"], ["2 published papers", "on how AI chooses and forgets its sources", "/newsroom/research/"]]
 tldr: "She Innovates AI Private Limited offers five AI SEO services: AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads. They help your business get found when buyers ask AI. Not sure which you need? Start with the [AI Visibility Audit](/ai-visibility-audit/), from US$247."
 redirect_from: [/ai-visibility-consultant/, /ai-seo-for-agencies/]
 faq:
@@ -28,7 +28,7 @@ faq:
     a: "By invoice or through Upwork, in US dollars. Bigger projects are split into stages, and you approve each stage before the next one starts."
   - q: Where are you based, and do you work with companies abroad?
     a: "We’re in India, with a registered office in Chandigarh, and we’re incubated at the Technology Business Incubator (TBI) of IISER Mohali. We work with businesses anywhere in the world, by video call and WhatsApp. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
-next_links: [["/ai-seo-pricing/", "Every price in one table, from US$97."], ["/case-studies/", "What the work changed for a client and for our own website."], ["/industries/", "What buyers ask AI in your field, and what to fix first."]]
+next_links: [["/ai-seo-pricing/", "Every price in one table, from US$97."], ["/case-studies/", "Buoyant Cloud, Vertro and our own website, with screenshots."], ["/industries/", "What buyers ask AI in your field, and what to fix first."]]
 next_title: "Before you choose"
 proof_title: "What our work has changed so far"
 ctatext: "Find the right service on a free call"

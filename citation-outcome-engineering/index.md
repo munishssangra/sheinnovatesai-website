@@ -11,7 +11,7 @@ tint: "#D6D4FF"
 lede: "To get recommended by AI, you need to know what it says now. Most AI search advice stops at “do this and hope.” We measure first, fix what the evidence shows, then measure again."
 cta: call
 pic: coe
-proof: [["Named by ChatGPT", "in the comparisons it had chosen. Canadian AI startup, nine weeks", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"]]
+proof: [["Named first", "Our client Buoyant Cloud, by ChatGPT, Perplexity and Google AI Mode", "/case-studies/"], ["900 citations", "of our own website in Microsoft Copilot in 30 days, with screenshots", "/case-studies/"]]
 service: Citation Outcome Engineering
 price: 697
 tldr: "Citation Outcome Engineering is the method behind all our work. AEO, GEO and citation analysis are the tools. This is how we decide which one to use, and how we prove whether it worked."
