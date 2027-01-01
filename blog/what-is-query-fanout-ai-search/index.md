@@ -11,7 +11,7 @@ eyebrow: How AI tools choose
 parent: [Guides, /blog/]
 tint: "#D6D4FF"
 published_on: "2026-08-25"
-updated: "2026-12-27"
+updated: "2027-01-01"
 box: mentikat
 image: /assets/img/query-fan-out.jpg
 tldr: "When you ask AI one question, it often runs several searches behind the scenes and combines the results. This is query fan-out. To be named, your page should answer the smaller questions too, not only the main one."
@@ -22,7 +22,7 @@ faq:
     a: "No. Google advises against pages for every variation. Answer related questions together on one good page, with a clear heading for each."
   - q: Can I see the searches AI makes?
     a: "Sometimes. Perplexity shows its steps, and ChatGPT and Gemini often show what they searched for while they work."
-next_links: [["/google-ai-mode-seo/", "Where fan-out matters most, and what Google asks for."], ["/llm-content-strategy/", "How we plan one page around a question and its follow-ups."], ["/how-chatgpt-ranks-brands/", "How several small answers turn into one brand name."]]
+next_links: [["/google-ai-mode-seo/", "Where fan-out matters most, and what Google asks for."], ["/aeo-services/", "How we plan one page around a question and its follow-ups."], ["/how-chatgpt-ranks-brands/", "How several small answers turn into one brand name."]]
 next_title: "Use it on your own pages"
 ---
 

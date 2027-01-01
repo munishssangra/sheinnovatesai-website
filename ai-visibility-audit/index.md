@@ -12,7 +12,7 @@ lede: "Our team asks AI the questions your buyers ask, checks your website, and 
 cta: audit
 ctanote: "If you continue with us, the price comes off your next project."
 pic: audit
-proof: [["2 projects", "with the problem, the work and the result", "/case-studies/"], ["1 verified review", "on Upwork, and how to ask for a client reference", "/testimonials/"], ["2 papers", "on AI citations by the person who leads the work", "/newsroom/research/"]]
+proof: [["2 projects", "with the problem, the work and the result", "/case-studies/"], ["1 verified review", "on Upwork, and how to ask for a client reference", "/case-studies/#reviews"], ["2 papers", "on AI citations by the person who leads the work", "/newsroom/research/"]]
 service: AI Visibility Audit
 price: 247
 offer_url: /ai-visibility-audit/
@@ -32,7 +32,7 @@ faq:
 next_links: [["/ai-seo-pricing/", "Prices for every service, from US$97."], ["/ai-seo-checklist/", "50 checks you can do yourself today, free."], ["/ai-visibility-tool/", "Try the tool free for 7 days, no card."], ["/contact/", "A free 30-minute call. You leave with three things to fix."]]
 next_title: "Not ready for the audit?"
 proof_title: "Check our work before you book"
-updated: "2026-12-27"
+updated: "2027-01-01"
 ---
 
 ## What’s in the AI visibility audit

@@ -72,7 +72,7 @@ Both of these carried the university’s press release about the event. The publ
 | Registered office | {{ site.data.company.office }} |
 | Incubated at | {{ site.data.company.incubator }} |
 | Ownership | 51% of the company is owned by women |
-| What we are | A company that builds AI tools and offers AI SEO services |
+| What we are | A company that builds AI software and offers AI SEO services |
 | First product | [Mentikat](/ai-visibility-tool/), our AI visibility tool |
 | Services | AI SEO, which we call AI Search Marketing: AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads |
 | Official profiles | [LinkedIn](https://www.linkedin.com/company/she-innovates-ai/), [YouTube](https://www.youtube.com/@sheinnovatesai), [Crunchbase](https://www.crunchbase.com/organization/she-innovates-ai) |

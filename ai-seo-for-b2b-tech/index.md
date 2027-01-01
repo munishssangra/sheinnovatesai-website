@@ -25,11 +25,11 @@ faq:
     a: "It builds on it. The new part is the questions: longer, more specific and often about risk. [Compare the two](/ai-seo-vs-traditional-seo/)."
   - q: How long before we appear in vendor lists?
     a: "Nobody can give you a date. Review profiles and other people’s lists usually take longer than your own pages."
-next_links: [["/case-studies/", "Two projects: the problem, the work and what changed."], ["/citation-analysis/", "See which analyst pages and directories AI uses in your field."], ["/llm-content-strategy/", "Turn locked PDFs into pages AI can read and quote."]]
+next_links: [["/case-studies/", "Two projects: the problem, the work and what changed."], ["/citation-analysis/", "See which analyst pages and directories AI uses in your field."], ["/aeo-services/", "Turn locked PDFs into pages AI can read and quote."]]
 next_title: "Next steps for a B2B team"
 ctatext: "Book a free call about your company"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."
-updated: "2026-12-27"
+updated: "2027-01-01"
 topic: "Business-to-business technology"
 service: "AI SEO for B2B technology companies"
 audience: "B2B technology companies"

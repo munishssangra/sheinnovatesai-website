@@ -7,6 +7,7 @@ crumb: AEO
 card: AEO services
 blurb: We make your pages easy for AI tools to find and quote.
 parent: [Services, /services/]
+redirect_from: [/llm-content-strategy/, /blog/ai-seo-content-strategy/]
 tint: "#D6D4FF"
 lede: "Your buyers ask AI a question. We make sure your page holds the clearest answer, so AI can find it and quote it."
 cta: call
@@ -18,19 +19,23 @@ faq:
   - q: How is AEO different from SEO?
     a: "SEO helps your page appear in the list of links. AEO helps the answer inside your page get quoted. The two share the same base, so keep doing SEO. [Compare them side by side](/aeo-vs-geo-vs-ai-seo/)."
   - q: Do you rebuild my website?
-    a: "No. Most of the work is improving pages you already have, then adding a few pages for questions you don’t answer yet."
+    a: "No. Most of the work is improving pages you already have."
   - q: How long does AEO take to work?
     a: "There is no fixed time. An AI tool has to visit the changed page first, and each one does that at its own speed. We check before and after, so you see what moved."
   - q: Can you guarantee AI will quote my page?
     a: "No. ChatGPT, Gemini and Google choose their own sources. We can make your page a better source and measure the result."
+  - q: Do I need lots of new content?
+    a: "Usually not. We start with the pages you have and remove what nobody needs. New pages come only when buyers ask something you don’t answer."
+  - q: Do you write with AI?
+    a: "We may use AI to sort research. A person writes the page, checks each fact and adds what your team knows. Copying what AI already says gives it no reason to name you."
   - q: What does AEO cost?
-    a: "Start with the [audit, from US$247](/ai-visibility-audit/). A project that covers up to 10 pages starts at US$1,200, and the audit price comes off it."
-next_links: [["/what-is-aeo/", "New to the idea? A before and after example and five steps."], ["/llm-content-strategy/", "How we rewrite a page, or brief your own writer."], ["/geo-services/", "If AI doesn’t know your brand at all, start here instead."]]
+    a: "Start with the [audit, from US$247](/ai-visibility-audit/). A project that covers up to 10 pages starts at US$1,200, and the audit price comes off it. Each extra page is US$45. Two pages a month are part of the [monthly plan](/ai-seo-pricing/), from US$697."
+next_links: [["/what-is-aeo/", "New to the idea? A before and after example and five steps."], ["/blog/what-is-query-fanout-ai-search/", "Find the smaller questions your page should also answer."], ["/geo-services/", "If AI doesn’t know your brand at all, start here instead."]]
 next_title: "Before you decide on AEO"
 proof_title: "What AEO work has changed so far"
 ctatext: "Check your pages on a free call"
 ctanote: "30 minutes. We ask AI your buyers’ questions with you."
-updated: "2026-12-27"
+updated: "2027-01-01"
 proof_note: "Every business is different, so your result will be too."
 ---
 
@@ -66,6 +71,18 @@ We start with questions people ask just before they buy.
 6. **Add structured data** [Labels in the code](/schema-markup-services/) that match what the page says.
 7. **Ask again** We put the same questions to AI and compare the answers with the first check.
 {:.steps}
+
+## LLM content strategy: pages AI can quote {#content}
+
+An LLM content strategy is a plan for which pages to keep, improve, combine or remove, and what each one must answer. We write the pages, or give your own writer a one-page brief with the question, the answer, the proof needed and what to cut.
+
+- **A straight answer** The first two lines answer the question in the heading.
+- **Something only you know** Your prices, your test, your customers’ common mistake. If any website could have written it, AI doesn’t need yours.
+- **Proof** Numbers with a source and a date.
+- **A real author** Someone with a name and a reason to be trusted on this topic.
+{:.cards}
+
+You can skip a few things. Google’s own [guidance for AI search](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says you don’t need to cut pages into tiny “chunks”, write in a special AI style or make a page for every wording of a question.
 
 ## See if your new pages get quoted
 

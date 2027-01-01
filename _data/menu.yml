@@ -33,8 +33,7 @@
   card: { title: Meet the people behind our work., link: /about/#team, button: Meet the team, kind: team }
   items:
     - [Who we are, /about/, The team behind She Innovates AI Private Limited.]
-    - [Case studies, /case-studies/, "What we did, and what changed."]
-    - [Client testimonials, /testimonials/, What clients say about our work.]
+    - [Case studies and reviews, /case-studies/, "What we did, what changed and what clients say."]
     - [Newsroom, /newsroom/, Company news and announcements.]
     - [Published research, /newsroom/research/, Our papers on how brands appear in AI answers.]
     - [Contact us, /contact/, "Call, WhatsApp or book a free call."]

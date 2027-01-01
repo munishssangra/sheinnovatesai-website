@@ -32,7 +32,7 @@ next_links: [["/ai-seo-pricing/", "Every price in one table, from US$97."], ["/c
 next_title: "Before you choose"
 proof_title: "What our work has changed so far"
 ctatext: "Find the right service on a free call"
-updated: "2026-12-27"
+updated: "2027-01-01"
 webpage: CollectionPage
 lists: [/aeo-services/, /geo-services/, /citation-analysis/, /citation-outcome-engineering/, /chatgpt-ads/]
 proof_note: "Every business is different, so your result will be too."
@@ -62,7 +62,7 @@ AI SEO, also called AI search optimization, is the work of getting your business
 ## Smaller jobs you can book on their own
 
 - **[Schema markup setup](/schema-markup-services/)**, from US$147. Labels in your website’s code that say who you are and what each page is about.
-- **[Content for AI answers](/llm-content-strategy/)**. Rewriting your key pages, or a clear brief for your own writer.
+- **[Content for AI answers](/aeo-services/#content)**. Rewriting your key pages, or a clear brief for your own writer.
 - **[Citation Snapshot](/citation-analysis/)**, from US$97. Ten questions checked in two days, if you only want to know whether you have a problem.
 
 ## How we work with you

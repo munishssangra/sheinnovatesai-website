@@ -1,6 +1,6 @@
 ---
 title: "About Us | She Innovates AI Private Limited"
-description: "She Innovates AI Private Limited builds AI tools that help businesses get found in AI search, starting with Mentikat, and offers AI SEO services."
+description: "She Innovates AI Private Limited builds AI software and offers AI SEO services. Mentikat, our first product, shows where you stand in AI search."
 h1: "We help businesses get found when buyers ask AI."
 crumb: About Us
 card: About us
@@ -8,10 +8,10 @@ blurb: "Who we are, what we do and how we work."
 eyebrow: About us
 tint: "#FFC4DE"
 webpage: AboutPage
-lede: "She Innovates AI Private Limited is a women-led company from India. We build AI tools and offer AI SEO services. Mentikat is our first tool. We’re building more AI tools to help businesses get found, trusted and chosen."
+lede: "She Innovates AI Private Limited is a women-led company from India. We build AI software and offer AI SEO services. Mentikat is our first product, and we plan to build more."
 faq:
   - q: What does She Innovates AI Private Limited do?
-    a: "It builds AI tools that help businesses get found in AI search, and offers AI SEO services. Its first tool, [Mentikat](/ai-visibility-tool/), is an AI visibility tool. It shows brands where they stand against competitors in ChatGPT, Gemini and Google AI, and what to fix. The services are AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads."
+    a: "It builds AI software and offers AI SEO services. Its first product, [Mentikat](/ai-visibility-tool/), is an AI visibility tool. It shows brands where they stand against competitors in ChatGPT, Gemini and Google AI, and what to fix. The services are AEO, GEO, citation analysis, Citation Outcome Engineering and ChatGPT Ads."
   - q: Is She Innovates AI Private Limited a service company or a product company?
     a: "It is both. Its first product is [Mentikat](/ai-visibility-tool/), a tool you use yourself to see where you stand in AI answers. The [services](/services/) are for brands that want our team to do the work, such as AEO, GEO and ChatGPT Ads. You can buy either one without the other."
   - q: Who owns and runs She Innovates AI Private Limited?
@@ -24,7 +24,7 @@ faq:
     a: "We work with businesses anywhere in the world, online. Our main markets are the US, the UK, Australia, Canada, Singapore and France, where we’ve already worked with clients."
   - q: Where is She Innovates AI Private Limited based?
     a: "In India. The registered office is at Office No. 28, First Floor, Plot 191, Industrial Area Phase II, Chandigarh 160002. The company is also incubated at the Technology Business Incubator (TBI) of IISER Mohali, Knowledge City, Sector 81, SAS Nagar (Mohali), Punjab 140306."
-next_links: [["/case-studies/", "Two projects with the starting point, the work and the numbers."], ["/testimonials/", "What clients said, and which review you can verify."], ["/newsroom/research/", "The two papers behind how we work, in plain English."]]
+next_links: [["/case-studies/", "Two projects with the starting point, the work and the numbers."], ["/ai-visibility-audit/", "What the first step costs, and what you get for it."], ["/newsroom/research/", "The two papers behind how we work, in plain English."]]
 next_title: "Check us for yourself"
 updated: "2027-01-01"
 ---
@@ -44,7 +44,7 @@ Both come from performance marketing, across Google Ads, Meta and LinkedIn.
 ## What we do
 
 - **AI Search Marketing** Five services that help AI find, trust and name your brand. [See all services](/services/)
-- **Mentikat** Our first tool, for AI visibility. It shows where you stand against competitors, what you’re missing and what to fix. [See how it helps](/ai-visibility-tool/)
+- **Mentikat** Our first product, an AI visibility tool. It shows where you stand against competitors, what you’re missing and what to fix. [See how it helps](/ai-visibility-tool/)
 - **Women Founders Programme** Practical AI help for women who run a business. [Read about it](/women-founders/)
 {:.cards}
 
