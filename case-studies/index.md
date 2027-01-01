@@ -9,7 +9,7 @@ blurb: "Buoyant Cloud, Vertro and our own website, and what clients say."
 redirect_from: [/testimonials/]
 parent: [About Us, /about/]
 tint: "#B9F1E6"
-lede: "Buoyant Cloud, Vertro and our own website: what we did, and what we saw afterwards. Client reviews are below."
+lede: "Buoyant Cloud, Vertro and our own website: the problem, the work and what we saw afterwards. Client reviews are below."
 cta: audit
 tldr: "These AI SEO case studies cover two client projects, Buoyant Cloud and Vertro, and our own website. On 2 January 2027, ChatGPT, Perplexity and Google AI Mode all named Buoyant Cloud first for a question its buyers ask. Your result will differ."
 faq:
@@ -32,7 +32,14 @@ updated: "2027-01-02"
 
 **The client.** [Buoyant Cloud](https://buoyantcloudtech.com) helps software companies in the US and Canada set up and run their systems on Google Cloud.
 
-**The work.** SEO and AEO for its website from March to July 2026, and its LinkedIn page from February to July 2026.
+**The problem.** Its buyers now ask ChatGPT, Perplexity and Google AI which consultant to hire. Amit Malhotra, who runs Buoyant Cloud, wanted to be in those answers. He also wanted his LinkedIn page to grow organically, without ads.
+
+**The work.** We made his website ready for AI search and ran his LinkedIn page, from February to July 2026.
+
+- **AEO:** pages for the questions buyers ask, such as Google Cloud consulting in the US or in Canada, with a short answer at the top.
+- **GEO:** schemas, which are labels in the page code. They tell AI tools who Amit is, what he offers and where he works.
+- **LinkedIn:** regular organic posts for the people who hire cloud consultants.
+{:.ticks}
 
 **The result.** We asked ChatGPT, Perplexity and Google AI Mode for a “GCP architecture review consultant for SaaS US”. GCP is short for Google Cloud Platform. All three named Buoyant Cloud first.
 
@@ -44,11 +51,18 @@ We also asked ChatGPT for the “best Google Cloud consultant in Canada for SaaS
 
 <figure><img src="/assets/img/buoyant-chatgpt-canada.png" alt="ChatGPT answer that lists Buoyant Cloud Inc first as its top pick for SaaS startups in Canada" width="750" height="504" loading="lazy"><figcaption>ChatGPT, not signed in, 2 January 2027.</figcaption></figure>
 
-## Vertro: a product for Google Cloud teams
+## Vertro: making a new product clear to AI
 
 **The client.** [Vertro](https://vertro.io) helps engineering teams set up new apps on Google Cloud without months of building their own system. It is made by Amit Malhotra, who also leads Buoyant Cloud.
 
-**The work.** We work directly with Amit on both Vertro and Buoyant Cloud.
+**The problem.** Vertro is new, so AI tools had little to go on. Its website had to say what the product is, who it is for and how it works, in words that buyers and AI tools both understand.
+
+**The work.** We work directly with Amit on AEO and GEO for both Vertro and Buoyant Cloud. For Vertro, that covers:
+
+- **Content:** pages that explain the product, its uses and its price.
+- **FAQs:** a page of buyer questions, each with a direct answer.
+- **Schemas:** labels in the page code that name the product, its maker and its price.
+{:.ticks}
 
 ## Our own website: 900 citations in 30 days
 
