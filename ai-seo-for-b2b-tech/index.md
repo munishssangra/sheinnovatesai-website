@@ -25,7 +25,7 @@ faq:
     a: "It builds on it. The new part is the questions: longer, more specific and often about risk. [Compare the two](/ai-seo-vs-traditional-seo/)."
   - q: How long before we appear in vendor lists?
     a: "Nobody can give you a date. Review profiles and other people’s lists usually take longer than your own pages."
-next_links: [["/case-studies/", "How a Google Cloud consultant came up first in Google AI Mode."], ["/citation-analysis/", "See which analyst pages and directories AI uses in your field."], ["/aeo-services/", "Turn locked PDFs into pages AI can read and quote."]]
+next_links: [["/case-studies/", "How a Google Cloud consultant came up first in ChatGPT."], ["/citation-analysis/", "See which analyst pages and directories AI uses in your field."], ["/aeo-services/", "Turn locked PDFs into pages AI can read and quote."]]
 next_title: "Next steps for a B2B team"
 ctatext: "Book a free call about your company"
 ctanote: "We ask AI the questions your buyers ask, and show you who it names."

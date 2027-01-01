@@ -12,7 +12,7 @@ lede: "Our team asks AI the questions your buyers ask, checks your website, and 
 cta: audit
 ctanote: "If you continue with us, the price comes off your next project."
 pic: audit
-proof: [["3 projects", "with the work, the result and screenshots", "/case-studies/"], ["2 verified reviews", "on Upwork, and how to ask for a client reference", "/case-studies/#reviews"], ["2 papers", "on AI citations by the person who leads the work", "/newsroom/research/"]]
+proof: [["3 AI tools", "named our client Buoyant Cloud first. See the screenshots", "/case-studies/"], ["2 verified reviews", "on Upwork, and how to ask for a client reference", "/case-studies/#reviews"], ["2 papers", "on AI citations by the person who leads the work", "/newsroom/research/"]]
 service: AI Visibility Audit
 price: 247
 offer_url: /ai-visibility-audit/

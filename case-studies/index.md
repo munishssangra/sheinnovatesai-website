@@ -1,20 +1,20 @@
 ---
 title: "AI SEO case studies and client reviews"
-description: "Three AI SEO projects with screenshots: a client named first in Google AI Mode, and 900 Copilot citations in 30 days. Plus client reviews from Upwork."
+description: "AI SEO projects with screenshots: our client Buoyant Cloud named first by ChatGPT, Perplexity and Google AI Mode. Plus Vertro and reviews from Upwork."
 h1k: "AI SEO case studies and reviews"
 h1: "What we did, and what changed."
 crumb: Case studies and reviews
 card: Case studies and client reviews
-blurb: "Three projects with results, and what clients say."
+blurb: "Buoyant Cloud, Vertro and more, and what clients say."
 redirect_from: [/testimonials/]
 parent: [About Us, /about/]
 tint: "#B9F1E6"
-lede: "Three projects. For each one: what we did and what we saw afterwards. Client reviews are below them."
+lede: "Buoyant Cloud, Vertro and more: what we did, and what we saw afterwards. Client reviews are below."
 cta: audit
-tldr: "These AI SEO case studies cover two client projects and our own website. Google AI Mode names our client Buoyant Cloud first for a question its buyers ask, and Microsoft Copilot cited our own pages 900 times in 30 days. Your result will differ."
+tldr: "These AI SEO case studies cover three client projects, including Buoyant Cloud and Vertro, and our own website. On 2 January 2027, ChatGPT, Perplexity and Google AI Mode all named Buoyant Cloud first for a question its buyers ask. Your result will differ."
 faq:
   - q: Are the client reviews real?
-    a: "Yes. Two are on Upwork, where only a client who hired us can leave a review. The third client asked us not to show its name, so you can’t check that one here."
+    a: "Yes. Both are on Upwork, where only a client who hired us can leave a review. The link above them takes you there."
   - q: Can I speak to a client before I decide?
     a: "Ask us on the call. We’ll check with a client first, and connect you if they agree."
   - q: Why don’t you name the Canadian AI startup?
@@ -30,17 +30,25 @@ next_title: "How these results were made"
 updated: "2027-01-02"
 ---
 
-## Buoyant Cloud, Canada: named first in Google AI Mode
+## Buoyant Cloud: named first by three AI tools
 
 **The client.** [Buoyant Cloud](https://buoyantcloudtech.com) helps software companies in the US and Canada set up and run their systems on Google Cloud.
 
 **The work.** SEO and AEO for its website from March to July 2026, and its LinkedIn page from February to July 2026.
 
-**The result.** We asked Google AI Mode for a “GCP architecture review consultant for SaaS US”. GCP is short for Google Cloud Platform. Buoyant Cloud was the first name in the answer, and its website was the first source.
+**The result.** We asked ChatGPT, Perplexity and Google AI Mode for a “GCP architecture review consultant for SaaS US”. GCP is short for Google Cloud Platform. All three named Buoyant Cloud first.
 
+<figure><img src="/assets/img/buoyant-chatgpt.png" alt="ChatGPT answer that lists Buoyant Cloud Inc first, marked as a strong SaaS fit" width="750" height="440" loading="lazy"><figcaption>ChatGPT, not signed in, 2 January 2027.</figcaption></figure>
+<figure><img src="/assets/img/buoyant-perplexity.png" alt="Perplexity answer that names Amit Malhotra of Buoyant Cloud first" width="616" height="360" loading="lazy"><figcaption>Perplexity, not signed in, 2 January 2027.</figcaption></figure>
 <figure><img src="/assets/img/buoyant-google-ai-mode.png" alt="Google AI Mode answer that lists Buoyant Cloud first for GCP architecture review consultant for SaaS US" width="1136" height="436" loading="lazy"><figcaption>Google AI Mode, not signed in, 2 January 2027.</figcaption></figure>
 
 **What it doesn’t show.** This is one question on one day. AI answers change, and we have no screenshot from before the work.
+
+## Vertro: a product for Google Cloud teams
+
+**The client.** [Vertro](https://vertro.io) helps engineering teams set up new apps on Google Cloud without months of building their own system. It is made by Amit Malhotra, who also leads Buoyant Cloud.
+
+**The work.** We work directly with Amit on both Vertro and Buoyant Cloud.
 
 ## Our own website: 900 citations in 30 days
 
@@ -65,7 +73,7 @@ updated: "2027-01-02"
 
 ## What clients say {#reviews}
 
-**Verified on Upwork**
+**Verified on Upwork.** Both reviews gave 5 out of 5. [Read the reviews on Upwork](https://www.upwork.com/freelancers/~012e62d1f1aace4e42).
 
 > “Thanks for the amazing work”
 >
@@ -74,11 +82,3 @@ updated: "2027-01-02"
 > “Excellent work!!”
 >
 > Amit M. on Upwork, LinkedIn page for a cloud consulting business, February to July 2026
-
-Both gave 5 out of 5. [Read them on Upwork](https://www.upwork.com/freelancers/~012e62d1f1aace4e42).
-
-**Shared with us directly**
-
-> “We had no idea how invisible we were to AI systems despite ranking well on Google. Tandeep mapped every gap and gave us a week-by-week plan to fix it.”
->
-> Co-founder of the Canadian AI startup above
