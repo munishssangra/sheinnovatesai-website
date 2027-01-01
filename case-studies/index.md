@@ -1,6 +1,6 @@
 ---
 title: "AI SEO case studies and client reviews"
-description: "AI SEO projects with screenshots: our client Buoyant Cloud named first by ChatGPT, Perplexity and Google AI Mode. Plus Vertro and reviews from Upwork."
+description: "AI SEO projects with screenshots: our client Buoyant Cloud Inc named first by ChatGPT, Perplexity and Google AI Mode. Plus Vertro and Upwork reviews."
 h1k: "AI SEO case studies and reviews"
 h1: "What we did, and what changed."
 crumb: Case studies and reviews
@@ -30,7 +30,7 @@ updated: "2027-01-02"
 
 ## Buoyant Cloud: named first by three AI tools
 
-**The client.** [Buoyant Cloud](https://buoyantcloudtech.com) helps software companies in the US and Canada set up and run their systems on Google Cloud.
+**The client.** [Buoyant Cloud Inc](https://buoyantcloudtech.com) helps software companies in the US and Canada set up and run their systems on Google Cloud.
 
 **The problem.** Its buyers now ask ChatGPT, Perplexity and Google AI which consultant to hire. Amit Malhotra, who runs Buoyant Cloud, wanted to be in those answers. He also wanted his LinkedIn page to grow organically, without ads.
 
@@ -53,7 +53,7 @@ We also asked ChatGPT for the “best Google Cloud consultant in Canada for SaaS
 
 ## Vertro: making a new product clear to AI
 
-**The client.** [Vertro](https://vertro.io) helps engineering teams set up new apps on Google Cloud without months of building their own system. It is made by Amit Malhotra, who also leads Buoyant Cloud.
+**The client.** [Vertro](https://vertro.io) is a practical internal developer platform for Google Cloud and GKE, Google’s service for running apps. In plain words: engineering teams use it to set up new apps without spending months building their own system. It is made by Amit Malhotra, who also leads Buoyant Cloud.
 
 **The problem.** Vertro is new, so AI tools had little to go on. Its website had to say what the product is, who it is for and how it works, in words that buyers and AI tools both understand.
 
@@ -63,6 +63,10 @@ We also asked ChatGPT for the “best Google Cloud consultant in Canada for SaaS
 - **FAQs:** a page of buyer questions, each with a direct answer.
 - **Schemas:** labels in the page code that name the product, its maker and its price.
 {:.ticks}
+
+**The result.** We asked ChatGPT what Vertro is, and whether it suits companies in the USA and Canada. ChatGPT explained the product correctly and linked to its website.
+
+<figure><img src="/assets/img/vertro-chatgpt.png" alt="ChatGPT answer that describes Vertro as an Internal Developer Platform for Google Cloud and GKE and links to vertro.io" width="750" height="650" loading="lazy"><figcaption>ChatGPT, not signed in, 2 January 2027.</figcaption></figure>
 
 ## Our own website: 900 citations in 30 days
 
