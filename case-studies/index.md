@@ -51,7 +51,7 @@ We also asked ChatGPT for the “best Google Cloud consultant in Canada for SaaS
 
 <figure><img src="/assets/img/buoyant-chatgpt-canada.png" alt="ChatGPT answer that lists Buoyant Cloud Inc first as its top pick for SaaS startups in Canada" width="750" height="504" loading="lazy"><figcaption>ChatGPT, not signed in, 2 January 2027.</figcaption></figure>
 
-## Vertro: making a new product clear to AI
+## Vertro: a new product, listed first by ChatGPT
 
 **The client.** [Vertro](https://vertro.io) is a practical internal developer platform for Google Cloud and GKE, Google’s service for running apps. In plain words: engineering teams use it to set up new apps without spending months building their own system. It is made by Amit Malhotra, who also leads Buoyant Cloud.
 
@@ -64,9 +64,10 @@ We also asked ChatGPT for the “best Google Cloud consultant in Canada for SaaS
 - **Schemas:** labels in the page code that name the product, its maker and its price.
 {:.ticks}
 
-**The result.** We asked ChatGPT what Vertro is, and whether it suits companies in the USA and Canada. ChatGPT explained the product correctly and linked to its website.
+**The result.** We asked ChatGPT a buyer’s question, without naming Vertro: which vendors offer a ready-made internal developer platform for GKE, in our own Google Cloud account, with no per-seat pricing? We asked once as a US company and once as a Canadian company. ChatGPT listed Vertro first both times.
 
-<figure><img src="/assets/img/vertro-chatgpt.png" alt="ChatGPT answer that describes Vertro as an Internal Developer Platform for Google Cloud and GKE and links to vertro.io" width="750" height="650" loading="lazy"><figcaption>ChatGPT, not signed in, 2 January 2027.</figcaption></figure>
+<figure><img src="/assets/img/vertro-chatgpt-usa.png" alt="ChatGPT answer for a US SaaS company that lists Vertro first, marked strongest pricing and GCP fit" width="750" height="700" loading="lazy"><figcaption>Asked as a US company. ChatGPT, not signed in, 2 January 2027.</figcaption></figure>
+<figure><img src="/assets/img/vertro-chatgpt-canada.png" alt="ChatGPT answer for a software company in Canada that lists Vertro first, marked strongest stated match" width="750" height="645" loading="lazy"><figcaption>Asked as a Canadian company. ChatGPT, not signed in, 2 January 2027.</figcaption></figure>
 
 ## Our own website: 900 citations in 30 days
 
