@@ -1,0 +1,1 @@
+{% assign ids = include.ids | split: ',' %}<div class="shots{% if include.scroll %} shotrow{% endif %}">{% for id in ids %}{% assign p = site.data.photos[id] %}<figure><img src="/assets/img/events/{{ id }}.jpg" alt="{{ p.alt }}" width="{{ p.w }}" height="{{ p.h }}" loading="lazy"><figcaption>{{ p.cap }}</figcaption></figure>{% endfor %}</div>

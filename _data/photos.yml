@@ -1,0 +1,10 @@
+# Event photos. Files are in assets/img/events/<id>.jpg. Use with: {% include shots.html ids="id-one,id-two" %}
+tie-women-pitch: {w: 600, h: 400, alt: "Tandeep Sangra presenting on stage with a microphone beside a slide titled The Solution", cap: "Pitching at TiE Women, Chandigarh, 2026"}
+bharat-ai-panel: {w: 600, h: 400, alt: "Tandeep Sangra speaking on a panel at the official pre-summit event of the AI Impact Summit 2026", cap: "On the panel at the Bharat AI pre-summit, Mohali"}
+ramp-workshop: {w: 960, h: 640, alt: "Tandeep Sangra holding a microphone while a business owner asks a question at a workshop", cap: "AI workshop for small businesses in Punjab"}
+ramp-session: {w: 960, h: 640, alt: "A full room of business owners watching Tandeep Sangra present", cap: "A RAMP programme session in Punjab"}
+iiser-mohali-tbi: {w: 960, h: 640, alt: "Tandeep Sangra outside the i-RISE Technology Business Incubator at IISER Mohali", cap: "At our incubator, TBI, IISER Mohali"}
+aiviskar-awards: {w: 960, h: 640, alt: "Eight award winners, including Tandeep Sangra, on a red carpet at AIVISKAR 2026", cap: "AIVISKAR 2026 award winners, CGC University, Mohali"}
+aiviskar-tandeep: {w: 600, h: 400, alt: "Tandeep Sangra receiving the AIVISKAR Award of Excellence", cap: "Receiving the AIVISKAR Award of Excellence, 2026"}
+startup-samvardhan: {w: 600, h: 400, alt: "Tandeep Sangra receiving a memento on stage with four other people", cap: "Startup Samvardhan 4.0, Chandigarh University, 2026"}
+sap-hackfest-jury: {w: 600, h: 400, alt: "Tandeep Sangra with other guests on stage at HackFest 26", cap: "Jury member at SAP HackFest 2026"}

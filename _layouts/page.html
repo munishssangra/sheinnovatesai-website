@@ -1,0 +1,10 @@
+---
+layout: base
+---
+{% include hero.html %}
+{% assign parts = content | split: '<h2' %}{% if parts[0] != blank and parts.size > 0 %}{% assign intro = parts[0] | strip %}{% if intro != '' %}<div class="wrap intro prose">{{ intro }}</div>{% endif %}{% endif %}
+{% for p in parts offset:1 %}{% assign q = p | split: '</h2>' %}<section class="sec"><div class="wrap"><h2{{ q[0] }}</h2><div class="prose">{{ q[1] }}</div></div></section>
+{% endfor %}
+{% if page.proof %}{% include proof.html %}{% endif %}
+{% include faq.html %}
+{% include next.html %}

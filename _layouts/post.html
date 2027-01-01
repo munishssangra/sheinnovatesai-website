@@ -1,0 +1,15 @@
+---
+layout: base
+---
+{% include hero.html %}
+{% assign parts = content | split: '<h2' %}
+<div class="wrap art">
+<details class="toc" open><summary>On this page{% include chev.html %}</summary><ol>{% for p in parts offset:1 %}{% assign q = p | split: '</h2>' %}{% assign id = q[0] | split: 'id="' %}{% assign id2 = id[1] | split: '"' %}{% assign tx = q[0] | split: '>' %}<li><a href="#{{ id2[0] }}">{{ tx | slice: 1, 9 | join: '>' | strip_html }}</a></li>{% endfor %}{% if page.faq %}<li><a href="#faq">Questions people ask</a></li>{% endif %}</ol></details>
+<article class="prose">
+{{ parts[0] }}
+{% for p in parts offset:1 %}<h2{{ p }}{% if forloop.index == 2 and page.box %}{% include box.html kind=page.box %}{% endif %}
+{% endfor %}
+</article>
+</div>
+{% include faq.html %}
+{% include next.html %}

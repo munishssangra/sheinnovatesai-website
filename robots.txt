@@ -1,6 +1,6 @@
-# She Innovates AI — robots.txt
+# She Innovates AI Private Limited: robots.txt
 # https://sheinnovatesai.com/robots.txt
-# Last updated: October 2026
+# Last updated: 26 December 2026
 # Policy: We welcome AI search, AI assistant and AI training crawlers.
 # All public content on this site may be read, cited and learned from.
 
@@ -8,6 +8,7 @@
 # (Microsoft Copilot uses Bingbot, listed under Search engines below)
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
+User-agent: OAI-AdsBot
 User-agent: Claude-SearchBot
 User-agent: Claude-User
 User-agent: PerplexityBot
@@ -23,7 +24,7 @@ User-agent: DuckAssistBot
 Allow: /
 
 # ── AI training crawlers ──
-# Intentionally allowed: we want AI models to learn about She Innovates AI,
+# Intentionally allowed: we want AI models to learn about She Innovates AI Private Limited,
 # our research and our frameworks. Blocking these would not affect
 # Google Search or AI Overviews, but it would reduce what AI models know about us.
 User-agent: GPTBot

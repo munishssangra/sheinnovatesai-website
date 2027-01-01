@@ -1,0 +1,1 @@
+{% assign its = include.items | split: '|' %}<ul class="check">{% for i in its %}<li><label><input type="checkbox"><span>{{ i }}</span></label></li>{% endfor %}</ul>
