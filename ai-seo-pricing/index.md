@@ -24,7 +24,7 @@ faq:
     a: "Projects run in stages and you approve each one. If something doesn’t match what we agreed, we fix it at no extra cost. Refunds are decided case by case."
   - q: Do prices include tax?
     a: "Prices are in US dollars, before any tax that applies to you."
-next_links: [["/ai-visibility-audit/", "What you get for US$247, day by day."], ["/case-studies/", "What the work changed in two projects."], ["/ai-seo-checklist/", "50 checks you can do yourself today, free."]]
+next_links: [["/ai-visibility-audit/", "What you get for US$247, day by day."], ["/case-studies/", "What the work changed in three projects."], ["/ai-seo-checklist/", "50 checks you can do yourself today, free."]]
 next_title: "Before you choose"
 updated: "2026-12-27"
 ---

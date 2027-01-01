@@ -1,34 +1,46 @@
 ---
 title: "AI SEO case studies and client reviews"
-description: "Two AI SEO projects with the problem, the work and the result, including 900 Copilot citations in 30 days. Plus what clients say about working with us."
+description: "Three AI SEO projects with screenshots: a client named first in Google AI Mode, and 900 Copilot citations in 30 days. Plus client reviews from Upwork."
 h1k: "AI SEO case studies and reviews"
 h1: "What we did, and what changed."
 crumb: Case studies and reviews
 card: Case studies and client reviews
-blurb: "Two projects with results, and what clients say."
+blurb: "Three projects with results, and what clients say."
 redirect_from: [/testimonials/]
 parent: [About Us, /about/]
 tint: "#B9F1E6"
-lede: "Two projects. For each one: the problem, the work and what we measured. Client reviews are below them."
+lede: "Three projects. For each one: what we did and what we saw afterwards. Client reviews are below them."
 cta: audit
-tldr: "These AI SEO case studies cover our own website and one client project. The client asked us not to use its name. Our own numbers come from Microsoft’s report, with screenshots. Your result will differ."
+tldr: "These AI SEO case studies cover two client projects and our own website. Google AI Mode names our client Buoyant Cloud first for a question its buyers ask, and Microsoft Copilot cited our own pages 900 times in 30 days. Your result will differ."
 faq:
   - q: Are the client reviews real?
-    a: "Yes. The first one is on Upwork, which checks that the client paid for the work. The other client asked us not to show its name, so you can’t check that one here."
+    a: "Yes. Two are on Upwork, where only a client who hired us can leave a review. The third client asked us not to show its name, so you can’t check that one here."
   - q: Can I speak to a client before I decide?
     a: "Ask us on the call. We’ll check with a client first, and connect you if they agree."
-  - q: Why don’t you name the client?
+  - q: Why don’t you name the Canadian AI startup?
     a: "It asked us not to share which competitors were ahead of it in AI answers."
   - q: Can you promise the same result?
     a: "No. AI companies change how answers are made, and every market is different. We can promise the work, a clear report and an honest second check."
   - q: How long before something changes?
-    a: "In the client project here, nine weeks. Yours may be faster or slower."
+    a: "In the Canadian AI startup project, nine weeks. Yours may be faster or slower."
   - q: How can I check citations for my own website?
     a: "Bing Webmaster Tools is free and has an AI Performance report for Microsoft Copilot. Verify your website there first."
 next_links: [["/citation-outcome-engineering/", "The three steps behind every project here."], ["/ai-visibility-audit/", "What the first step costs, and what you get for it."], ["/blog/ai-search-visibility-metrics-kpis/", "Measure your own website the same way, for free."]]
 next_title: "How these results were made"
-updated: "2027-01-01"
+updated: "2027-01-02"
 ---
+
+## Buoyant Cloud, Canada: named first in Google AI Mode
+
+**The client.** [Buoyant Cloud](https://buoyantcloudtech.com) helps software companies in the US and Canada set up and run their systems on Google Cloud.
+
+**The work.** SEO and AEO for its website from March to July 2026, and its LinkedIn page from February to July 2026.
+
+**The result.** We asked Google AI Mode for a “GCP architecture review consultant for SaaS US”. GCP is short for Google Cloud Platform. Buoyant Cloud was the first name in the answer, and its website was the first source.
+
+<figure><img src="/assets/img/buoyant-google-ai-mode.png" alt="Google AI Mode answer that lists Buoyant Cloud first for GCP architecture review consultant for SaaS US" width="1136" height="436" loading="lazy"><figcaption>Google AI Mode, not signed in, 2 January 2027.</figcaption></figure>
+
+**What it doesn’t show.** This is one question on one day. AI answers change, and we have no screenshot from before the work.
 
 ## Our own website: 900 citations in 30 days
 
@@ -57,7 +69,13 @@ updated: "2027-01-01"
 
 > “Thanks for the amazing work”
 >
-> Client on Upwork, project from March to July 2026
+> Client on Upwork, SEO and AEO for a cloud consulting website, March to July 2026
+
+> “Excellent work!!”
+>
+> Amit M. on Upwork, LinkedIn page for a cloud consulting business, February to July 2026
+
+Both gave 5 out of 5. [Read them on Upwork](https://www.upwork.com/freelancers/~012e62d1f1aace4e42).
 
 **Shared with us directly**
 
